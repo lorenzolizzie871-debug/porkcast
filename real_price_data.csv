@@ -1,0 +1,3067 @@
+date,location,hog_type,price,feed_cost,season,disease,holiday,demand
+2022-01-01,Calapan City,Grower,190,1450,Dry,none,no,normal
+2022-01-01,Puerto Galera,Piglets,100,1650,Dry,none,no,normal
+2022-01-01,Victoria,Finisher,165,1250,Dry,none,no,high
+2022-01-01,Baco,Culled Sow,100,1350,Dry,none,no,normal
+2022-01-01,Roxas,Culled Boar,120,1300,Dry,none,no,low
+2022-01-02,San Teodoro,Grower,150,1460,Dry,none,no,normal
+2022-01-02,Naujan,Piglets,200,1660,Dry,none,no,high
+2022-01-02,Socorro,Finisher,168,1260,Dry,none,no,normal
+2022-01-02,Pola,Culled Sow,120,1360,Dry,none,no,normal
+2022-01-02,Pinamalayan,Culled Boar,110,1310,Dry,none,no,high
+2022-01-03,Gloria,Grower,190,1470,Dry,mild,no,normal
+2022-01-03,Bansud,Piglets,200,1670,Dry,mild,no,normal
+2022-01-03,Bongabong,Finisher,170,1270,Dry,mild,no,high
+2022-01-03,Bulalacao,Culled Sow,110,1370,Dry,mild,no,low
+2022-01-03,Calapan City,Culled Boar,120,1320,Dry,mild,no,normal
+2022-01-04,Puerto Galera,Grower,150,1480,Dry,outbreak,no,low
+2022-01-04,Victoria,Piglets,200,1680,Dry,outbreak,no,low
+2022-01-04,Baco,Finisher,172,1280,Dry,outbreak,no,low
+2022-01-04,Roxas,Culled Sow,101,1380,Dry,outbreak,no,low
+2022-01-04,San Teodoro,Culled Boar,108,1330,Dry,outbreak,no,low
+2022-01-05,Naujan,Grower,170,1490,Dry,none,no,normal
+2022-01-05,Socorro,Piglets,200,1690,Dry,none,no,high
+2022-01-05,Pola,Finisher,180,1290,Dry,none,no,normal
+2022-01-05,Pinamalayan,Culled Sow,103,1390,Dry,none,no,normal
+2022-01-05,Gloria,Culled Boar,115,1340,Dry,none,no,normal
+2022-01-06,Bansud,Grower,210,1500,Dry,none,no,normal
+2022-01-06,Bongabong,Piglets,200,1700,Dry,none,no,normal
+2022-01-06,Bulalacao,Finisher,176,1300,Dry,none,no,high
+2022-01-06,Calapan City,Culled Sow,120,1400,Dry,none,no,low
+2022-01-06,Puerto Galera,Culled Boar,155,1350,Dry,none,no,high
+2022-01-07,Victoria,Grower,205,1510,Dry,none,no,normal
+2022-01-07,Baco,Piglets,205,1710,Dry,none,no,normal
+2022-01-07,Roxas,Finisher,178,1310,Dry,none,no,normal
+2022-01-07,San Teodoro,Culled Sow,107,1410,Dry,none,no,normal
+2022-01-07,Naujan,Culled Boar,100,1360,Dry,none,no,low
+2022-01-08,Socorro,Grower,190,1520,Dry,mild,no,high
+2022-01-08,Pola,Piglets,240,1720,Dry,mild,no,normal
+2022-01-08,Pinamalayan,Finisher,205,1320,Dry,mild,no,normal
+2022-01-08,Gloria,Culled Sow,109,1420,Dry,mild,no,normal
+2022-01-08,Bansud,Culled Boar,102,1370,Dry,mild,no,high
+2022-01-09,Bongabong,Grower,101,1530,Dry,none,no,normal
+2022-01-09,Bulalacao,Piglets,180,1730,Dry,none,no,normal
+2022-01-09,Calapan City,Finisher,182,1330,Dry,none,no,high
+2022-01-09,Puerto Galera,Culled Sow,111,1430,Dry,none,no,normal
+2022-01-09,Victoria,Culled Boar,104,1380,Dry,none,no,low
+2022-01-10,Baco,Grower,103,1540,Dry,none,no,normal
+2022-01-10,Roxas,Piglets,210,1740,Dry,none,no,high
+2022-01-10,San Teodoro,Finisher,184,1340,Dry,none,no,normal
+2022-01-10,Naujan,Culled Sow,113,1440,Dry,none,no,normal
+2022-01-10,Socorro,Culled Boar,106,1390,Dry,none,no,high
+2022-01-11,Pola,Grower,105,1550,Dry,outbreak,no,low
+2022-01-11,Pinamalayan,Piglets,150,1750,Dry,outbreak,no,low
+2022-01-11,Gloria,Finisher,186,1350,Dry,outbreak,no,low
+2022-01-11,Bansud,Culled Sow,115,1450,Dry,outbreak,no,low
+2022-01-11,Bongabong,Culled Boar,108,1400,Dry,outbreak,no,low
+2022-01-12,Bulalacao,Grower,107,1560,Dry,none,no,high
+2022-01-12,Calapan City,Piglets,64,1760,Dry,none,no,normal
+2022-01-12,Puerto Galera,Finisher,188,1360,Dry,none,no,normal
+2022-01-12,Victoria,Culled Sow,117,1460,Dry,none,no,normal
+2022-01-12,Baco,Culled Boar,110,1410,Dry,none,no,high
+2022-01-13,Roxas,Grower,109,1570,Dry,none,no,normal
+2022-01-13,San Teodoro,Piglets,200,1770,Dry,none,no,high
+2022-01-13,Naujan,Finisher,190,1370,Dry,none,no,normal
+2022-01-13,Socorro,Culled Sow,119,1470,Dry,none,no,normal
+2022-01-13,Pola,Culled Boar,112,1420,Dry,none,no,low
+2022-01-14,Pinamalayan,Grower,111,1580,Dry,mild,no,normal
+2022-01-14,Gloria,Piglets,175,1780,Dry,mild,no,normal
+2022-01-14,Bansud,Finisher,192,1380,Dry,mild,no,high
+2022-01-14,Bongabong,Culled Sow,121,1480,Dry,mild,no,normal
+2022-01-14,Bulalacao,Culled Boar,114,1430,Dry,mild,no,high
+2022-01-15,Calapan City,Grower,113,1590,Dry,none,no,normal
+2022-01-15,Puerto Galera,Piglets,209,1790,Dry,none,no,high
+2022-01-15,Victoria,Finisher,194,1390,Dry,none,no,normal
+2022-01-15,Baco,Culled Sow,123,1490,Dry,none,no,normal
+2022-01-15,Roxas,Culled Boar,116,1440,Dry,none,no,low
+2022-01-16,San Teodoro,Grower,115,1600,Dry,none,no,high
+2022-01-16,Naujan,Piglets,240,1800,Dry,none,no,normal
+2022-01-16,Socorro,Finisher,196,1400,Dry,none,no,normal
+2022-01-16,Pola,Culled Sow,125,1500,Dry,none,no,normal
+2022-01-16,Pinamalayan,Culled Boar,118,1450,Dry,none,no,high
+2022-01-17,Gloria,Grower,117,1610,Dry,none,no,normal
+2022-01-17,Bansud,Piglets,250,1810,Dry,none,no,normal
+2022-01-17,Bongabong,Finisher,198,1410,Dry,none,no,high
+2022-01-17,Bulalacao,Culled Sow,127,1510,Dry,none,no,low
+2022-01-17,Calapan City,Culled Boar,120,1460,Dry,none,no,normal
+2022-01-18,Puerto Galera,Grower,119,1620,Dry,outbreak,no,low
+2022-01-18,Victoria,Piglets,180,1820,Dry,outbreak,no,low
+2022-01-18,Baco,Finisher,200,1420,Dry,outbreak,no,low
+2022-01-18,Roxas,Culled Sow,129,1520,Dry,outbreak,no,low
+2022-01-18,San Teodoro,Culled Boar,122,1470,Dry,outbreak,no,low
+2022-01-19,Naujan,Grower,121,1630,Dry,none,no,high
+2022-01-19,Socorro,Piglets,210,1830,Dry,none,no,normal
+2022-01-19,Pola,Finisher,202,1430,Dry,none,no,normal
+2022-01-19,Pinamalayan,Culled Sow,131,1530,Dry,none,no,normal
+2022-01-19,Gloria,Culled Boar,124,1480,Dry,none,no,high
+2022-01-20,Bansud,Grower,123,1640,Dry,none,no,normal
+2022-01-20,Bongabong,Piglets,205,1840,Dry,none,no,normal
+2022-01-20,Bulalacao,Finisher,204,1440,Dry,none,no,high
+2022-01-20,Calapan City,Culled Sow,133,1540,Dry,none,no,low
+2022-01-20,Puerto Galera,Culled Boar,126,1490,Dry,none,no,normal
+2022-01-21,Victoria,Grower,125,1650,Dry,mild,no,normal
+2022-01-21,Baco,Piglets,215,1850,Dry,mild,no,high
+2022-01-21,Roxas,Finisher,206,1450,Dry,mild,no,normal
+2022-01-21,San Teodoro,Culled Sow,135,1550,Dry,mild,no,normal
+2022-01-21,Naujan,Culled Boar,128,1500,Dry,mild,no,high
+2022-01-22,Socorro,Grower,127,1660,Dry,none,no,normal
+2022-01-22,Pola,Piglets,217,1860,Dry,none,no,normal
+2022-01-22,Pinamalayan,Finisher,208,1460,Dry,none,no,high
+2022-01-22,Gloria,Culled Sow,137,1560,Dry,none,no,low
+2022-01-22,Bansud,Culled Boar,130,1510,Dry,none,no,normal
+2022-01-23,Bongabong,Grower,129,1670,Dry,none,no,high
+2022-01-23,Bulalacao,Piglets,200,1870,Dry,none,no,normal
+2022-01-23,Calapan City,Finisher,210,1470,Dry,none,no,normal
+2022-01-23,Puerto Galera,Culled Sow,139,1570,Dry,none,no,normal
+2022-01-23,Victoria,Culled Boar,132,1520,Dry,none,no,high
+2022-01-24,Baco,Grower,131,1680,Dry,outbreak,no,low
+2022-01-24,Roxas,Piglets,240,1880,Dry,outbreak,no,low
+2022-01-24,San Teodoro,Finisher,212,1480,Dry,outbreak,no,low
+2022-01-24,Naujan,Culled Sow,141,1580,Dry,outbreak,no,low
+2022-01-24,Socorro,Culled Boar,134,1530,Dry,outbreak,no,low
+2022-01-25,Pola,Grower,133,1690,Dry,none,no,normal
+2022-01-25,Pinamalayan,Piglets,210,1890,Dry,none,no,high
+2022-01-25,Gloria,Finisher,214,1490,Dry,none,no,normal
+2022-01-25,Bansud,Culled Sow,143,1590,Dry,none,no,normal
+2022-01-25,Bongabong,Culled Boar,136,1540,Dry,none,no,high
+2022-01-26,Bulalacao,Grower,135,1700,Dry,none,no,normal
+2022-01-26,Calapan City,Piglets,209,1900,Dry,none,no,normal
+2022-01-26,Puerto Galera,Finisher,216,1500,Dry,none,no,high
+2022-01-26,Victoria,Culled Sow,145,1600,Dry,none,no,low
+2022-01-26,Baco,Culled Boar,138,1550,Dry,none,no,normal
+2022-01-27,Roxas,Grower,137,1710,Dry,mild,no,high
+2022-01-27,San Teodoro,Piglets,212,1910,Dry,mild,no,normal
+2022-01-27,Naujan,Finisher,218,1510,Dry,mild,no,normal
+2022-01-27,Socorro,Culled Sow,147,1610,Dry,mild,no,normal
+2022-01-27,Pola,Culled Boar,140,1560,Dry,mild,no,high
+2022-01-28,Pinamalayan,Grower,139,1720,Dry,none,no,normal
+2022-01-28,Gloria,Piglets,250,1920,Dry,none,no,normal
+2022-01-28,Bansud,Finisher,220,1520,Dry,none,no,high
+2022-01-28,Bongabong,Culled Sow,149,1620,Dry,none,no,low
+2022-01-28,Bulalacao,Culled Boar,142,1570,Dry,none,no,normal
+2022-01-29,Calapan City,Grower,141,1730,Dry,none,no,normal
+2022-01-29,Puerto Galera,Piglets,270,1930,Dry,none,no,high
+2022-01-29,Victoria,Finisher,222,1530,Dry,none,no,normal
+2022-01-29,Baco,Culled Sow,151,1630,Dry,none,no,normal
+2022-01-29,Roxas,Culled Boar,144,1580,Dry,none,no,low
+2022-01-30,San Teodoro,Grower,143,1740,Dry,none,no,high
+2022-01-30,Naujan,Piglets,200,1940,Dry,none,no,normal
+2022-01-30,Socorro,Finisher,224,1540,Dry,none,no,normal
+2022-01-30,Pola,Culled Sow,153,1640,Dry,none,no,normal
+2022-01-30,Pinamalayan,Culled Boar,146,1590,Dry,none,no,high
+2022-01-31,Gloria,Grower,145,1750,Dry,none,no,normal
+2022-01-31,Bansud,Piglets,200,1950,Dry,none,no,normal
+2022-01-31,Bongabong,Finisher,226,1550,Dry,none,no,high
+2022-01-31,Bulalacao,Culled Sow,155,1650,Dry,none,no,low
+2022-01-31,Calapan City,Culled Boar,148,1600,Dry,none,no,normal
+2022-02-01,Calapan City,Grower,147,1760,Dry,none,no,normal
+2022-02-01,Puerto Galera,Piglets,204,1960,Dry,none,no,high
+2022-02-01,Victoria,Finisher,227,1560,Dry,none,no,normal
+2022-02-01,Baco,Culled Sow,157,1660,Dry,none,no,normal
+2022-02-01,Roxas,Culled Boar,150,1610,Dry,none,no,low
+2022-02-02,San Teodoro,Grower,149,1770,Dry,mild,no,normal
+2022-02-02,Naujan,Piglets,206,1970,Dry,mild,no,normal
+2022-02-02,Socorro,Finisher,229,1570,Dry,mild,no,high
+2022-02-02,Pola,Culled Sow,159,1670,Dry,mild,no,normal
+2022-02-02,Pinamalayan,Culled Boar,152,1620,Dry,mild,no,high
+2022-02-03,Gloria,Grower,151,1780,Dry,none,no,normal
+2022-02-03,Bansud,Piglets,210,1980,Dry,none,no,normal
+2022-02-03,Bongabong,Finisher,231,1580,Dry,none,no,high
+2022-02-03,Bulalacao,Culled Sow,161,1680,Dry,none,no,low
+2022-02-03,Calapan City,Culled Boar,154,1630,Dry,none,no,normal
+2022-02-04,Puerto Galera,Grower,153,1790,Dry,outbreak,no,low
+2022-02-04,Victoria,Piglets,211,1990,Dry,outbreak,no,low
+2022-02-04,Baco,Finisher,233,1590,Dry,outbreak,no,low
+2022-02-04,Roxas,Culled Sow,163,1690,Dry,outbreak,no,low
+2022-02-04,San Teodoro,Culled Boar,156,1640,Dry,outbreak,no,low
+2022-02-05,Naujan,Grower,155,1800,Dry,none,no,normal
+2022-02-05,Socorro,Piglets,220,2000,Dry,none,no,high
+2022-02-05,Pola,Finisher,235,1600,Dry,none,no,normal
+2022-02-05,Pinamalayan,Culled Sow,165,1700,Dry,none,no,normal
+2022-02-05,Gloria,Culled Boar,158,1650,Dry,none,no,normal
+2022-02-06,Bansud,Grower,157,1810,Dry,none,no,normal
+2022-02-06,Bongabong,Piglets,213,2010,Dry,none,no,normal
+2022-02-06,Bulalacao,Finisher,237,1610,Dry,none,no,high
+2022-02-06,Calapan City,Culled Sow,167,1710,Dry,none,no,low
+2022-02-06,Puerto Galera,Culled Boar,160,1660,Dry,none,no,high
+2022-02-07,Victoria,Grower,159,1820,Dry,none,no,normal
+2022-02-07,Baco,Piglets,260,2020,Dry,none,no,normal
+2022-02-07,Roxas,Finisher,239,1620,Dry,none,no,normal
+2022-02-07,San Teodoro,Culled Sow,169,1720,Dry,none,no,normal
+2022-02-07,Naujan,Culled Boar,162,1670,Dry,none,no,low
+2022-02-08,Socorro,Grower,161,1830,Dry,mild,no,high
+2022-02-08,Pola,Piglets,228,2030,Dry,mild,no,normal
+2022-02-08,Pinamalayan,Finisher,241,1630,Dry,mild,no,normal
+2022-02-08,Gloria,Culled Sow,171,1730,Dry,mild,no,normal
+2022-02-08,Bansud,Culled Boar,164,1680,Dry,mild,no,high
+2022-02-09,Bongabong,Grower,163,1840,Dry,none,no,normal
+2022-02-09,Bulalacao,Piglets,220,2040,Dry,none,no,normal
+2022-02-09,Calapan City,Finisher,243,1640,Dry,none,no,high
+2022-02-09,Puerto Galera,Culled Sow,173,1740,Dry,none,no,normal
+2022-02-09,Victoria,Culled Boar,166,1690,Dry,none,no,low
+2022-02-10,Baco,Grower,165,1850,Dry,none,no,normal
+2022-02-10,Roxas,Piglets,202,2050,Dry,none,no,high
+2022-02-10,San Teodoro,Finisher,245,1650,Dry,none,no,normal
+2022-02-10,Naujan,Culled Sow,175,1750,Dry,none,no,normal
+2022-02-10,Socorro,Culled Boar,168,1700,Dry,none,no,high
+2022-02-11,Pola,Grower,167,1860,Dry,outbreak,no,low
+2022-02-11,Pinamalayan,Piglets,240,2060,Dry,outbreak,no,low
+2022-02-11,Gloria,Finisher,247,1660,Dry,outbreak,no,low
+2022-02-11,Bansud,Culled Sow,177,1760,Dry,outbreak,no,low
+2022-02-11,Bongabong,Culled Boar,170,1710,Dry,outbreak,no,low
+2022-02-12,Bulalacao,Grower,169,1870,Dry,none,no,high
+2022-02-12,Calapan City,Piglets,226,2070,Dry,none,no,normal
+2022-02-12,Puerto Galera,Finisher,249,1670,Dry,none,no,normal
+2022-02-12,Victoria,Culled Sow,179,1770,Dry,none,no,normal
+2022-02-12,Baco,Culled Boar,172,1720,Dry,none,no,high
+2022-02-13,Roxas,Grower,171,1880,Dry,none,no,normal
+2022-02-13,San Teodoro,Piglets,208,2080,Dry,none,no,high
+2022-02-13,Naujan,Finisher,230,1680,Dry,none,no,normal
+2022-02-13,Socorro,Culled Sow,181,1780,Dry,none,no,normal
+2022-02-13,Pola,Culled Boar,174,1730,Dry,none,no,low
+2022-02-14,Pinamalayan,Grower,173,1890,Dry,mild,no,normal
+2022-02-14,Gloria,Piglets,230,2090,Dry,mild,no,normal
+2022-02-14,Bansud,Finisher,244,1690,Dry,mild,no,high
+2022-02-14,Bongabong,Culled Sow,183,1790,Dry,mild,no,normal
+2022-02-14,Bulalacao,Culled Boar,176,1740,Dry,mild,no,high
+2022-02-15,Calapan City,Grower,175,1900,Dry,none,no,normal
+2022-02-15,Puerto Galera,Piglets,232,2100,Dry,none,no,high
+2022-02-15,Victoria,Finisher,255,1700,Dry,none,no,normal
+2022-02-15,Baco,Culled Sow,185,1800,Dry,none,no,normal
+2022-02-15,Roxas,Culled Boar,178,1750,Dry,none,no,low
+2022-02-16,San Teodoro,Grower,177,1910,Dry,none,no,high
+2022-02-16,Naujan,Piglets,234,2110,Dry,none,no,normal
+2022-02-16,Socorro,Finisher,257,1710,Dry,none,no,normal
+2022-02-16,Pola,Culled Sow,187,1810,Dry,none,no,normal
+2022-02-16,Pinamalayan,Culled Boar,180,1760,Dry,none,no,high
+2022-02-17,Gloria,Grower,179,1920,Dry,none,no,normal
+2022-02-17,Bansud,Piglets,136,2120,Dry,none,no,normal
+2022-02-17,Bongabong,Finisher,249,1720,Dry,none,no,high
+2022-02-17,Bulalacao,Culled Sow,189,1820,Dry,none,no,low
+2022-02-17,Calapan City,Culled Boar,182,1770,Dry,none,no,normal
+2022-02-18,Puerto Galera,Grower,181,1930,Dry,outbreak,no,low
+2022-02-18,Victoria,Piglets,245,2130,Dry,outbreak,no,low
+2022-02-18,Baco,Finisher,215,1730,Dry,outbreak,no,low
+2022-02-18,Roxas,Culled Sow,191,1830,Dry,outbreak,no,low
+2022-02-18,San Teodoro,Culled Boar,184,1780,Dry,outbreak,no,low
+2022-02-19,Naujan,Grower,183,1940,Dry,none,no,high
+2022-02-19,Socorro,Piglets,240,2140,Dry,none,no,normal
+2022-02-19,Pola,Finisher,263,1740,Dry,none,no,normal
+2022-02-19,Pinamalayan,Culled Sow,193,1840,Dry,none,no,normal
+2022-02-19,Gloria,Culled Boar,186,1790,Dry,none,no,high
+2022-02-20,Bansud,Grower,185,1950,Dry,none,no,normal
+2022-02-20,Bongabong,Piglets,242,2150,Dry,none,no,normal
+2022-02-20,Bulalacao,Finisher,265,1750,Dry,none,no,high
+2022-02-20,Calapan City,Culled Sow,195,1850,Dry,none,no,low
+2022-02-20,Puerto Galera,Culled Boar,188,1800,Dry,none,no,normal
+2022-02-21,Victoria,Grower,187,1960,Dry,mild,no,normal
+2022-02-21,Baco,Piglets,144,2160,Dry,mild,no,high
+2022-02-21,Roxas,Finisher,220,1760,Dry,mild,no,normal
+2022-02-21,San Teodoro,Culled Sow,197,1860,Dry,mild,no,normal
+2022-02-21,Naujan,Culled Boar,190,1810,Dry,mild,no,high
+2022-02-22,Socorro,Grower,189,1970,Dry,none,no,normal
+2022-02-22,Pola,Piglets,246,2170,Dry,none,no,normal
+2022-02-22,Pinamalayan,Finisher,269,1770,Dry,none,no,high
+2022-02-22,Gloria,Culled Sow,199,1870,Dry,none,no,low
+2022-02-22,Bansud,Culled Boar,192,1820,Dry,none,no,normal
+2022-02-23,Bongabong,Grower,191,1980,Dry,none,no,high
+2022-02-23,Bulalacao,Piglets,148,2180,Dry,none,no,normal
+2022-02-23,Calapan City,Finisher,250,1780,Dry,none,no,normal
+2022-02-23,Puerto Galera,Culled Sow,201,1880,Dry,none,no,normal
+2022-02-23,Victoria,Culled Boar,194,1830,Dry,none,no,high
+2022-02-24,Baco,Grower,193,1990,Dry,outbreak,no,low
+2022-02-24,Roxas,Piglets,250,2190,Dry,outbreak,no,low
+2022-02-24,San Teodoro,Finisher,273,1790,Dry,outbreak,no,low
+2022-02-24,Naujan,Culled Sow,203,1890,Dry,outbreak,no,low
+2022-02-24,Socorro,Culled Boar,196,1840,Dry,outbreak,no,low
+2022-02-25,Pola,Grower,195,2000,Dry,none,no,normal
+2022-02-25,Pinamalayan,Piglets,252,2200,Dry,none,no,high
+2022-02-25,Gloria,Finisher,217,1800,Dry,none,no,normal
+2022-02-25,Bansud,Culled Sow,205,1900,Dry,none,no,normal
+2022-02-25,Bongabong,Culled Boar,198,1850,Dry,none,no,high
+2022-02-26,Bulalacao,Grower,197,2010,Dry,none,no,normal
+2022-02-26,Calapan City,Piglets,204,2210,Dry,none,no,normal
+2022-02-26,Puerto Galera,Finisher,217,1810,Dry,none,no,high
+2022-02-26,Victoria,Culled Sow,207,1910,Dry,none,no,low
+2022-02-26,Baco,Culled Boar,200,1860,Dry,none,no,normal
+2022-02-27,Roxas,Grower,199,2020,Dry,mild,no,high
+2022-02-27,San Teodoro,Piglets,256,2220,Dry,mild,no,normal
+2022-02-27,Naujan,Finisher,279,1820,Dry,mild,no,normal
+2022-02-27,Socorro,Culled Sow,209,1920,Dry,mild,no,normal
+2022-02-27,Pola,Culled Boar,202,1870,Dry,mild,no,high
+2022-02-28,Pinamalayan,Grower,201,2030,Dry,none,no,normal
+2022-02-28,Gloria,Piglets,258,2230,Dry,none,no,normal
+2022-02-28,Bansud,Finisher,281,1830,Dry,none,no,high
+2022-02-28,Bongabong,Culled Sow,211,1930,Dry,none,no,low
+2022-02-28,Bulalacao,Culled Boar,204,1880,Dry,none,no,normal
+2022-03-01,Calapan City,Grower,203,2040,Dry,none,no,normal
+2022-03-01,Puerto Galera,Piglets,260,2240,Dry,none,no,high
+2022-03-01,Victoria,Finisher,230,1840,Dry,none,no,normal
+2022-03-01,Baco,Culled Sow,213,1940,Dry,none,no,normal
+2022-03-01,Roxas,Culled Boar,206,1890,Dry,none,no,low
+2022-03-02,San Teodoro,Grower,205,2050,Dry,mild,no,normal
+2022-03-02,Naujan,Piglets,262,2250,Dry,mild,no,normal
+2022-03-02,Socorro,Finisher,225,1850,Dry,mild,no,high
+2022-03-02,Pola,Culled Sow,215,1950,Dry,mild,no,normal
+2022-03-02,Pinamalayan,Culled Boar,208,1900,Dry,mild,no,high
+2022-03-03,Gloria,Grower,207,2060,Dry,none,no,normal
+2022-03-03,Bansud,Piglets,164,2260,Dry,none,no,normal
+2022-03-03,Bongabong,Finisher,230,1860,Dry,none,no,high
+2022-03-03,Bulalacao,Culled Sow,217,1960,Dry,none,no,low
+2022-03-03,Calapan City,Culled Boar,210,1910,Dry,none,no,normal
+2022-03-04,Puerto Galera,Grower,209,2070,Dry,outbreak,no,low
+2022-03-04,Victoria,Piglets,250,2270,Dry,outbreak,no,low
+2022-03-04,Baco,Finisher,289,1870,Dry,outbreak,no,low
+2022-03-04,Roxas,Culled Sow,219,1970,Dry,outbreak,no,low
+2022-03-04,San Teodoro,Culled Boar,212,1920,Dry,outbreak,no,low
+2022-03-05,Naujan,Grower,211,2080,Dry,none,no,normal
+2022-03-05,Socorro,Piglets,205,2280,Dry,none,no,high
+2022-03-05,Pola,Finisher,230,1880,Dry,none,no,normal
+2022-03-05,Pinamalayan,Culled Sow,221,1980,Dry,none,no,normal
+2022-03-05,Gloria,Culled Boar,214,1930,Dry,none,no,normal
+2022-03-06,Bansud,Grower,213,2090,Dry,none,no,normal
+2022-03-06,Bongabong,Piglets,170,2290,Dry,none,no,normal
+2022-03-06,Bulalacao,Finisher,293,1890,Dry,none,no,high
+2022-03-06,Calapan City,Culled Sow,223,1990,Dry,none,no,low
+2022-03-06,Puerto Galera,Culled Boar,216,1940,Dry,none,no,high
+2022-03-07,Victoria,Grower,215,2100,Dry,none,no,normal
+2022-03-07,Baco,Piglets,172,2300,Dry,none,no,normal
+2022-03-07,Roxas,Finisher,295,1900,Dry,none,no,normal
+2022-03-07,San Teodoro,Culled Sow,225,2000,Dry,none,no,normal
+2022-03-07,Naujan,Culled Boar,218,1950,Dry,none,no,low
+2022-03-08,Socorro,Grower,217,2110,Dry,mild,no,high
+2022-03-08,Pola,Piglets,174,2310,Dry,mild,no,normal
+2022-03-08,Pinamalayan,Finisher,297,1910,Dry,mild,no,normal
+2022-03-08,Gloria,Culled Sow,227,2010,Dry,mild,no,normal
+2022-03-08,Bansud,Culled Boar,220,1960,Dry,mild,no,high
+2022-03-09,Bongabong,Grower,219,2120,Dry,none,no,normal
+2022-03-09,Bulalacao,Piglets,176,2320,Dry,none,no,normal
+2022-03-09,Calapan City,Finisher,299,1920,Dry,none,no,high
+2022-03-09,Puerto Galera,Culled Sow,229,2020,Dry,none,no,normal
+2022-03-09,Victoria,Culled Boar,222,1970,Dry,none,no,low
+2022-03-10,Baco,Grower,221,2130,Dry,none,no,normal
+2022-03-10,Roxas,Piglets,178,2330,Dry,none,no,high
+2022-03-10,San Teodoro,Finisher,301,1930,Dry,none,no,normal
+2022-03-10,Naujan,Culled Sow,231,2030,Dry,none,no,normal
+2022-03-10,Socorro,Culled Boar,224,1980,Dry,none,no,high
+2022-03-11,Pola,Grower,223,2140,Dry,outbreak,no,low
+2022-03-11,Pinamalayan,Piglets,180,2340,Dry,outbreak,no,low
+2022-03-11,Gloria,Finisher,303,1940,Dry,outbreak,no,low
+2022-03-11,Bansud,Culled Sow,233,2040,Dry,outbreak,no,low
+2022-03-11,Bongabong,Culled Boar,226,1990,Dry,outbreak,no,low
+2022-03-12,Bulalacao,Grower,225,2150,Dry,none,no,high
+2022-03-12,Calapan City,Piglets,182,2350,Dry,none,no,normal
+2022-03-12,Puerto Galera,Finisher,305,1950,Dry,none,no,normal
+2022-03-12,Victoria,Culled Sow,235,2050,Dry,none,no,normal
+2022-03-12,Baco,Culled Boar,228,2000,Dry,none,no,high
+2022-03-13,Roxas,Grower,227,2160,Dry,none,no,normal
+2022-03-13,San Teodoro,Piglets,184,2360,Dry,none,no,high
+2022-03-13,Naujan,Finisher,307,1960,Dry,none,no,normal
+2022-03-13,Socorro,Culled Sow,237,2060,Dry,none,no,normal
+2022-03-13,Pola,Culled Boar,230,2010,Dry,none,no,low
+2022-03-14,Pinamalayan,Grower,229,2170,Dry,mild,no,normal
+2022-03-14,Gloria,Piglets,186,2370,Dry,mild,no,normal
+2022-03-14,Bansud,Finisher,309,1970,Dry,mild,no,high
+2022-03-14,Bongabong,Culled Sow,239,2070,Dry,mild,no,normal
+2022-03-14,Bulalacao,Culled Boar,232,2020,Dry,mild,no,high
+2022-03-15,Calapan City,Grower,231,2180,Dry,none,no,normal
+2022-03-15,Puerto Galera,Piglets,188,2380,Dry,none,no,high
+2022-03-15,Victoria,Finisher,311,1980,Dry,none,no,normal
+2022-03-15,Baco,Culled Sow,241,2080,Dry,none,no,normal
+2022-03-15,Roxas,Culled Boar,234,2030,Dry,none,no,low
+2022-03-16,San Teodoro,Grower,233,2190,Dry,none,no,high
+2022-03-16,Naujan,Piglets,190,2390,Dry,none,no,normal
+2022-03-16,Socorro,Finisher,313,1990,Dry,none,no,normal
+2022-03-16,Pola,Culled Sow,243,2090,Dry,none,no,normal
+2022-03-16,Pinamalayan,Culled Boar,236,2040,Dry,none,no,high
+2022-03-17,Gloria,Grower,235,2200,Dry,none,no,normal
+2022-03-17,Bansud,Piglets,192,2400,Dry,none,no,normal
+2022-03-17,Bongabong,Finisher,315,2000,Dry,none,no,high
+2022-03-17,Bulalacao,Culled Sow,245,2100,Dry,none,no,low
+2022-03-17,Calapan City,Culled Boar,238,2050,Dry,none,no,normal
+2022-03-18,Puerto Galera,Grower,237,2210,Dry,outbreak,no,low
+2022-03-18,Victoria,Piglets,194,2410,Dry,outbreak,no,low
+2022-03-18,Baco,Finisher,317,2010,Dry,outbreak,no,low
+2022-03-18,Roxas,Culled Sow,247,2110,Dry,outbreak,no,low
+2022-03-18,San Teodoro,Culled Boar,240,2060,Dry,outbreak,no,low
+2022-03-19,Naujan,Grower,239,2220,Dry,none,no,high
+2022-03-19,Socorro,Piglets,196,2420,Dry,none,no,normal
+2022-03-19,Pola,Finisher,319,2020,Dry,none,no,normal
+2022-03-19,Pinamalayan,Culled Sow,249,2120,Dry,none,no,normal
+2022-03-19,Gloria,Culled Boar,242,2070,Dry,none,no,high
+2022-03-20,Bansud,Grower,241,2230,Dry,none,no,normal
+2022-03-20,Bongabong,Piglets,198,2430,Dry,none,no,normal
+2022-03-20,Bulalacao,Finisher,321,2030,Dry,none,no,high
+2022-03-20,Calapan City,Culled Sow,251,2130,Dry,none,no,low
+2022-03-20,Puerto Galera,Culled Boar,244,2080,Dry,none,no,normal
+2022-03-21,Victoria,Grower,243,2240,Dry,mild,no,normal
+2022-03-21,Baco,Piglets,200,2440,Dry,mild,no,high
+2022-03-21,Roxas,Finisher,323,2040,Dry,mild,no,normal
+2022-03-21,San Teodoro,Culled Sow,253,2140,Dry,mild,no,normal
+2022-03-21,Naujan,Culled Boar,246,2090,Dry,mild,no,high
+2022-03-22,Socorro,Grower,245,2250,Dry,none,no,normal
+2022-03-22,Pola,Piglets,202,2450,Dry,none,no,normal
+2022-03-22,Pinamalayan,Finisher,325,2050,Dry,none,no,high
+2022-03-22,Gloria,Culled Sow,255,2150,Dry,none,no,low
+2022-03-22,Bansud,Culled Boar,248,2100,Dry,none,no,normal
+2022-03-23,Bongabong,Grower,247,2260,Dry,none,no,high
+2022-03-23,Bulalacao,Piglets,204,2460,Dry,none,no,normal
+2022-03-23,Calapan City,Finisher,327,2060,Dry,none,no,normal
+2022-03-23,Puerto Galera,Culled Sow,257,2160,Dry,none,no,normal
+2022-03-23,Victoria,Culled Boar,250,2110,Dry,none,no,high
+2022-03-24,Baco,Grower,249,2270,Dry,outbreak,no,low
+2022-03-24,Roxas,Piglets,206,2470,Dry,outbreak,no,low
+2022-03-24,San Teodoro,Finisher,329,2070,Dry,outbreak,no,low
+2022-03-24,Naujan,Culled Sow,259,2170,Dry,outbreak,no,low
+2022-03-24,Socorro,Culled Boar,252,2120,Dry,outbreak,no,low
+2022-03-25,Pola,Grower,251,2280,Dry,none,no,normal
+2022-03-25,Pinamalayan,Piglets,208,2480,Dry,none,no,high
+2022-03-25,Gloria,Finisher,331,2080,Dry,none,no,normal
+2022-03-25,Bansud,Culled Sow,261,2180,Dry,none,no,normal
+2022-03-25,Bongabong,Culled Boar,254,2130,Dry,none,no,high
+2022-03-26,Bulalacao,Grower,253,2290,Dry,none,no,normal
+2022-03-26,Calapan City,Piglets,210,2490,Dry,none,no,normal
+2022-03-26,Puerto Galera,Finisher,333,2090,Dry,none,no,high
+2022-03-26,Victoria,Culled Sow,263,2190,Dry,none,no,low
+2022-03-26,Baco,Culled Boar,256,2140,Dry,none,no,normal
+2022-03-27,Roxas,Grower,255,2300,Dry,mild,no,high
+2022-03-27,San Teodoro,Piglets,212,2500,Dry,mild,no,normal
+2022-03-27,Naujan,Finisher,335,2100,Dry,mild,no,normal
+2022-03-27,Socorro,Culled Sow,265,2200,Dry,mild,no,normal
+2022-03-27,Pola,Culled Boar,258,2150,Dry,mild,no,high
+2022-03-28,Pinamalayan,Grower,257,2310,Dry,none,no,normal
+2022-03-28,Gloria,Piglets,214,2510,Dry,none,no,normal
+2022-03-28,Bansud,Finisher,337,2110,Dry,none,no,high
+2022-03-28,Bongabong,Culled Sow,267,2210,Dry,none,no,low
+2022-03-28,Bulalacao,Culled Boar,260,2160,Dry,none,no,normal
+2022-03-29,Calapan City,Grower,259,2320,Dry,none,no,normal
+2022-03-29,Puerto Galera,Piglets,216,2520,Dry,none,no,high
+2022-03-29,Victoria,Finisher,339,2120,Dry,none,no,normal
+2022-03-29,Baco,Culled Sow,269,2220,Dry,none,no,normal
+2022-03-29,Roxas,Culled Boar,262,2170,Dry,none,no,low
+2022-03-30,San Teodoro,Grower,261,2330,Dry,none,no,high
+2022-03-30,Naujan,Piglets,218,2530,Dry,none,no,normal
+2022-03-30,Socorro,Finisher,341,2130,Dry,none,no,normal
+2022-03-30,Pola,Culled Sow,271,2230,Dry,none,no,normal
+2022-03-30,Pinamalayan,Culled Boar,264,2180,Dry,none,no,high
+2022-03-31,Gloria,Grower,263,2340,Dry,none,no,normal
+2022-03-31,Bansud,Piglets,220,2540,Dry,none,no,normal
+2022-03-31,Bongabong,Finisher,343,2140,Dry,none,no,high
+2022-03-31,Bulalacao,Culled Sow,273,2240,Dry,none,no,low
+2022-03-31,Calapan City,Culled Boar,266,2190,Dry,none,no,normal
+2022-04-01,Puerto Galera,Grower,265,2350,Dry,none,no,normal
+2022-04-01,Victoria,Piglets,222,2550,Dry,none,no,high
+2022-04-01,Baco,Finisher,345,2150,Dry,none,no,normal
+2022-04-01,Roxas,Culled Sow,275,2250,Dry,none,no,normal
+2022-04-01,San Teodoro,Culled Boar,268,2200,Dry,none,no,low
+2022-04-02,Naujan,Grower,267,2360,Dry,mild,no,normal
+2022-04-02,Socorro,Piglets,224,2560,Dry,mild,no,normal
+2022-04-02,Pola,Finisher,347,2160,Dry,mild,no,high
+2022-04-02,Pinamalayan,Culled Sow,277,2260,Dry,mild,no,normal
+2022-04-02,Gloria,Culled Boar,270,2210,Dry,mild,no,high
+2022-04-03,Bansud,Grower,269,2370,Dry,none,no,normal
+2022-04-03,Bongabong,Piglets,226,2570,Dry,none,no,normal
+2022-04-03,Bulalacao,Finisher,349,2170,Dry,none,no,high
+2022-04-03,Calapan City,Culled Sow,279,2270,Dry,none,no,low
+2022-04-03,Puerto Galera,Culled Boar,272,2220,Dry,none,no,normal
+2022-04-04,Victoria,Grower,271,2380,Dry,none,no,normal
+2022-04-04,Baco,Piglets,228,2580,Dry,none,no,high
+2022-04-04,Roxas,Finisher,351,2180,Dry,none,no,normal
+2022-04-04,San Teodoro,Culled Sow,281,2280,Dry,none,no,normal
+2022-04-04,Naujan,Culled Boar,274,2230,Dry,none,no,low
+2022-04-05,Socorro,Grower,273,2390,Dry,outbreak,no,low
+2022-04-05,Pola,Piglets,230,2590,Dry,outbreak,no,low
+2022-04-05,Pinamalayan,Finisher,353,2190,Dry,outbreak,no,low
+2022-04-05,Gloria,Culled Sow,283,2290,Dry,outbreak,no,low
+2022-04-05,Bansud,Culled Boar,276,2240,Dry,outbreak,no,low
+2022-04-06,Bongabong,Grower,275,2400,Dry,none,no,high
+2022-04-06,Bulalacao,Piglets,232,2600,Dry,none,no,normal
+2022-04-06,Calapan City,Finisher,355,2200,Dry,none,no,normal
+2022-04-06,Puerto Galera,Culled Sow,285,2300,Dry,none,no,normal
+2022-04-06,Victoria,Culled Boar,278,2250,Dry,none,no,high
+2022-04-07,Baco,Grower,277,2410,Dry,none,no,normal
+2022-04-07,Roxas,Piglets,234,2610,Dry,none,no,normal
+2022-04-07,San Teodoro,Finisher,357,2210,Dry,none,no,high
+2022-04-07,Naujan,Culled Sow,287,2310,Dry,none,no,low
+2022-04-07,Socorro,Culled Boar,280,2260,Dry,none,no,normal
+2022-04-08,Pola,Grower,279,2420,Dry,mild,no,normal
+2022-04-08,Pinamalayan,Piglets,236,2620,Dry,mild,no,normal
+2022-04-08,Gloria,Finisher,359,2220,Dry,mild,no,high
+2022-04-08,Bansud,Culled Sow,289,2320,Dry,mild,no,normal
+2022-04-08,Bongabong,Culled Boar,282,2270,Dry,mild,no,high
+2022-04-09,Bulalacao,Grower,281,2430,Dry,none,no,normal
+2022-04-09,Calapan City,Piglets,238,2630,Dry,none,no,high
+2022-04-09,Puerto Galera,Finisher,361,2230,Dry,none,no,normal
+2022-04-09,Victoria,Culled Sow,291,2330,Dry,none,no,normal
+2022-04-09,Baco,Culled Boar,284,2280,Dry,none,no,low
+2022-04-10,Roxas,Grower,283,2440,Dry,none,no,high
+2022-04-10,San Teodoro,Piglets,240,2640,Dry,none,no,normal
+2022-04-10,Naujan,Finisher,363,2240,Dry,none,no,normal
+2022-04-10,Socorro,Culled Sow,293,2340,Dry,none,no,normal
+2022-04-10,Pola,Culled Boar,286,2290,Dry,none,no,high
+2022-04-11,Pinamalayan,Grower,285,2450,Dry,outbreak,no,low
+2022-04-11,Gloria,Piglets,242,2650,Dry,outbreak,no,low
+2022-04-11,Bansud,Finisher,365,2250,Dry,outbreak,no,low
+2022-04-11,Bongabong,Culled Sow,295,2350,Dry,outbreak,no,low
+2022-04-11,Bulalacao,Culled Boar,288,2300,Dry,outbreak,no,low
+2022-04-12,Calapan City,Grower,287,2460,Dry,none,no,normal
+2022-04-12,Puerto Galera,Piglets,244,2660,Dry,none,no,high
+2022-04-12,Victoria,Finisher,367,2260,Dry,none,no,normal
+2022-04-12,Baco,Culled Sow,297,2360,Dry,none,no,normal
+2022-04-12,Roxas,Culled Boar,290,2310,Dry,none,no,low
+2022-04-13,San Teodoro,Grower,289,2470,Dry,none,no,high
+2022-04-13,Naujan,Piglets,246,2670,Dry,none,no,normal
+2022-04-13,Socorro,Finisher,369,2270,Dry,none,no,normal
+2022-04-13,Pola,Culled Sow,299,2370,Dry,none,no,normal
+2022-04-13,Pinamalayan,Culled Boar,292,2320,Dry,none,no,high
+2022-04-14,Gloria,Grower,291,2480,Dry,mild,no,normal
+2022-04-14,Bansud,Piglets,248,2680,Dry,mild,no,normal
+2022-04-14,Bongabong,Finisher,371,2280,Dry,mild,no,high
+2022-04-14,Bulalacao,Culled Sow,301,2380,Dry,mild,no,normal
+2022-04-14,Calapan City,Culled Boar,294,2330,Dry,mild,no,high
+2022-04-15,Puerto Galera,Grower,293,2490,Dry,none,no,normal
+2022-04-15,Victoria,Piglets,250,2690,Dry,none,no,high
+2022-04-15,Baco,Finisher,373,2290,Dry,none,no,normal
+2022-04-15,Roxas,Culled Sow,303,2390,Dry,none,no,normal
+2022-04-15,San Teodoro,Culled Boar,296,2340,Dry,none,no,low
+2022-04-16,Naujan,Grower,295,2500,Dry,none,no,normal
+2022-04-16,Socorro,Piglets,252,2700,Dry,none,no,normal
+2022-04-16,Pola,Finisher,375,2300,Dry,none,no,high
+2022-04-16,Pinamalayan,Culled Sow,305,2400,Dry,none,no,low
+2022-04-16,Gloria,Culled Boar,298,2350,Dry,none,no,normal
+2022-04-17,Bansud,Grower,297,2510,Dry,outbreak,no,low
+2022-04-17,Bongabong,Piglets,254,2710,Dry,outbreak,no,low
+2022-04-17,Bulalacao,Finisher,377,2310,Dry,outbreak,no,low
+2022-04-17,Calapan City,Culled Sow,307,2410,Dry,outbreak,no,low
+2022-04-17,Puerto Galera,Culled Boar,300,2360,Dry,outbreak,no,low
+2022-04-18,Victoria,Grower,299,2520,Dry,none,no,normal
+2022-04-18,Baco,Piglets,256,2720,Dry,none,no,high
+2022-04-18,Roxas,Finisher,379,2320,Dry,none,no,normal
+2022-04-18,San Teodoro,Culled Sow,309,2420,Dry,none,no,normal
+2022-04-18,Naujan,Culled Boar,302,2370,Dry,none,no,low
+2022-04-19,Socorro,Grower,301,2530,Dry,none,no,high
+2022-04-19,Pola,Piglets,258,2730,Dry,none,no,normal
+2022-04-19,Pinamalayan,Finisher,381,2330,Dry,none,no,normal
+2022-04-19,Gloria,Culled Sow,311,2430,Dry,none,no,normal
+2022-04-19,Bansud,Culled Boar,304,2380,Dry,none,no,high
+2022-04-20,Bongabong,Grower,303,2540,Dry,mild,no,normal
+2022-04-20,Bulalacao,Piglets,260,2740,Dry,mild,no,normal
+2022-04-20,Calapan City,Finisher,383,2340,Dry,mild,no,high
+2022-04-20,Puerto Galera,Culled Sow,313,2440,Dry,mild,no,normal
+2022-04-20,Victoria,Culled Boar,306,2390,Dry,mild,no,high
+2022-04-21,Baco,Grower,305,2550,Dry,none,no,normal
+2022-04-21,Roxas,Piglets,262,2750,Dry,none,no,normal
+2022-04-21,San Teodoro,Finisher,385,2350,Dry,none,no,high
+2022-04-21,Naujan,Culled Sow,315,2450,Dry,none,no,low
+2022-04-21,Socorro,Culled Boar,308,2400,Dry,none,no,normal
+2022-04-22,Pola,Grower,307,2560,Dry,none,no,normal
+2022-04-22,Pinamalayan,Piglets,264,2760,Dry,none,no,high
+2022-04-22,Gloria,Finisher,387,2360,Dry,none,no,normal
+2022-04-22,Bansud,Culled Sow,317,2460,Dry,none,no,normal
+2022-04-22,Bongabong,Culled Boar,310,2410,Dry,none,no,high
+2022-04-23,Bulalacao,Grower,309,2570,Dry,outbreak,no,low
+2022-04-23,Calapan City,Piglets,266,2770,Dry,outbreak,no,low
+2022-04-23,Puerto Galera,Finisher,389,2370,Dry,outbreak,no,low
+2022-04-23,Victoria,Culled Sow,319,2470,Dry,outbreak,no,low
+2022-04-23,Baco,Culled Boar,312,2420,Dry,outbreak,no,low
+2022-04-24,Roxas,Grower,311,2580,Dry,none,no,high
+2022-04-24,San Teodoro,Piglets,268,2780,Dry,none,no,normal
+2022-04-24,Naujan,Finisher,391,2380,Dry,none,no,normal
+2022-04-24,Socorro,Culled Sow,321,2480,Dry,none,no,normal
+2022-04-24,Pola,Culled Boar,314,2430,Dry,none,no,low
+2022-04-25,Pinamalayan,Grower,313,2590,Dry,none,no,normal
+2022-04-25,Gloria,Piglets,270,2790,Dry,none,no,normal
+2022-04-25,Bansud,Finisher,393,2390,Dry,none,no,high
+2022-04-25,Bongabong,Culled Sow,323,2490,Dry,none,no,low
+2022-04-25,Bulalacao,Culled Boar,316,2440,Dry,none,no,normal
+2022-04-26,Calapan City,Grower,315,2600,Dry,mild,no,normal
+2022-04-26,Puerto Galera,Piglets,272,2800,Dry,mild,no,high
+2022-04-26,Victoria,Finisher,395,2400,Dry,mild,no,normal
+2022-04-26,Baco,Culled Sow,325,2500,Dry,mild,no,normal
+2022-04-26,Roxas,Culled Boar,318,2450,Dry,mild,no,high
+2022-04-27,San Teodoro,Grower,317,2610,Dry,none,no,high
+2022-04-27,Naujan,Piglets,274,2810,Dry,none,no,normal
+2022-04-27,Socorro,Finisher,397,2410,Dry,none,no,normal
+2022-04-27,Pola,Culled Sow,327,2510,Dry,none,no,normal
+2022-04-27,Pinamalayan,Culled Boar,320,2460,Dry,none,no,low
+2022-04-28,Gloria,Grower,319,2620,Dry,none,no,normal
+2022-04-28,Bansud,Piglets,276,2820,Dry,none,no,normal
+2022-04-28,Bongabong,Finisher,399,2420,Dry,none,no,high
+2022-04-28,Bulalacao,Culled Sow,329,2520,Dry,none,no,low
+2022-04-28,Calapan City,Culled Boar,322,2470,Dry,none,no,normal
+2022-04-29,Puerto Galera,Grower,321,2630,Dry,none,no,normal
+2022-04-29,Victoria,Piglets,278,2830,Dry,none,no,high
+2022-04-29,Baco,Finisher,401,2430,Dry,none,no,normal
+2022-04-29,Roxas,Culled Sow,331,2530,Dry,none,no,normal
+2022-04-29,San Teodoro,Culled Boar,324,2480,Dry,none,no,low
+2022-04-30,Naujan,Grower,323,2640,Dry,outbreak,no,low
+2022-04-30,Socorro,Piglets,280,2840,Dry,outbreak,no,low
+2022-04-30,Pola,Finisher,403,2440,Dry,outbreak,no,low
+2022-04-30,Pinamalayan,Culled Sow,333,2540,Dry,outbreak,no,low
+2022-04-30,Gloria,Culled Boar,326,2490,Dry,outbreak,no,low
+2022-05-01,Bansud,Grower,325,2650,Wet,none,no,normal
+2022-05-01,Bongabong,Piglets,282,2850,Wet,none,no,high
+2022-05-01,Bulalacao,Finisher,405,2450,Wet,none,no,normal
+2022-05-01,Calapan City,Culled Sow,335,2550,Wet,none,no,normal
+2022-05-01,Puerto Galera,Culled Boar,328,2500,Wet,none,no,low
+2022-05-02,Victoria,Grower,327,2660,Wet,mild,no,normal
+2022-05-02,Baco,Piglets,284,2860,Wet,mild,no,normal
+2022-05-02,Roxas,Finisher,407,2460,Wet,mild,no,high
+2022-05-02,San Teodoro,Culled Sow,337,2560,Wet,mild,no,normal
+2022-05-02,Naujan,Culled Boar,330,2510,Wet,mild,no,high
+2022-05-03,Socorro,Grower,329,2670,Wet,none,no,normal
+2022-05-03,Pola,Piglets,286,2870,Wet,none,no,normal
+2022-05-03,Pinamalayan,Finisher,409,2470,Wet,none,no,high
+2022-05-03,Gloria,Culled Sow,339,2570,Wet,none,no,low
+2022-05-03,Bansud,Culled Boar,332,2520,Wet,none,no,normal
+2022-05-04,Bongabong,Grower,331,2680,Wet,none,no,high
+2022-05-04,Bulalacao,Piglets,288,2880,Wet,none,no,normal
+2022-05-04,Calapan City,Finisher,411,2480,Wet,none,no,normal
+2022-05-04,Puerto Galera,Culled Sow,341,2580,Wet,none,no,normal
+2022-05-04,Victoria,Culled Boar,334,2530,Wet,none,no,high
+2022-05-05,Baco,Grower,333,2690,Wet,outbreak,no,low
+2022-05-05,Roxas,Piglets,290,2890,Wet,outbreak,no,low
+2022-05-05,San Teodoro,Finisher,413,2490,Wet,outbreak,no,low
+2022-05-05,Naujan,Culled Sow,343,2590,Wet,outbreak,no,low
+2022-05-05,Socorro,Culled Boar,336,2540,Wet,outbreak,no,low
+2022-05-06,Pola,Grower,335,2700,Wet,none,no,normal
+2022-05-06,Pinamalayan,Piglets,292,2900,Wet,none,no,high
+2022-05-06,Gloria,Finisher,415,2500,Wet,none,no,normal
+2022-05-06,Bansud,Culled Sow,345,2600,Wet,none,no,normal
+2022-05-06,Bongabong,Culled Boar,338,2550,Wet,none,no,high
+2022-05-07,Bulalacao,Grower,337,2710,Wet,none,no,normal
+2022-05-07,Calapan City,Piglets,294,2910,Wet,none,no,normal
+2022-05-07,Puerto Galera,Finisher,417,2510,Wet,none,no,high
+2022-05-07,Victoria,Culled Sow,347,2610,Wet,none,no,low
+2022-05-07,Baco,Culled Boar,340,2560,Wet,none,no,normal
+2022-05-08,Roxas,Grower,339,2720,Wet,mild,no,high
+2022-05-08,San Teodoro,Piglets,296,2920,Wet,mild,no,normal
+2022-05-08,Naujan,Finisher,419,2520,Wet,mild,no,normal
+2022-05-08,Socorro,Culled Sow,349,2620,Wet,mild,no,normal
+2022-05-08,Pola,Culled Boar,342,2570,Wet,mild,no,high
+2022-05-09,Pinamalayan,Grower,341,2730,Wet,none,no,normal
+2022-05-09,Gloria,Piglets,298,2930,Wet,none,no,normal
+2022-05-09,Bansud,Finisher,421,2530,Wet,none,no,high
+2022-05-09,Bongabong,Culled Sow,351,2630,Wet,none,no,low
+2022-05-09,Bulalacao,Culled Boar,344,2580,Wet,none,no,normal
+2022-05-10,Calapan City,Grower,343,2740,Wet,none,no,normal
+2022-05-10,Puerto Galera,Piglets,300,2940,Wet,none,no,high
+2022-05-10,Victoria,Finisher,423,2540,Wet,none,no,normal
+2022-05-10,Baco,Culled Sow,353,2640,Wet,none,no,normal
+2022-05-10,Roxas,Culled Boar,346,2590,Wet,none,no,low
+2022-05-11,San Teodoro,Grower,345,2750,Wet,outbreak,no,low
+2022-05-11,Naujan,Piglets,302,2950,Wet,outbreak,no,low
+2022-05-11,Socorro,Finisher,425,2550,Wet,outbreak,no,low
+2022-05-11,Pola,Culled Sow,355,2650,Wet,outbreak,no,low
+2022-05-11,Pinamalayan,Culled Boar,348,2600,Wet,outbreak,no,low
+2022-05-12,Gloria,Grower,347,2760,Wet,none,no,normal
+2022-05-12,Bansud,Piglets,304,2960,Wet,none,no,normal
+2022-05-12,Bongabong,Finisher,427,2560,Wet,none,no,high
+2022-05-12,Bulalacao,Culled Sow,357,2660,Wet,none,no,normal
+2022-05-12,Calapan City,Culled Boar,350,2610,Wet,none,no,high
+2022-05-13,Puerto Galera,Grower,349,2770,Wet,none,no,normal
+2022-05-13,Victoria,Piglets,306,2970,Wet,none,no,high
+2022-05-13,Baco,Finisher,429,2570,Wet,none,no,normal
+2022-05-13,Roxas,Culled Sow,359,2670,Wet,none,no,normal
+2022-05-13,San Teodoro,Culled Boar,352,2620,Wet,none,no,low
+2022-05-14,Naujan,Grower,351,2780,Wet,mild,no,high
+2022-05-14,Socorro,Piglets,308,2980,Wet,mild,no,normal
+2022-05-14,Pola,Finisher,431,2580,Wet,mild,no,normal
+2022-05-14,Pinamalayan,Culled Sow,361,2680,Wet,mild,no,normal
+2022-05-14,Gloria,Culled Boar,354,2630,Wet,mild,no,high
+2022-05-15,Bansud,Grower,353,2790,Wet,none,no,normal
+2022-05-15,Bongabong,Piglets,310,2990,Wet,none,no,normal
+2022-05-15,Bulalacao,Finisher,433,2590,Wet,none,no,high
+2022-05-15,Calapan City,Culled Sow,363,2690,Wet,none,no,low
+2022-05-15,Puerto Galera,Culled Boar,356,2640,Wet,none,no,normal
+2022-05-16,Victoria,Grower,355,2800,Wet,none,no,normal
+2022-05-16,Baco,Piglets,312,3000,Wet,none,no,high
+2022-05-16,Roxas,Finisher,435,2600,Wet,none,no,normal
+2022-05-16,San Teodoro,Culled Sow,365,2700,Wet,none,no,normal
+2022-05-16,Naujan,Culled Boar,358,2650,Wet,none,no,low
+2022-05-17,Socorro,Grower,357,2810,Wet,outbreak,no,low
+2022-05-17,Pola,Piglets,314,3010,Wet,outbreak,no,low
+2022-05-17,Pinamalayan,Finisher,437,2610,Wet,outbreak,no,low
+2022-05-17,Gloria,Culled Sow,367,2710,Wet,outbreak,no,low
+2022-05-17,Bansud,Culled Boar,360,2660,Wet,outbreak,no,low
+2022-05-18,Bongabong,Grower,359,2820,Wet,none,no,high
+2022-05-18,Bulalacao,Piglets,316,3020,Wet,none,no,normal
+2022-05-18,Calapan City,Finisher,439,2620,Wet,none,no,normal
+2022-05-18,Puerto Galera,Culled Sow,369,2720,Wet,none,no,normal
+2022-05-18,Victoria,Culled Boar,362,2670,Wet,none,no,high
+2022-05-19,Baco,Grower,361,2830,Wet,none,no,normal
+2022-05-19,Roxas,Piglets,318,3030,Wet,none,no,normal
+2022-05-19,San Teodoro,Finisher,441,2630,Wet,none,no,high
+2022-05-19,Naujan,Culled Sow,371,2730,Wet,none,no,low
+2022-05-19,Socorro,Culled Boar,364,2680,Wet,none,no,normal
+2022-05-20,Pola,Grower,363,2840,Wet,mild,no,normal
+2022-05-20,Pinamalayan,Piglets,320,3040,Wet,mild,no,normal
+2022-05-20,Gloria,Finisher,443,2640,Wet,mild,no,high
+2022-05-20,Bansud,Culled Sow,373,2740,Wet,mild,no,normal
+2022-05-20,Bongabong,Culled Boar,366,2690,Wet,mild,no,high
+2022-05-21,Bulalacao,Grower,365,2850,Wet,none,no,normal
+2022-05-21,Calapan City,Piglets,322,3050,Wet,none,no,high
+2022-05-21,Puerto Galera,Finisher,445,2650,Wet,none,no,normal
+2022-05-21,Victoria,Culled Sow,375,2750,Wet,none,no,normal
+2022-05-21,Baco,Culled Boar,368,2700,Wet,none,no,low
+2022-05-22,Roxas,Grower,367,2860,Wet,none,no,high
+2022-05-22,San Teodoro,Piglets,324,3060,Wet,none,no,normal
+2022-05-22,Naujan,Finisher,447,2660,Wet,none,no,normal
+2022-05-22,Socorro,Culled Sow,377,2760,Wet,none,no,normal
+2022-05-22,Pola,Culled Boar,370,2710,Wet,none,no,high
+2022-05-23,Pinamalayan,Grower,369,2870,Wet,outbreak,no,low
+2022-05-23,Gloria,Piglets,326,3070,Wet,outbreak,no,low
+2022-05-23,Bansud,Finisher,449,2670,Wet,outbreak,no,low
+2022-05-23,Bongabong,Culled Sow,379,2770,Wet,outbreak,no,low
+2022-05-23,Bulalacao,Culled Boar,372,2720,Wet,outbreak,no,low
+2022-05-24,Calapan City,Grower,371,2880,Wet,none,no,normal
+2022-05-24,Puerto Galera,Piglets,328,3080,Wet,none,no,high
+2022-05-24,Victoria,Finisher,451,2680,Wet,none,no,normal
+2022-05-24,Baco,Culled Sow,381,2780,Wet,none,no,normal
+2022-05-24,Roxas,Culled Boar,374,2730,Wet,none,no,low
+2022-05-25,San Teodoro,Grower,373,2890,Wet,none,no,high
+2022-05-25,Naujan,Piglets,330,3090,Wet,none,no,normal
+2022-05-25,Socorro,Finisher,453,2690,Wet,none,no,normal
+2022-05-25,Pola,Culled Sow,383,2790,Wet,none,no,normal
+2022-05-25,Pinamalayan,Culled Boar,376,2740,Wet,none,no,high
+2022-05-26,Gloria,Grower,375,2900,Wet,mild,no,normal
+2022-05-26,Bansud,Piglets,332,3100,Wet,mild,no,normal
+2022-05-26,Bongabong,Finisher,455,2700,Wet,mild,no,high
+2022-05-26,Bulalacao,Culled Sow,385,2800,Wet,mild,no,normal
+2022-05-26,Calapan City,Culled Boar,378,2750,Wet,mild,no,high
+2022-05-27,Puerto Galera,Grower,377,2910,Wet,none,no,normal
+2022-05-27,Victoria,Piglets,334,3110,Wet,none,no,high
+2022-05-27,Baco,Finisher,457,2710,Wet,none,no,normal
+2022-05-27,Roxas,Culled Sow,387,2810,Wet,none,no,normal
+2022-05-27,San Teodoro,Culled Boar,380,2760,Wet,none,no,low
+2022-05-28,Naujan,Grower,379,2920,Wet,none,no,normal
+2022-05-28,Socorro,Piglets,336,3120,Wet,none,no,normal
+2022-05-28,Pola,Finisher,459,2720,Wet,none,no,high
+2022-05-28,Pinamalayan,Culled Sow,389,2820,Wet,none,no,low
+2022-05-28,Gloria,Culled Boar,382,2770,Wet,none,no,normal
+2022-05-29,Bansud,Grower,381,2930,Wet,outbreak,no,low
+2022-05-29,Bongabong,Piglets,338,3130,Wet,outbreak,no,low
+2022-05-29,Bulalacao,Finisher,461,2730,Wet,outbreak,no,low
+2022-05-29,Calapan City,Culled Sow,391,2830,Wet,outbreak,no,low
+2022-05-29,Puerto Galera,Culled Boar,384,2780,Wet,outbreak,no,low
+2022-05-30,Victoria,Grower,383,2940,Wet,none,no,normal
+2022-05-30,Baco,Piglets,340,3140,Wet,none,no,high
+2022-05-30,Roxas,Finisher,463,2740,Wet,none,no,normal
+2022-05-30,San Teodoro,Culled Sow,393,2840,Wet,none,no,normal
+2022-05-30,Naujan,Culled Boar,386,2790,Wet,none,no,low
+2022-05-31,Socorro,Grower,385,2950,Wet,none,no,high
+2022-05-31,Pola,Piglets,342,3150,Wet,none,no,normal
+2022-05-31,Pinamalayan,Finisher,465,2750,Wet,none,no,normal
+2022-05-31,Gloria,Culled Sow,395,2850,Wet,none,no,normal
+2022-05-31,Bansud,Culled Boar,388,2800,Wet,none,no,high
+2022-06-01,Bongabong,Grower,387,2960,Wet,none,no,normal
+2022-06-01,Bulalacao,Piglets,344,3160,Wet,none,no,high
+2022-06-01,Calapan City,Finisher,467,2760,Wet,none,no,normal
+2022-06-01,Puerto Galera,Culled Sow,397,2860,Wet,none,no,normal
+2022-06-01,Victoria,Culled Boar,390,2810,Wet,none,no,low
+2022-06-02,Baco,Grower,389,2970,Wet,mild,no,normal
+2022-06-02,Roxas,Piglets,346,3170,Wet,mild,no,normal
+2022-06-02,San Teodoro,Finisher,469,2770,Wet,mild,no,high
+2022-06-02,Naujan,Culled Sow,399,2870,Wet,mild,no,normal
+2022-06-02,Socorro,Culled Boar,392,2820,Wet,mild,no,high
+2022-06-03,Pola,Grower,391,2980,Wet,none,no,normal
+2022-06-03,Pinamalayan,Piglets,348,3180,Wet,none,no,normal
+2022-06-03,Gloria,Finisher,471,2780,Wet,none,no,high
+2022-06-03,Bansud,Culled Sow,401,2880,Wet,none,no,low
+2022-06-03,Bongabong,Culled Boar,394,2830,Wet,none,no,normal
+2022-06-04,Bulalacao,Grower,393,2990,Wet,none,no,high
+2022-06-04,Calapan City,Piglets,350,3190,Wet,none,no,normal
+2022-06-04,Puerto Galera,Finisher,473,2790,Wet,none,no,normal
+2022-06-04,Victoria,Culled Sow,403,2890,Wet,none,no,normal
+2022-06-04,Baco,Culled Boar,396,2840,Wet,none,no,high
+2022-06-05,Roxas,Grower,395,3000,Wet,outbreak,no,low
+2022-06-05,San Teodoro,Piglets,352,3200,Wet,outbreak,no,low
+2022-06-05,Naujan,Finisher,475,2800,Wet,outbreak,no,low
+2022-06-05,Socorro,Culled Sow,405,2900,Wet,outbreak,no,low
+2022-06-05,Pola,Culled Boar,398,2850,Wet,outbreak,no,low
+2022-06-06,Pinamalayan,Grower,397,3010,Wet,none,no,normal
+2022-06-06,Gloria,Piglets,354,3210,Wet,none,no,high
+2022-06-06,Bansud,Finisher,477,2810,Wet,none,no,normal
+2022-06-06,Bongabong,Culled Sow,407,2910,Wet,none,no,normal
+2022-06-06,Bulalacao,Culled Boar,400,2860,Wet,none,no,high
+2022-06-07,Calapan City,Grower,399,3020,Wet,none,no,normal
+2022-06-07,Puerto Galera,Piglets,356,3220,Wet,none,no,normal
+2022-06-07,Victoria,Finisher,479,2820,Wet,none,no,high
+2022-06-07,Baco,Culled Sow,409,2920,Wet,none,no,low
+2022-06-07,Roxas,Culled Boar,402,2870,Wet,none,no,normal
+2022-06-08,San Teodoro,Grower,401,3030,Wet,mild,no,high
+2022-06-08,Naujan,Piglets,358,3230,Wet,mild,no,normal
+2022-06-08,Socorro,Finisher,481,2830,Wet,mild,no,normal
+2022-06-08,Pola,Culled Sow,411,2930,Wet,mild,no,normal
+2022-06-08,Pinamalayan,Culled Boar,404,2880,Wet,mild,no,high
+2022-06-09,Gloria,Grower,403,3040,Wet,none,no,normal
+2022-06-09,Bansud,Piglets,360,3240,Wet,none,no,normal
+2022-06-09,Bongabong,Finisher,483,2840,Wet,none,no,high
+2022-06-09,Bulalacao,Culled Sow,413,2940,Wet,none,no,low
+2022-06-09,Calapan City,Culled Boar,406,2890,Wet,none,no,normal
+2022-06-10,Puerto Galera,Grower,405,3050,Wet,none,no,normal
+2022-06-10,Victoria,Piglets,362,3250,Wet,none,no,high
+2022-06-10,Baco,Finisher,485,2850,Wet,none,no,normal
+2022-06-10,Roxas,Culled Sow,415,2950,Wet,none,no,normal
+2022-06-10,San Teodoro,Culled Boar,408,2900,Wet,none,no,low
+2022-06-11,Naujan,Grower,407,3060,Wet,outbreak,no,low
+2022-06-11,Socorro,Piglets,364,3260,Wet,outbreak,no,low
+2022-06-11,Pola,Finisher,487,2860,Wet,outbreak,no,low
+2022-06-11,Pinamalayan,Culled Sow,417,2960,Wet,outbreak,no,low
+2022-06-11,Gloria,Culled Boar,410,2910,Wet,outbreak,no,low
+2022-06-12,Bansud,Grower,409,3070,Wet,none,no,normal
+2022-06-12,Bongabong,Piglets,366,3270,Wet,none,no,normal
+2022-06-12,Bulalacao,Finisher,489,2870,Wet,none,no,high
+2022-06-12,Calapan City,Culled Sow,419,2970,Wet,none,no,low
+2022-06-12,Puerto Galera,Culled Boar,412,2920,Wet,none,no,normal
+2022-06-13,Victoria,Grower,411,3080,Wet,none,no,normal
+2022-06-13,Baco,Piglets,368,3280,Wet,none,no,high
+2022-06-13,Roxas,Finisher,491,2880,Wet,none,no,normal
+2022-06-13,San Teodoro,Culled Sow,421,2980,Wet,none,no,normal
+2022-06-13,Naujan,Culled Boar,414,2930,Wet,none,no,low
+2022-06-14,Socorro,Grower,413,3090,Wet,mild,no,high
+2022-06-14,Pola,Piglets,370,3290,Wet,mild,no,normal
+2022-06-14,Pinamalayan,Finisher,493,2890,Wet,mild,no,normal
+2022-06-14,Gloria,Culled Sow,423,2990,Wet,mild,no,normal
+2022-06-14,Bansud,Culled Boar,416,2940,Wet,mild,no,high
+2022-06-15,Bongabong,Grower,415,3100,Wet,none,no,normal
+2022-06-15,Bulalacao,Piglets,372,3300,Wet,none,no,normal
+2022-06-15,Calapan City,Finisher,495,2900,Wet,none,no,high
+2022-06-15,Puerto Galera,Culled Sow,425,3000,Wet,none,no,normal
+2022-06-15,Victoria,Culled Boar,418,2950,Wet,none,no,low
+2022-06-16,Baco,Grower,417,3110,Wet,none,no,normal
+2022-06-16,Roxas,Piglets,374,3310,Wet,none,no,high
+2022-06-16,San Teodoro,Finisher,497,2910,Wet,none,no,normal
+2022-06-16,Naujan,Culled Sow,427,3010,Wet,none,no,normal
+2022-06-16,Socorro,Culled Boar,420,2960,Wet,none,no,high
+2022-06-17,Pola,Grower,419,3120,Wet,outbreak,no,low
+2022-06-17,Pinamalayan,Piglets,376,3320,Wet,outbreak,no,low
+2022-06-17,Gloria,Finisher,499,2920,Wet,outbreak,no,low
+2022-06-17,Bansud,Culled Sow,429,3020,Wet,outbreak,no,low
+2022-06-17,Bongabong,Culled Boar,422,2970,Wet,outbreak,no,low
+2022-06-18,Bulalacao,Grower,421,3130,Wet,none,no,normal
+2022-06-18,Calapan City,Piglets,378,3330,Wet,none,no,normal
+2022-06-18,Puerto Galera,Finisher,501,2930,Wet,none,no,high
+2022-06-18,Victoria,Culled Sow,431,3030,Wet,none,no,low
+2022-06-18,Baco,Culled Boar,424,2980,Wet,none,no,normal
+2022-06-19,Roxas,Grower,423,3140,Wet,none,no,high
+2022-06-19,San Teodoro,Piglets,380,3340,Wet,none,no,normal
+2022-06-19,Naujan,Finisher,503,2940,Wet,none,no,normal
+2022-06-19,Socorro,Culled Sow,433,3040,Wet,none,no,normal
+2022-06-19,Pola,Culled Boar,426,2990,Wet,none,no,high
+2022-06-20,Pinamalayan,Grower,425,3150,Wet,mild,no,normal
+2022-06-20,Gloria,Piglets,382,3350,Wet,mild,no,normal
+2022-06-20,Bansud,Finisher,505,2950,Wet,mild,no,high
+2022-06-20,Bongabong,Culled Sow,435,3050,Wet,mild,no,normal
+2022-06-20,Bulalacao,Culled Boar,428,3000,Wet,mild,no,high
+2022-06-21,Calapan City,Grower,427,3160,Wet,none,no,normal
+2022-06-21,Puerto Galera,Piglets,384,3360,Wet,none,no,high
+2022-06-21,Victoria,Finisher,507,2960,Wet,none,no,normal
+2022-06-21,Baco,Culled Sow,437,3060,Wet,none,no,normal
+2022-06-21,Roxas,Culled Boar,430,3010,Wet,none,no,low
+2022-06-22,San Teodoro,Grower,429,3170,Wet,none,no,high
+2022-06-22,Naujan,Piglets,386,3370,Wet,none,no,normal
+2022-06-22,Socorro,Finisher,509,2970,Wet,none,no,normal
+2022-06-22,Pola,Culled Sow,439,3070,Wet,none,no,normal
+2022-06-22,Pinamalayan,Culled Boar,432,3020,Wet,none,no,high
+2022-06-23,Gloria,Grower,431,3180,Wet,outbreak,no,low
+2022-06-23,Bansud,Piglets,388,3380,Wet,outbreak,no,low
+2022-06-23,Bongabong,Finisher,511,2980,Wet,outbreak,no,low
+2022-06-23,Bulalacao,Culled Sow,441,3080,Wet,outbreak,no,low
+2022-06-23,Calapan City,Culled Boar,434,3030,Wet,outbreak,no,low
+2022-06-24,Puerto Galera,Grower,433,3190,Wet,none,no,normal
+2022-06-24,Victoria,Piglets,390,3390,Wet,none,no,high
+2022-06-24,Baco,Finisher,513,2990,Wet,none,no,normal
+2022-06-24,Roxas,Culled Sow,443,3090,Wet,none,no,normal
+2022-06-24,San Teodoro,Culled Boar,436,3040,Wet,none,no,low
+2022-06-25,Naujan,Grower,435,3200,Wet,none,no,normal
+2022-06-25,Socorro,Piglets,392,3400,Wet,none,no,normal
+2022-06-25,Pola,Finisher,515,3000,Wet,none,no,high
+2022-06-25,Pinamalayan,Culled Sow,445,3100,Wet,none,no,low
+2022-06-25,Gloria,Culled Boar,438,3050,Wet,none,no,normal
+2022-06-26,Bansud,Grower,437,3210,Wet,none,no,normal
+2022-06-26,Bongabong,Piglets,394,3410,Wet,none,no,normal
+2022-06-26,Bulalacao,Finisher,517,3010,Wet,none,no,high
+2022-06-26,Calapan City,Culled Sow,447,3110,Wet,none,no,low
+2022-06-26,Puerto Galera,Culled Boar,440,3060,Wet,none,no,normal
+2022-06-27,Victoria,Grower,439,3220,Wet,mild,no,normal
+2022-06-27,Baco,Piglets,396,3420,Wet,mild,no,high
+2022-06-27,Roxas,Finisher,519,3020,Wet,mild,no,normal
+2022-06-27,San Teodoro,Culled Sow,449,3120,Wet,mild,no,normal
+2022-06-27,Naujan,Culled Boar,442,3070,Wet,mild,no,high
+2022-06-28,Socorro,Grower,441,3230,Wet,none,no,normal
+2022-06-28,Pola,Piglets,398,3430,Wet,none,no,normal
+2022-06-28,Pinamalayan,Finisher,521,3030,Wet,none,no,high
+2022-06-28,Gloria,Culled Sow,451,3130,Wet,none,no,low
+2022-06-28,Bansud,Culled Boar,444,3080,Wet,none,no,normal
+2022-06-29,Bongabong,Grower,443,3240,Wet,none,no,high
+2022-06-29,Bulalacao,Piglets,400,3440,Wet,none,no,normal
+2022-06-29,Calapan City,Finisher,523,3040,Wet,none,no,normal
+2022-06-29,Puerto Galera,Culled Sow,453,3140,Wet,none,no,normal
+2022-06-29,Victoria,Culled Boar,446,3090,Wet,none,no,low
+2022-06-30,Baco,Grower,445,3250,Wet,outbreak,no,low
+2022-06-30,Roxas,Piglets,402,3450,Wet,outbreak,no,low
+2022-06-30,San Teodoro,Finisher,525,3050,Wet,outbreak,no,low
+2022-06-30,Naujan,Culled Sow,455,3150,Wet,outbreak,no,low
+2022-06-30,Socorro,Culled Boar,448,3100,Wet,outbreak,no,low
+2022-07-01,Pola,Grower,447,3260,Wet,none,no,normal
+2022-07-01,Pinamalayan,Piglets,404,3460,Wet,none,no,high
+2022-07-01,Gloria,Finisher,527,3060,Wet,none,no,normal
+2022-07-01,Bansud,Culled Sow,457,3160,Wet,none,no,normal
+2022-07-01,Bongabong,Culled Boar,450,3110,Wet,none,no,low
+2022-07-02,Bulalacao,Grower,449,3270,Wet,mild,no,normal
+2022-07-02,Calapan City,Piglets,406,3470,Wet,mild,no,normal
+2022-07-02,Puerto Galera,Finisher,529,3070,Wet,mild,no,high
+2022-07-02,Victoria,Culled Sow,459,3170,Wet,mild,no,normal
+2022-07-02,Baco,Culled Boar,452,3120,Wet,mild,no,high
+2022-07-03,Roxas,Grower,451,3280,Wet,none,no,normal
+2022-07-03,San Teodoro,Piglets,408,3480,Wet,none,no,normal
+2022-07-03,Naujan,Finisher,531,3080,Wet,none,no,high
+2022-07-03,Socorro,Culled Sow,461,3180,Wet,none,no,low
+2022-07-03,Pola,Culled Boar,454,3130,Wet,none,no,normal
+2022-07-04,Pinamalayan,Grower,453,3290,Wet,none,no,high
+2022-07-04,Gloria,Piglets,410,3490,Wet,none,no,normal
+2022-07-04,Bansud,Finisher,533,3090,Wet,none,no,normal
+2022-07-04,Bongabong,Culled Sow,463,3190,Wet,none,no,normal
+2022-07-04,Bulalacao,Culled Boar,456,3140,Wet,none,no,high
+2022-07-05,Calapan City,Grower,455,3300,Wet,outbreak,no,low
+2022-07-05,Puerto Galera,Piglets,412,3500,Wet,outbreak,no,low
+2022-07-05,Victoria,Finisher,535,3100,Wet,outbreak,no,low
+2022-07-05,Baco,Culled Sow,465,3200,Wet,outbreak,no,low
+2022-07-05,Roxas,Culled Boar,458,3150,Wet,outbreak,no,low
+2022-07-06,San Teodoro,Grower,457,3310,Wet,none,no,normal
+2022-07-06,Naujan,Piglets,414,3510,Wet,none,no,high
+2022-07-06,Socorro,Finisher,537,3110,Wet,none,no,normal
+2022-07-06,Pola,Culled Sow,467,3210,Wet,none,no,normal
+2022-07-06,Pinamalayan,Culled Boar,460,3160,Wet,none,no,low
+2022-07-07,Gloria,Grower,459,3320,Wet,none,no,high
+2022-07-07,Bansud,Piglets,416,3520,Wet,none,no,normal
+2022-07-07,Bongabong,Finisher,539,3120,Wet,none,no,normal
+2022-07-07,Bulalacao,Culled Sow,469,3220,Wet,none,no,normal
+2022-07-07,Calapan City,Culled Boar,462,3170,Wet,none,no,high
+2022-07-08,Puerto Galera,Grower,461,3330,Wet,mild,no,normal
+2022-07-08,Victoria,Piglets,418,3530,Wet,mild,no,normal
+2022-07-08,Baco,Finisher,541,3130,Wet,mild,no,high
+2022-07-08,Roxas,Culled Sow,471,3230,Wet,mild,no,normal
+2022-07-08,San Teodoro,Culled Boar,464,3180,Wet,mild,no,high
+2022-07-09,Naujan,Grower,463,3340,Wet,none,no,normal
+2022-07-09,Socorro,Piglets,420,3540,Wet,none,no,normal
+2022-07-09,Pola,Finisher,543,3140,Wet,none,no,high
+2022-07-09,Pinamalayan,Culled Sow,473,3240,Wet,none,no,low
+2022-07-09,Gloria,Culled Boar,466,3190,Wet,none,no,normal
+2022-07-10,Bansud,Grower,465,3350,Wet,none,no,normal
+2022-07-10,Bongabong,Piglets,422,3550,Wet,none,no,high
+2022-07-10,Bulalacao,Finisher,545,3150,Wet,none,no,normal
+2022-07-10,Calapan City,Culled Sow,475,3250,Wet,none,no,normal
+2022-07-10,Puerto Galera,Culled Boar,468,3200,Wet,none,no,low
+2022-07-11,Victoria,Grower,467,3360,Wet,outbreak,no,low
+2022-07-11,Baco,Piglets,424,3560,Wet,outbreak,no,low
+2022-07-11,Roxas,Finisher,547,3160,Wet,outbreak,no,low
+2022-07-11,San Teodoro,Culled Sow,477,3260,Wet,outbreak,no,low
+2022-07-11,Naujan,Culled Boar,470,3210,Wet,outbreak,no,low
+2022-07-12,Socorro,Grower,469,3370,Wet,none,no,high
+2022-07-12,Pola,Piglets,426,3570,Wet,none,no,normal
+2022-07-12,Pinamalayan,Finisher,549,3170,Wet,none,no,normal
+2022-07-12,Gloria,Culled Sow,479,3270,Wet,none,no,normal
+2022-07-12,Bansud,Culled Boar,472,3220,Wet,none,no,high
+2022-07-13,Bongabong,Grower,471,3380,Wet,none,no,normal
+2022-07-13,Bulalacao,Piglets,428,3580,Wet,none,no,normal
+2022-07-13,Calapan City,Finisher,551,3180,Wet,none,no,high
+2022-07-13,Puerto Galera,Culled Sow,481,3280,Wet,none,no,low
+2022-07-13,Victoria,Culled Boar,474,3230,Wet,none,no,normal
+2022-07-14,Baco,Grower,473,3390,Wet,mild,no,normal
+2022-07-14,Roxas,Piglets,430,3590,Wet,mild,no,high
+2022-07-14,San Teodoro,Finisher,553,3190,Wet,mild,no,normal
+2022-07-14,Naujan,Culled Sow,483,3290,Wet,mild,no,normal
+2022-07-14,Socorro,Culled Boar,476,3240,Wet,mild,no,high
+2022-07-15,Pola,Grower,475,3400,Wet,none,no,normal
+2022-07-15,Pinamalayan,Piglets,432,3600,Wet,none,no,normal
+2022-07-15,Gloria,Finisher,555,3200,Wet,none,no,high
+2022-07-15,Bansud,Culled Sow,485,3300,Wet,none,no,low
+2022-07-15,Bongabong,Culled Boar,478,3250,Wet,none,no,normal
+2022-07-16,Bulalacao,Grower,477,3410,Wet,none,no,high
+2022-07-16,Calapan City,Piglets,434,3610,Wet,none,no,normal
+2022-07-16,Puerto Galera,Finisher,557,3210,Wet,none,no,normal
+2022-07-16,Victoria,Culled Sow,487,3310,Wet,none,no,normal
+2022-07-16,Baco,Culled Boar,480,3260,Wet,none,no,high
+2022-07-17,Roxas,Grower,479,3420,Wet,outbreak,no,low
+2022-07-17,San Teodoro,Piglets,436,3620,Wet,outbreak,no,low
+2022-07-17,Naujan,Finisher,559,3220,Wet,outbreak,no,low
+2022-07-17,Socorro,Culled Sow,489,3320,Wet,outbreak,no,low
+2022-07-17,Pola,Culled Boar,482,3270,Wet,outbreak,no,low
+2022-07-18,Pinamalayan,Grower,481,3430,Wet,none,no,normal
+2022-07-18,Gloria,Piglets,438,3630,Wet,none,no,normal
+2022-07-18,Bansud,Finisher,561,3230,Wet,none,no,high
+2022-07-18,Bongabong,Culled Sow,491,3330,Wet,none,no,low
+2022-07-18,Bulalacao,Culled Boar,484,3280,Wet,none,no,normal
+2022-07-19,Calapan City,Grower,483,3440,Wet,none,no,normal
+2022-07-19,Puerto Galera,Piglets,440,3640,Wet,none,no,high
+2022-07-19,Victoria,Finisher,563,3240,Wet,none,no,normal
+2022-07-19,Baco,Culled Sow,493,3340,Wet,none,no,normal
+2022-07-19,Roxas,Culled Boar,486,3290,Wet,none,no,low
+2022-07-20,San Teodoro,Grower,485,3450,Wet,mild,no,high
+2022-07-20,Naujan,Piglets,442,3650,Wet,mild,no,normal
+2022-07-20,Socorro,Finisher,565,3250,Wet,mild,no,normal
+2022-07-20,Pola,Culled Sow,495,3350,Wet,mild,no,normal
+2022-07-20,Pinamalayan,Culled Boar,488,3300,Wet,mild,no,high
+2022-07-21,Gloria,Grower,487,3460,Wet,none,no,normal
+2022-07-21,Bansud,Piglets,444,3660,Wet,none,no,normal
+2022-07-21,Bongabong,Finisher,567,3260,Wet,none,no,high
+2022-07-21,Bulalacao,Culled Sow,497,3360,Wet,none,no,low
+2022-07-21,Calapan City,Culled Boar,490,3310,Wet,none,no,normal
+2022-07-22,Puerto Galera,Grower,489,3470,Wet,none,no,normal
+2022-07-22,Victoria,Piglets,446,3670,Wet,none,no,high
+2022-07-22,Baco,Finisher,569,3270,Wet,none,no,normal
+2022-07-22,Roxas,Culled Sow,499,3370,Wet,none,no,normal
+2022-07-22,San Teodoro,Culled Boar,492,3320,Wet,none,no,low
+2022-07-23,Naujan,Grower,491,3480,Wet,outbreak,no,low
+2022-07-23,Socorro,Piglets,448,3680,Wet,outbreak,no,low
+2022-07-23,Pola,Finisher,571,3280,Wet,outbreak,no,low
+2022-07-23,Pinamalayan,Culled Sow,501,3380,Wet,outbreak,no,low
+2022-07-23,Gloria,Culled Boar,494,3330,Wet,outbreak,no,low
+2022-07-24,Bansud,Grower,493,3490,Wet,none,no,normal
+2022-07-24,Bongabong,Piglets,450,3690,Wet,none,no,normal
+2022-07-24,Bulalacao,Finisher,573,3290,Wet,none,no,high
+2022-07-24,Calapan City,Culled Sow,503,3390,Wet,none,no,low
+2022-07-24,Puerto Galera,Culled Boar,496,3340,Wet,none,no,normal
+2022-07-25,Victoria,Grower,495,3500,Wet,none,no,normal
+2022-07-25,Baco,Piglets,452,3700,Wet,none,no,high
+2022-07-25,Roxas,Finisher,575,3300,Wet,none,no,normal
+2022-07-25,San Teodoro,Culled Sow,505,3400,Wet,none,no,normal
+2022-07-25,Naujan,Culled Boar,498,3350,Wet,none,no,low
+2022-07-26,Socorro,Grower,497,3510,Wet,mild,no,high
+2022-07-26,Pola,Piglets,454,3710,Wet,mild,no,normal
+2022-07-26,Pinamalayan,Finisher,577,3310,Wet,mild,no,normal
+2022-07-26,Gloria,Culled Sow,507,3410,Wet,mild,no,normal
+2022-07-26,Bansud,Culled Boar,500,3360,Wet,mild,no,high
+2022-07-27,Bongabong,Grower,499,3520,Wet,none,no,normal
+2022-07-27,Bulalacao,Piglets,456,3720,Wet,none,no,normal
+2022-07-27,Calapan City,Finisher,579,3320,Wet,none,no,high
+2022-07-27,Puerto Galera,Culled Sow,509,3420,Wet,none,no,low
+2022-07-27,Victoria,Culled Boar,502,3370,Wet,none,no,normal
+2022-07-28,Baco,Grower,501,3530,Wet,none,no,normal
+2022-07-28,Roxas,Piglets,458,3730,Wet,none,no,high
+2022-07-28,San Teodoro,Finisher,581,3330,Wet,none,no,normal
+2022-07-28,Naujan,Culled Sow,511,3430,Wet,none,no,normal
+2022-07-28,Socorro,Culled Boar,504,3380,Wet,none,no,high
+2022-07-29,Pola,Grower,503,3540,Wet,outbreak,no,low
+2022-07-29,Pinamalayan,Piglets,460,3740,Wet,outbreak,no,low
+2022-07-29,Gloria,Finisher,583,3340,Wet,outbreak,no,low
+2022-07-29,Bansud,Culled Sow,513,3440,Wet,outbreak,no,low
+2022-07-29,Bongabong,Culled Boar,506,3390,Wet,outbreak,no,low
+2022-07-30,Bulalacao,Grower,505,3550,Wet,none,no,normal
+2022-07-30,Calapan City,Piglets,462,3750,Wet,none,no,normal
+2022-07-30,Puerto Galera,Finisher,585,3350,Wet,none,no,high
+2022-07-30,Victoria,Culled Sow,515,3450,Wet,none,no,low
+2022-07-30,Baco,Culled Boar,508,3400,Wet,none,no,normal
+2022-07-31,Roxas,Grower,507,3560,Wet,none,no,high
+2022-07-31,San Teodoro,Piglets,464,3760,Wet,none,no,normal
+2022-07-31,Naujan,Finisher,587,3360,Wet,none,no,normal
+2022-07-31,Socorro,Culled Sow,517,3460,Wet,none,no,normal
+2022-07-31,Pola,Culled Boar,510,3410,Wet,none,no,high
+2022-08-01,Pinamalayan,Grower,509,3570,Wet,none,no,normal
+2022-08-01,Gloria,Piglets,466,3770,Wet,none,no,high
+2022-08-01,Bansud,Finisher,589,3370,Wet,none,no,normal
+2022-08-01,Bongabong,Culled Sow,519,3470,Wet,none,no,normal
+2022-08-01,Bulalacao,Culled Boar,512,3420,Wet,none,no,low
+2022-08-02,Calapan City,Grower,511,3580,Wet,mild,no,normal
+2022-08-02,Puerto Galera,Piglets,468,3780,Wet,mild,no,normal
+2022-08-02,Victoria,Finisher,591,3380,Wet,mild,no,high
+2022-08-02,Baco,Culled Sow,521,3480,Wet,mild,no,normal
+2022-08-02,Roxas,Culled Boar,514,3430,Wet,mild,no,high
+2022-08-03,San Teodoro,Grower,513,3590,Wet,none,no,normal
+2022-08-03,Naujan,Piglets,470,3790,Wet,none,no,normal
+2022-08-03,Socorro,Finisher,593,3390,Wet,none,no,high
+2022-08-03,Pola,Culled Sow,523,3490,Wet,none,no,low
+2022-08-03,Pinamalayan,Culled Boar,516,3440,Wet,none,no,normal
+2022-08-04,Gloria,Grower,515,3600,Wet,none,no,high
+2022-08-04,Bansud,Piglets,472,3800,Wet,none,no,normal
+2022-08-04,Bongabong,Finisher,595,3400,Wet,none,no,normal
+2022-08-04,Bulalacao,Culled Sow,525,3500,Wet,none,no,normal
+2022-08-04,Calapan City,Culled Boar,518,3450,Wet,none,no,high
+2022-08-05,Puerto Galera,Grower,517,3610,Wet,outbreak,no,low
+2022-08-05,Victoria,Piglets,474,3810,Wet,outbreak,no,low
+2022-08-05,Baco,Finisher,597,3410,Wet,outbreak,no,low
+2022-08-05,Roxas,Culled Sow,527,3510,Wet,outbreak,no,low
+2022-08-05,San Teodoro,Culled Boar,520,3460,Wet,outbreak,no,low
+2022-08-06,Naujan,Grower,519,3620,Wet,none,no,normal
+2022-08-06,Socorro,Piglets,476,3820,Wet,none,no,high
+2022-08-06,Pola,Finisher,599,3420,Wet,none,no,normal
+2022-08-06,Pinamalayan,Culled Sow,529,3520,Wet,none,no,normal
+2022-08-06,Gloria,Culled Boar,522,3470,Wet,none,no,low
+2022-08-07,Bansud,Grower,521,3630,Wet,none,no,normal
+2022-08-07,Bongabong,Piglets,478,3830,Wet,none,no,normal
+2022-08-07,Bulalacao,Finisher,601,3430,Wet,none,no,high
+2022-08-07,Calapan City,Culled Sow,531,3530,Wet,none,no,low
+2022-08-07,Puerto Galera,Culled Boar,524,3480,Wet,none,no,normal
+2022-08-08,Victoria,Grower,523,3640,Wet,none,no,normal
+2022-08-08,Baco,Piglets,480,3840,Wet,none,no,high
+2022-08-08,Roxas,Finisher,603,3440,Wet,none,no,normal
+2022-08-08,San Teodoro,Culled Sow,533,3540,Wet,none,no,normal
+2022-08-08,Naujan,Culled Boar,526,3490,Wet,none,no,low
+2022-08-09,Socorro,Grower,525,3650,Wet,mild,no,high
+2022-08-09,Pola,Piglets,482,3850,Wet,mild,no,normal
+2022-08-09,Pinamalayan,Finisher,605,3450,Wet,mild,no,normal
+2022-08-09,Gloria,Culled Sow,535,3550,Wet,mild,no,normal
+2022-08-09,Bansud,Culled Boar,528,3500,Wet,mild,no,high
+2022-08-10,Bongabong,Grower,527,3660,Wet,none,no,normal
+2022-08-10,Bulalacao,Piglets,484,3860,Wet,none,no,normal
+2022-08-10,Calapan City,Finisher,607,3460,Wet,none,no,high
+2022-08-10,Puerto Galera,Culled Sow,537,3560,Wet,none,no,low
+2022-08-10,Victoria,Culled Boar,530,3510,Wet,none,no,normal
+2022-08-11,Baco,Grower,529,3670,Wet,none,no,normal
+2022-08-11,Roxas,Piglets,486,3870,Wet,none,no,high
+2022-08-11,San Teodoro,Finisher,609,3470,Wet,none,no,normal
+2022-08-11,Naujan,Culled Sow,539,3570,Wet,none,no,normal
+2022-08-11,Socorro,Culled Boar,532,3520,Wet,none,no,high
+2022-08-12,Pola,Grower,531,3680,Wet,outbreak,no,low
+2022-08-12,Pinamalayan,Piglets,488,3880,Wet,outbreak,no,low
+2022-08-12,Gloria,Finisher,611,3480,Wet,outbreak,no,low
+2022-08-12,Bansud,Culled Sow,541,3580,Wet,outbreak,no,low
+2022-08-12,Bongabong,Culled Boar,534,3530,Wet,outbreak,no,low
+2022-08-13,Bulalacao,Grower,533,3690,Wet,none,no,normal
+2022-08-13,Calapan City,Piglets,490,3890,Wet,none,no,normal
+2022-08-13,Puerto Galera,Finisher,613,3490,Wet,none,no,high
+2022-08-13,Victoria,Culled Sow,543,3590,Wet,none,no,low
+2022-08-13,Baco,Culled Boar,536,3540,Wet,none,no,normal
+2022-08-14,Roxas,Grower,535,3700,Wet,none,no,high
+2022-08-14,San Teodoro,Piglets,492,3900,Wet,none,no,normal
+2022-08-14,Naujan,Finisher,615,3500,Wet,none,no,normal
+2022-08-14,Socorro,Culled Sow,545,3600,Wet,none,no,normal
+2022-08-14,Pola,Culled Boar,538,3550,Wet,none,no,high
+2022-08-15,Pinamalayan,Grower,537,3710,Wet,mild,no,normal
+2022-08-15,Gloria,Piglets,494,3910,Wet,mild,no,normal
+2022-08-15,Bansud,Finisher,617,3510,Wet,mild,no,high
+2022-08-15,Bongabong,Culled Sow,547,3610,Wet,mild,no,normal
+2022-08-15,Bulalacao,Culled Boar,540,3560,Wet,mild,no,high
+2022-08-16,Calapan City,Grower,539,3720,Wet,none,no,normal
+2022-08-16,Puerto Galera,Piglets,496,3920,Wet,none,no,high
+2022-08-16,Victoria,Finisher,619,3520,Wet,none,no,normal
+2022-08-16,Baco,Culled Sow,549,3620,Wet,none,no,normal
+2022-08-16,Roxas,Culled Boar,542,3570,Wet,none,no,low
+2022-08-17,San Teodoro,Grower,541,3730,Wet,none,no,high
+2022-08-17,Naujan,Piglets,498,3930,Wet,none,no,normal
+2022-08-17,Socorro,Finisher,621,3530,Wet,none,no,normal
+2022-08-17,Pola,Culled Sow,551,3630,Wet,none,no,normal
+2022-08-17,Pinamalayan,Culled Boar,544,3580,Wet,none,no,high
+2022-08-18,Gloria,Grower,543,3740,Wet,outbreak,no,low
+2022-08-18,Bansud,Piglets,500,3940,Wet,outbreak,no,low
+2022-08-18,Bongabong,Finisher,623,3540,Wet,outbreak,no,low
+2022-08-18,Bulalacao,Culled Sow,553,3640,Wet,outbreak,no,low
+2022-08-18,Calapan City,Culled Boar,546,3590,Wet,outbreak,no,low
+2022-08-19,Puerto Galera,Grower,545,3750,Wet,none,no,normal
+2022-08-19,Victoria,Piglets,502,3950,Wet,none,no,high
+2022-08-19,Baco,Finisher,625,3550,Wet,none,no,normal
+2022-08-19,Roxas,Culled Sow,555,3650,Wet,none,no,normal
+2022-08-19,San Teodoro,Culled Boar,548,3600,Wet,none,no,low
+2022-08-20,Naujan,Grower,547,3760,Wet,none,no,normal
+2022-08-20,Socorro,Piglets,504,3960,Wet,none,no,normal
+2022-08-20,Pola,Finisher,627,3560,Wet,none,no,high
+2022-08-20,Pinamalayan,Culled Sow,557,3660,Wet,none,no,low
+2022-08-20,Gloria,Culled Boar,550,3610,Wet,none,no,normal
+2022-09-01,Bansud,Grower,549,3770,Dry,none,no,normal
+2022-09-01,Bongabong,Piglets,506,3970,Dry,none,no,high
+2022-09-01,Bulalacao,Finisher,629,3570,Dry,none,no,normal
+2022-09-01,Calapan City,Culled Sow,559,3670,Dry,none,no,normal
+2022-09-01,Puerto Galera,Culled Boar,552,3620,Dry,none,no,low
+2022-09-15,Victoria,Grower,551,3780,Dry,mild,no,normal
+2022-09-15,Baco,Piglets,508,3980,Dry,mild,no,normal
+2022-09-15,Roxas,Finisher,631,3580,Dry,mild,no,high
+2022-09-15,San Teodoro,Culled Sow,561,3680,Dry,mild,no,normal
+2022-09-15,Naujan,Culled Boar,554,3630,Dry,mild,no,high
+2022-09-30,Socorro,Grower,553,3790,Dry,none,no,normal
+2022-09-30,Pola,Piglets,510,3990,Dry,none,no,normal
+2022-09-30,Pinamalayan,Finisher,633,3590,Dry,none,no,high
+2022-09-30,Gloria,Culled Sow,563,3690,Dry,none,no,low
+2022-09-30,Bansud,Culled Boar,556,3640,Dry,none,no,normal
+2022-10-01,Bongabong,Grower,555,3800,Dry,none,no,high
+2022-10-01,Bulalacao,Piglets,512,4000,Dry,none,no,normal
+2022-10-01,Calapan City,Finisher,635,3600,Dry,none,no,normal
+2022-10-01,Puerto Galera,Culled Sow,565,3700,Dry,none,no,normal
+2022-10-01,Victoria,Culled Boar,558,3650,Dry,none,no,high
+2022-10-15,Baco,Grower,557,3810,Dry,outbreak,no,low
+2022-10-15,Roxas,Piglets,514,4010,Dry,outbreak,no,low
+2022-10-15,San Teodoro,Finisher,637,3610,Dry,outbreak,no,low
+2022-10-15,Naujan,Culled Sow,567,3710,Dry,outbreak,no,low
+2022-10-15,Socorro,Culled Boar,560,3660,Dry,outbreak,no,low
+2022-10-31,Pola,Grower,559,3820,Dry,none,no,normal
+2022-10-31,Pinamalayan,Piglets,516,4020,Dry,none,no,high
+2022-10-31,Gloria,Finisher,639,3620,Dry,none,no,normal
+2022-10-31,Bansud,Culled Sow,569,3720,Dry,none,no,normal
+2022-10-31,Bongabong,Culled Boar,562,3670,Dry,none,no,low
+2022-11-01,Bulalacao,Grower,561,3830,Dry,none,no,normal
+2022-11-01,Calapan City,Piglets,518,4030,Dry,none,no,normal
+2022-11-01,Puerto Galera,Finisher,641,3630,Dry,none,no,high
+2022-11-01,Victoria,Culled Sow,571,3730,Dry,none,no,low
+2022-11-01,Baco,Culled Boar,564,3680,Dry,none,no,normal
+2022-11-15,Roxas,Grower,563,3840,Dry,mild,no,high
+2022-11-15,San Teodoro,Piglets,520,4040,Dry,mild,no,normal
+2022-11-15,Naujan,Finisher,643,3640,Dry,mild,no,normal
+2022-11-15,Socorro,Culled Sow,573,3740,Dry,mild,no,normal
+2022-11-15,Pola,Culled Boar,566,3690,Dry,mild,no,high
+2022-11-30,Pinamalayan,Grower,565,3850,Dry,none,no,normal
+2022-11-30,Gloria,Piglets,522,4050,Dry,none,no,normal
+2022-11-30,Bansud,Finisher,645,3650,Dry,none,no,high
+2022-11-30,Bongabong,Culled Sow,575,3750,Dry,none,no,low
+2022-11-30,Bulalacao,Culled Boar,568,3700,Dry,none,no,normal
+2022-12-01,Calapan City,Grower,567,3860,Dry,none,no,normal
+2022-12-01,Puerto Galera,Piglets,524,4060,Dry,none,no,high
+2022-12-01,Victoria,Finisher,647,3660,Dry,none,no,normal
+2022-12-01,Baco,Culled Sow,577,3760,Dry,none,no,normal
+2022-12-01,Roxas,Culled Boar,570,3710,Dry,none,no,low
+2022-12-15,San Teodoro,Grower,569,3870,Dry,none,no,high
+2022-12-15,Naujan,Piglets,526,4070,Dry,none,no,normal
+2022-12-15,Socorro,Finisher,649,3670,Dry,none,no,normal
+2022-12-15,Pola,Culled Sow,579,3770,Dry,none,no,normal
+2022-12-15,Pinamalayan,Culled Boar,572,3720,Dry,none,no,high
+2022-12-25,Gloria,Grower,571,3880,Dry,outbreak,no,low
+2022-12-25,Bansud,Piglets,528,4080,Dry,outbreak,no,low
+2022-12-25,Bongabong,Finisher,651,3680,Dry,outbreak,no,low
+2022-12-25,Bulalacao,Culled Sow,581,3780,Dry,outbreak,no,low
+2022-12-25,Calapan City,Culled Boar,574,3730,Dry,outbreak,no,low
+2022-12-31,Puerto Galera,Grower,573,3890,Dry,none,no,normal
+2022-12-31,Victoria,Piglets,530,4090,Dry,none,no,high
+2022-12-31,Baco,Finisher,653,3690,Dry,none,no,normal
+2022-12-31,Roxas,Culled Sow,583,3790,Dry,none,no,normal
+2022-12-31,San Teodoro,Culled Boar,576,3740,Dry,none,no,low
+2023-01-01,Calapan City,Grower,95,1400,Dry,none,no,normal
+2023-01-01,Puerto Galera,Piglets,105,1650,Dry,none,no,high
+2023-01-01,Victoria,Finisher,100,1300,Dry,none,no,normal
+2023-01-01,Baco,Culled Sow,50,1800,Dry,none,no,normal
+2023-01-01,Roxas,Culled Boar,55,1750,Dry,none,no,low
+2023-01-02,San Teodoro,Grower,96,1410,Dry,mild,no,normal
+2023-01-02,Naujan,Piglets,106,1660,Dry,mild,no,normal
+2023-01-02,Socorro,Finisher,101,1310,Dry,mild,no,high
+2023-01-02,Pola,Culled Sow,51,1810,Dry,mild,no,normal
+2023-01-02,Pinamalayan,Culled Boar,56,1760,Dry,mild,no,high
+2023-01-03,Gloria,Grower,97,1420,Dry,none,no,normal
+2023-01-03,Bansud,Piglets,107,1670,Dry,none,no,normal
+2023-01-03,Bongabong,Finisher,102,1320,Dry,none,no,high
+2023-01-03,Bulalacao,Culled Sow,52,1820,Dry,none,no,low
+2023-01-03,Calapan City,Culled Boar,57,1770,Dry,none,no,normal
+2023-01-04,Puerto Galera,Grower,98,1430,Dry,outbreak,no,low
+2023-01-04,Victoria,Piglets,108,1680,Dry,outbreak,no,low
+2023-01-04,Baco,Finisher,103,1330,Dry,outbreak,no,low
+2023-01-04,Roxas,Culled Sow,53,1830,Dry,outbreak,no,low
+2023-01-04,San Teodoro,Culled Boar,58,1780,Dry,outbreak,no,low
+2023-01-05,Naujan,Grower,99,1440,Dry,none,no,normal
+2023-01-05,Socorro,Piglets,109,1690,Dry,none,no,high
+2023-01-05,Pola,Finisher,104,1340,Dry,none,no,normal
+2023-01-05,Pinamalayan,Culled Sow,54,1840,Dry,none,no,normal
+2023-01-05,Gloria,Culled Boar,59,1790,Dry,none,no,normal
+2023-01-06,Bansud,Grower,100,1450,Dry,none,no,normal
+2023-01-06,Bongabong,Piglets,110,1700,Dry,none,no,normal
+2023-01-06,Bulalacao,Finisher,105,1350,Dry,none,no,high
+2023-01-06,Calapan City,Culled Sow,55,1850,Dry,none,no,low
+2023-01-06,Puerto Galera,Culled Boar,60,1800,Dry,none,no,high
+2023-01-07,Victoria,Grower,101,1460,Dry,none,no,normal
+2023-01-07,Baco,Piglets,111,1710,Dry,none,no,normal
+2023-01-07,Roxas,Finisher,106,1360,Dry,none,no,normal
+2023-01-07,San Teodoro,Culled Sow,56,1860,Dry,none,no,normal
+2023-01-07,Naujan,Culled Boar,61,1810,Dry,none,no,low
+2023-01-08,Socorro,Grower,102,1470,Dry,mild,no,high
+2023-01-08,Pola,Piglets,112,1720,Dry,mild,no,normal
+2023-01-08,Pinamalayan,Finisher,107,1370,Dry,mild,no,normal
+2023-01-08,Gloria,Culled Sow,57,1870,Dry,mild,no,normal
+2023-01-08,Bansud,Culled Boar,62,1820,Dry,mild,no,high
+2023-01-09,Bongabong,Grower,103,1480,Dry,none,no,normal
+2023-01-09,Bulalacao,Piglets,113,1730,Dry,none,no,normal
+2023-01-09,Calapan City,Finisher,108,1380,Dry,none,no,high
+2023-01-09,Puerto Galera,Culled Sow,58,1880,Dry,none,no,normal
+2023-01-09,Victoria,Culled Boar,63,1830,Dry,none,no,low
+2023-01-10,Baco,Grower,104,1490,Dry,none,no,normal
+2023-01-10,Roxas,Piglets,114,1740,Dry,none,no,high
+2023-01-10,San Teodoro,Finisher,109,1390,Dry,none,no,normal
+2023-01-10,Naujan,Culled Sow,59,1890,Dry,none,no,normal
+2023-01-10,Socorro,Culled Boar,64,1840,Dry,none,no,high
+2023-01-11,Pola,Grower,105,1500,Dry,outbreak,no,low
+2023-01-11,Pinamalayan,Piglets,115,1750,Dry,outbreak,no,low
+2023-01-11,Gloria,Finisher,110,1400,Dry,outbreak,no,low
+2023-01-11,Bansud,Culled Sow,60,1900,Dry,outbreak,no,low
+2023-01-11,Bongabong,Culled Boar,65,1850,Dry,outbreak,no,low
+2023-01-12,Bulalacao,Grower,106,1510,Dry,none,no,high
+2023-01-12,Calapan City,Piglets,116,1760,Dry,none,no,normal
+2023-01-12,Puerto Galera,Finisher,111,1410,Dry,none,no,normal
+2023-01-12,Victoria,Culled Sow,61,1910,Dry,none,no,normal
+2023-01-12,Baco,Culled Boar,66,1860,Dry,none,no,high
+2023-01-13,Roxas,Grower,107,1520,Dry,none,no,normal
+2023-01-13,San Teodoro,Piglets,117,1770,Dry,none,no,high
+2023-01-13,Naujan,Finisher,112,1420,Dry,none,no,normal
+2023-01-13,Socorro,Culled Sow,62,1920,Dry,none,no,normal
+2023-01-13,Pola,Culled Boar,67,1870,Dry,none,no,low
+2023-01-14,Pinamalayan,Grower,108,1530,Dry,mild,no,normal
+2023-01-14,Gloria,Piglets,118,1780,Dry,mild,no,normal
+2023-01-14,Bansud,Finisher,113,1430,Dry,mild,no,high
+2023-01-14,Bongabong,Culled Sow,63,1930,Dry,mild,no,normal
+2023-01-14,Bulalacao,Culled Boar,68,1880,Dry,mild,no,high
+2023-01-15,Calapan City,Grower,109,1540,Dry,none,no,normal
+2023-01-15,Puerto Galera,Piglets,119,1790,Dry,none,no,high
+2023-01-15,Victoria,Finisher,114,1440,Dry,none,no,normal
+2023-01-15,Baco,Culled Sow,64,1940,Dry,none,no,normal
+2023-01-15,Roxas,Culled Boar,69,1890,Dry,none,no,low
+2023-01-16,San Teodoro,Grower,110,1550,Dry,none,no,high
+2023-01-16,Naujan,Piglets,120,1800,Dry,none,no,normal
+2023-01-16,Socorro,Finisher,115,1450,Dry,none,no,normal
+2023-01-16,Pola,Culled Sow,65,1950,Dry,none,no,normal
+2023-01-16,Pinamalayan,Culled Boar,70,1900,Dry,none,no,high
+2023-01-17,Gloria,Grower,111,1560,Dry,none,no,normal
+2023-01-17,Bansud,Piglets,121,1810,Dry,none,no,normal
+2023-01-17,Bongabong,Finisher,116,1460,Dry,none,no,high
+2023-01-17,Bulalacao,Culled Sow,66,1960,Dry,none,no,low
+2023-01-17,Calapan City,Culled Boar,71,1910,Dry,none,no,normal
+2023-01-18,Puerto Galera,Grower,112,1570,Dry,outbreak,no,low
+2023-01-18,Victoria,Piglets,122,1820,Dry,outbreak,no,low
+2023-01-18,Baco,Finisher,117,1470,Dry,outbreak,no,low
+2023-01-18,Roxas,Culled Sow,67,1970,Dry,outbreak,no,low
+2023-01-18,San Teodoro,Culled Boar,72,1920,Dry,outbreak,no,low
+2023-01-19,Naujan,Grower,113,1580,Dry,none,no,high
+2023-01-19,Socorro,Piglets,123,1830,Dry,none,no,normal
+2023-01-19,Pola,Finisher,118,1480,Dry,none,no,normal
+2023-01-19,Pinamalayan,Culled Sow,68,1980,Dry,none,no,normal
+2023-01-19,Gloria,Culled Boar,73,1930,Dry,none,no,high
+2023-01-20,Bansud,Grower,114,1590,Dry,none,no,normal
+2023-01-20,Bongabong,Piglets,124,1840,Dry,none,no,normal
+2023-01-20,Bulalacao,Finisher,119,1490,Dry,none,no,high
+2023-01-20,Calapan City,Culled Sow,69,1990,Dry,none,no,low
+2023-01-20,Puerto Galera,Culled Boar,74,1940,Dry,none,no,normal
+2023-02-01,Victoria,Grower,115,1600,Dry,none,no,normal
+2023-02-01,Baco,Piglets,125,1850,Dry,none,no,high
+2023-02-01,Roxas,Finisher,120,1500,Dry,none,no,normal
+2023-02-01,San Teodoro,Culled Sow,70,2000,Dry,none,no,normal
+2023-02-01,Naujan,Culled Boar,75,1950,Dry,none,no,low
+2023-02-02,Socorro,Grower,116,1610,Dry,mild,no,high
+2023-02-02,Pola,Piglets,126,1860,Dry,mild,no,normal
+2023-02-02,Pinamalayan,Finisher,121,1510,Dry,mild,no,normal
+2023-02-02,Gloria,Culled Sow,71,2010,Dry,mild,no,normal
+2023-02-02,Bansud,Culled Boar,76,1960,Dry,mild,no,high
+2023-02-03,Bongabong,Grower,117,1620,Dry,none,no,normal
+2023-02-03,Bulalacao,Piglets,127,1870,Dry,none,no,normal
+2023-02-03,Calapan City,Finisher,122,1520,Dry,none,no,high
+2023-02-03,Puerto Galera,Culled Sow,72,2020,Dry,none,no,normal
+2023-02-03,Victoria,Culled Boar,77,1970,Dry,none,no,low
+2023-02-04,Baco,Grower,118,1630,Dry,none,no,normal
+2023-02-04,Roxas,Piglets,128,1880,Dry,none,no,high
+2023-02-04,San Teodoro,Finisher,123,1530,Dry,none,no,normal
+2023-02-04,Naujan,Culled Sow,73,2030,Dry,none,no,normal
+2023-02-04,Socorro,Culled Boar,78,1980,Dry,none,no,high
+2023-02-05,Pola,Grower,119,1640,Dry,outbreak,no,low
+2023-02-05,Pinamalayan,Piglets,129,1890,Dry,outbreak,no,low
+2023-02-05,Gloria,Finisher,124,1540,Dry,outbreak,no,low
+2023-02-05,Bansud,Culled Sow,74,2040,Dry,outbreak,no,low
+2023-02-05,Bongabong,Culled Boar,79,1990,Dry,outbreak,no,low
+2023-02-06,Bulalacao,Grower,120,1650,Dry,none,no,high
+2023-02-06,Calapan City,Piglets,130,1900,Dry,none,no,normal
+2023-02-06,Puerto Galera,Finisher,125,1550,Dry,none,no,normal
+2023-02-06,Victoria,Culled Sow,75,2050,Dry,none,no,normal
+2023-02-06,Baco,Culled Boar,80,2000,Dry,none,no,high
+2023-02-07,Roxas,Grower,121,1660,Dry,none,no,normal
+2023-02-07,San Teodoro,Piglets,131,1910,Dry,none,no,high
+2023-02-07,Naujan,Finisher,126,1560,Dry,none,no,normal
+2023-02-07,Socorro,Culled Sow,76,2060,Dry,none,no,normal
+2023-02-07,Pola,Culled Boar,81,2010,Dry,none,no,low
+2023-02-08,Pinamalayan,Grower,122,1670,Dry,mild,no,normal
+2023-02-08,Gloria,Piglets,132,1920,Dry,mild,no,normal
+2023-02-08,Bansud,Finisher,127,1570,Dry,mild,no,high
+2023-02-08,Bongabong,Culled Sow,77,2070,Dry,mild,no,normal
+2023-02-08,Bulalacao,Culled Boar,82,2020,Dry,mild,no,high
+2023-02-09,Calapan City,Grower,123,1680,Dry,none,no,normal
+2023-02-09,Puerto Galera,Piglets,133,1930,Dry,none,no,high
+2023-02-09,Victoria,Finisher,128,1580,Dry,none,no,normal
+2023-02-09,Baco,Culled Sow,78,2080,Dry,none,no,normal
+2023-02-09,Roxas,Culled Boar,83,2030,Dry,none,no,low
+2023-02-10,San Teodoro,Grower,124,1690,Dry,none,no,high
+2023-02-10,Naujan,Piglets,134,1940,Dry,none,no,normal
+2023-02-10,Socorro,Finisher,129,1590,Dry,none,no,normal
+2023-02-10,Pola,Culled Sow,79,2090,Dry,none,no,normal
+2023-02-10,Pinamalayan,Culled Boar,84,2040,Dry,none,no,high
+2023-02-11,Gloria,Grower,125,1700,Dry,none,no,normal
+2023-02-11,Bansud,Piglets,135,1950,Dry,none,no,normal
+2023-02-11,Bongabong,Finisher,130,1600,Dry,none,no,high
+2023-02-11,Bulalacao,Culled Sow,80,2100,Dry,none,no,low
+2023-02-11,Calapan City,Culled Boar,85,2050,Dry,none,no,normal
+2023-02-12,Puerto Galera,Grower,126,1710,Dry,outbreak,no,low
+2023-02-12,Victoria,Piglets,136,1960,Dry,outbreak,no,low
+2023-02-12,Baco,Finisher,131,1610,Dry,outbreak,no,low
+2023-02-12,Roxas,Culled Sow,81,2110,Dry,outbreak,no,low
+2023-02-12,San Teodoro,Culled Boar,86,2060,Dry,outbreak,no,low
+2023-02-13,Naujan,Grower,127,1720,Dry,none,no,high
+2023-02-13,Socorro,Piglets,137,1970,Dry,none,no,normal
+2023-02-13,Pola,Finisher,132,1620,Dry,none,no,normal
+2023-02-13,Pinamalayan,Culled Sow,82,2120,Dry,none,no,normal
+2023-02-13,Gloria,Culled Boar,87,2070,Dry,none,no,high
+2023-02-14,Bansud,Grower,128,1730,Dry,none,no,normal
+2023-02-14,Bongabong,Piglets,138,1980,Dry,none,no,normal
+2023-02-14,Bulalacao,Finisher,133,1630,Dry,none,no,high
+2023-02-14,Calapan City,Culled Sow,83,2130,Dry,none,no,low
+2023-02-14,Puerto Galera,Culled Boar,88,2080,Dry,none,no,normal
+2023-02-15,Victoria,Grower,129,1740,Dry,none,no,normal
+2023-02-15,Baco,Piglets,139,1990,Dry,none,no,high
+2023-02-15,Roxas,Finisher,134,1640,Dry,none,no,normal
+2023-02-15,San Teodoro,Culled Sow,84,2140,Dry,none,no,normal
+2023-02-15,Naujan,Culled Boar,89,2090,Dry,none,no,low
+2023-02-16,Socorro,Grower,130,1750,Dry,mild,no,high
+2023-02-16,Pola,Piglets,140,2000,Dry,mild,no,normal
+2023-02-16,Pinamalayan,Finisher,135,1650,Dry,mild,no,normal
+2023-02-16,Gloria,Culled Sow,85,2150,Dry,mild,no,normal
+2023-02-16,Bansud,Culled Boar,90,2100,Dry,mild,no,high
+2023-02-17,Bongabong,Grower,131,1760,Dry,none,no,normal
+2023-02-17,Bulalacao,Piglets,141,2010,Dry,none,no,normal
+2023-02-17,Calapan City,Finisher,136,1660,Dry,none,no,high
+2023-02-17,Puerto Galera,Culled Sow,86,2160,Dry,none,no,normal
+2023-02-17,Victoria,Culled Boar,91,2110,Dry,none,no,low
+2023-02-18,Baco,Grower,132,1770,Dry,none,no,normal
+2023-02-18,Roxas,Piglets,142,2020,Dry,none,no,high
+2023-02-18,San Teodoro,Finisher,137,1670,Dry,none,no,normal
+2023-02-18,Naujan,Culled Sow,87,2170,Dry,none,no,normal
+2023-02-18,Socorro,Culled Boar,92,2120,Dry,none,no,high
+2023-02-19,Pola,Grower,133,1780,Dry,outbreak,no,low
+2023-02-19,Pinamalayan,Piglets,143,2030,Dry,outbreak,no,low
+2023-02-19,Gloria,Finisher,138,1680,Dry,outbreak,no,low
+2023-02-19,Bansud,Culled Sow,88,2180,Dry,outbreak,no,low
+2023-02-19,Bongabong,Culled Boar,93,2130,Dry,outbreak,no,low
+2023-02-20,Bulalacao,Grower,134,1790,Dry,none,no,high
+2023-02-20,Calapan City,Piglets,144,2040,Dry,none,no,normal
+2023-02-20,Puerto Galera,Finisher,139,1690,Dry,none,no,normal
+2023-02-20,Victoria,Culled Sow,89,2190,Dry,none,no,normal
+2023-02-20,Baco,Culled Boar,94,2140,Dry,none,no,high
+2023-03-01,Roxas,Grower,135,1800,Dry,none,no,normal
+2023-03-01,San Teodoro,Piglets,145,2050,Dry,none,no,high
+2023-03-01,Naujan,Finisher,140,1700,Dry,none,no,normal
+2023-03-01,Socorro,Culled Sow,90,2200,Dry,none,no,normal
+2023-03-01,Pola,Culled Boar,95,2150,Dry,none,no,low
+2023-03-02,Pinamalayan,Grower,136,1810,Dry,mild,no,normal
+2023-03-02,Gloria,Piglets,146,2060,Dry,mild,no,normal
+2023-03-02,Bansud,Finisher,141,1710,Dry,mild,no,high
+2023-03-02,Bongabong,Culled Sow,91,2210,Dry,mild,no,normal
+2023-03-02,Bulalacao,Culled Boar,96,2160,Dry,mild,no,high
+2023-03-03,Calapan City,Grower,137,1820,Dry,none,no,normal
+2023-03-03,Puerto Galera,Piglets,147,2070,Dry,none,no,high
+2023-03-03,Victoria,Finisher,142,1720,Dry,none,no,normal
+2023-03-03,Baco,Culled Sow,92,2220,Dry,none,no,normal
+2023-03-03,Roxas,Culled Boar,97,2170,Dry,none,no,low
+2023-03-04,San Teodoro,Grower,138,1830,Dry,none,no,high
+2023-03-04,Naujan,Piglets,148,2080,Dry,none,no,normal
+2023-03-04,Socorro,Finisher,143,1730,Dry,none,no,normal
+2023-03-04,Pola,Culled Sow,93,2230,Dry,none,no,normal
+2023-03-04,Pinamalayan,Culled Boar,98,2180,Dry,none,no,high
+2023-03-05,Gloria,Grower,139,1840,Dry,outbreak,no,low
+2023-03-05,Bansud,Piglets,149,2090,Dry,outbreak,no,low
+2023-03-05,Bongabong,Finisher,144,1740,Dry,outbreak,no,low
+2023-03-05,Bulalacao,Culled Sow,94,2240,Dry,outbreak,no,low
+2023-03-05,Calapan City,Culled Boar,99,2190,Dry,outbreak,no,low
+2023-03-06,Puerto Galera,Grower,140,1850,Dry,none,no,normal
+2023-03-06,Victoria,Piglets,150,2100,Dry,none,no,high
+2023-03-06,Baco,Finisher,145,1750,Dry,none,no,normal
+2023-03-06,Roxas,Culled Sow,95,2250,Dry,none,no,normal
+2023-03-06,San Teodoro,Culled Boar,100,2200,Dry,none,no,low
+2023-03-07,Naujan,Grower,141,1860,Dry,none,no,high
+2023-03-07,Socorro,Piglets,151,2110,Dry,none,no,normal
+2023-03-07,Pola,Finisher,146,1760,Dry,none,no,normal
+2023-03-07,Pinamalayan,Culled Sow,96,2260,Dry,none,no,normal
+2023-03-07,Gloria,Culled Boar,101,2210,Dry,none,no,high
+2023-03-08,Bansud,Grower,142,1870,Dry,none,no,normal
+2023-03-08,Bongabong,Piglets,152,2120,Dry,none,no,normal
+2023-03-08,Bulalacao,Finisher,147,1770,Dry,none,no,high
+2023-03-08,Calapan City,Culled Sow,97,2270,Dry,none,no,low
+2023-03-08,Puerto Galera,Culled Boar,102,2220,Dry,none,no,normal
+2023-03-09,Victoria,Grower,143,1880,Dry,mild,no,normal
+2023-03-09,Baco,Piglets,153,2130,Dry,mild,no,high
+2023-03-09,Roxas,Finisher,148,1780,Dry,mild,no,normal
+2023-03-09,San Teodoro,Culled Sow,98,2280,Dry,mild,no,normal
+2023-03-09,Naujan,Culled Boar,103,2230,Dry,mild,no,high
+2023-03-10,Socorro,Grower,144,1890,Dry,none,no,normal
+2023-03-10,Pola,Piglets,154,2140,Dry,none,no,normal
+2023-03-10,Pinamalayan,Finisher,149,1790,Dry,none,no,high
+2023-03-10,Gloria,Culled Sow,99,2290,Dry,none,no,low
+2023-03-10,Bansud,Culled Boar,104,2240,Dry,none,no,normal
+2023-03-11,Bongabong,Grower,145,1900,Dry,none,no,high
+2023-03-11,Bulalacao,Piglets,155,2150,Dry,none,no,normal
+2023-03-11,Calapan City,Finisher,150,1800,Dry,none,no,normal
+2023-03-11,Puerto Galera,Culled Sow,100,2300,Dry,none,no,normal
+2023-03-11,Victoria,Culled Boar,105,2250,Dry,none,no,low
+2023-03-12,Baco,Grower,146,1910,Dry,outbreak,no,low
+2023-03-12,Roxas,Piglets,156,2160,Dry,outbreak,no,low
+2023-03-12,San Teodoro,Finisher,151,1810,Dry,outbreak,no,low
+2023-03-12,Naujan,Culled Sow,101,2310,Dry,outbreak,no,low
+2023-03-12,Socorro,Culled Boar,106,2260,Dry,outbreak,no,low
+2023-03-13,Pola,Grower,147,1920,Dry,none,no,normal
+2023-03-13,Pinamalayan,Piglets,157,2170,Dry,none,no,high
+2023-03-13,Gloria,Finisher,152,1820,Dry,none,no,normal
+2023-03-13,Bansud,Culled Sow,102,2320,Dry,none,no,normal
+2023-03-13,Bongabong,Culled Boar,107,2270,Dry,none,no,high
+2023-03-14,Bulalacao,Grower,148,1930,Dry,none,no,normal
+2023-03-14,Calapan City,Piglets,158,2180,Dry,none,no,normal
+2023-03-14,Puerto Galera,Finisher,153,1830,Dry,none,no,high
+2023-03-14,Victoria,Culled Sow,103,2330,Dry,none,no,low
+2023-03-14,Baco,Culled Boar,108,2280,Dry,none,no,normal
+2023-03-15,Roxas,Grower,149,1940,Dry,none,no,high
+2023-03-15,San Teodoro,Piglets,159,2190,Dry,none,no,normal
+2023-03-15,Naujan,Finisher,154,1840,Dry,none,no,normal
+2023-03-15,Socorro,Culled Sow,104,2340,Dry,none,no,normal
+2023-03-15,Pola,Culled Boar,109,2290,Dry,none,no,low
+2023-03-16,Pinamalayan,Grower,150,1950,Dry,mild,no,normal
+2023-03-16,Gloria,Piglets,160,2200,Dry,mild,no,normal
+2023-03-16,Bansud,Finisher,155,1850,Dry,mild,no,high
+2023-03-16,Bongabong,Culled Sow,105,2350,Dry,mild,no,normal
+2023-03-16,Bulalacao,Culled Boar,110,2300,Dry,mild,no,high
+2023-03-17,Calapan City,Grower,151,1960,Dry,none,no,normal
+2023-03-17,Puerto Galera,Piglets,161,2210,Dry,none,no,high
+2023-03-17,Victoria,Finisher,156,1860,Dry,none,no,normal
+2023-03-17,Baco,Culled Sow,106,2360,Dry,none,no,normal
+2023-03-17,Roxas,Culled Boar,111,2310,Dry,none,no,low
+2023-03-18,San Teodoro,Grower,152,1970,Dry,none,no,high
+2023-03-18,Naujan,Piglets,162,2220,Dry,none,no,normal
+2023-03-18,Socorro,Finisher,157,1870,Dry,none,no,normal
+2023-03-18,Pola,Culled Sow,107,2370,Dry,none,no,normal
+2023-03-18,Pinamalayan,Culled Boar,112,2320,Dry,none,no,high
+2023-03-19,Gloria,Grower,153,1980,Dry,outbreak,no,low
+2023-03-19,Bansud,Piglets,163,2230,Dry,outbreak,no,low
+2023-03-19,Bongabong,Finisher,158,1880,Dry,outbreak,no,low
+2023-03-19,Bulalacao,Culled Sow,108,2380,Dry,outbreak,no,low
+2023-03-19,Calapan City,Culled Boar,113,2330,Dry,outbreak,no,low
+2023-03-20,Puerto Galera,Grower,154,1990,Dry,none,no,normal
+2023-03-20,Victoria,Piglets,164,2240,Dry,none,no,high
+2023-03-20,Baco,Finisher,159,1890,Dry,none,no,normal
+2023-03-20,Roxas,Culled Sow,109,2390,Dry,none,no,normal
+2023-03-20,San Teodoro,Culled Boar,114,2340,Dry,none,no,low
+2023-04-01,Naujan,Grower,155,2000,Dry,none,no,normal
+2023-04-01,Socorro,Piglets,165,2250,Dry,none,no,high
+2023-04-01,Pola,Finisher,160,1900,Dry,none,no,normal
+2023-04-01,Pinamalayan,Culled Sow,110,2400,Dry,none,no,normal
+2023-04-01,Gloria,Culled Boar,115,2350,Dry,none,no,low
+2023-04-02,Bansud,Grower,156,2010,Dry,mild,no,normal
+2023-04-02,Bongabong,Piglets,166,2260,Dry,mild,no,normal
+2023-04-02,Bulalacao,Finisher,161,1910,Dry,mild,no,high
+2023-04-02,Calapan City,Culled Sow,111,2410,Dry,mild,no,normal
+2023-04-02,Puerto Galera,Culled Boar,116,2360,Dry,mild,no,high
+2023-04-03,Victoria,Grower,157,2020,Dry,none,no,normal
+2023-04-03,Baco,Piglets,167,2270,Dry,none,no,high
+2023-04-03,Roxas,Finisher,162,1920,Dry,none,no,normal
+2023-04-03,San Teodoro,Culled Sow,112,2420,Dry,none,no,normal
+2023-04-03,Naujan,Culled Boar,117,2370,Dry,none,no,low
+2023-04-04,Socorro,Grower,158,2030,Dry,none,no,high
+2023-04-04,Pola,Piglets,168,2280,Dry,none,no,normal
+2023-04-04,Pinamalayan,Finisher,163,1930,Dry,none,no,normal
+2023-04-04,Gloria,Culled Sow,113,2430,Dry,none,no,normal
+2023-04-04,Bansud,Culled Boar,118,2380,Dry,none,no,high
+2023-04-05,Bongabong,Grower,159,2040,Dry,outbreak,no,low
+2023-04-05,Bulalacao,Piglets,169,2290,Dry,outbreak,no,low
+2023-04-05,Calapan City,Finisher,164,1940,Dry,outbreak,no,low
+2023-04-05,Puerto Galera,Culled Sow,114,2440,Dry,outbreak,no,low
+2023-04-05,Victoria,Culled Boar,119,2390,Dry,outbreak,no,low
+2023-04-06,Baco,Grower,160,2050,Dry,none,no,normal
+2023-04-06,Roxas,Piglets,170,2300,Dry,none,no,high
+2023-04-06,San Teodoro,Finisher,165,1950,Dry,none,no,normal
+2023-04-06,Naujan,Culled Sow,115,2450,Dry,none,no,normal
+2023-04-06,Socorro,Culled Boar,120,2400,Dry,none,no,low
+2023-04-07,Pola,Grower,161,2060,Dry,none,no,normal
+2023-04-07,Pinamalayan,Piglets,171,2310,Dry,none,no,normal
+2023-04-07,Gloria,Finisher,166,1960,Dry,none,no,high
+2023-04-07,Bansud,Culled Sow,116,2460,Dry,none,no,low
+2023-04-07,Bongabong,Culled Boar,121,2410,Dry,none,no,normal
+2023-04-08,Bulalacao,Grower,162,2070,Dry,mild,no,high
+2023-04-08,Calapan City,Piglets,172,2320,Dry,mild,no,normal
+2023-04-08,Puerto Galera,Finisher,167,1970,Dry,mild,no,normal
+2023-04-08,Victoria,Culled Sow,117,2470,Dry,mild,no,normal
+2023-04-08,Baco,Culled Boar,122,2420,Dry,mild,no,high
+2023-04-09,Roxas,Grower,163,2080,Dry,none,no,normal
+2023-04-09,San Teodoro,Piglets,173,2330,Dry,none,no,high
+2023-04-09,Naujan,Finisher,168,1980,Dry,none,no,normal
+2023-04-09,Socorro,Culled Sow,118,2480,Dry,none,no,normal
+2023-04-09,Pola,Culled Boar,123,2430,Dry,none,no,low
+2023-04-10,Pinamalayan,Grower,164,2090,Dry,none,no,normal
+2023-04-10,Gloria,Piglets,174,2340,Dry,none,no,normal
+2023-04-10,Bansud,Finisher,169,1990,Dry,none,no,high
+2023-04-10,Bongabong,Culled Sow,119,2490,Dry,none,no,low
+2023-04-10,Bulalacao,Culled Boar,124,2440,Dry,none,no,normal
+2023-04-11,Calapan City,Grower,165,2100,Dry,none,no,normal
+2023-04-11,Puerto Galera,Piglets,175,2350,Dry,none,no,high
+2023-04-11,Victoria,Finisher,170,2000,Dry,none,no,normal
+2023-04-11,Baco,Culled Sow,120,2500,Dry,none,no,normal
+2023-04-11,Roxas,Culled Boar,125,2450,Dry,none,no,low
+2023-04-12,San Teodoro,Grower,166,2110,Dry,outbreak,no,low
+2023-04-12,Naujan,Piglets,176,2360,Dry,outbreak,no,low
+2023-04-12,Socorro,Finisher,171,2010,Dry,outbreak,no,low
+2023-04-12,Pola,Culled Sow,121,2510,Dry,outbreak,no,low
+2023-04-12,Pinamalayan,Culled Boar,126,2460,Dry,outbreak,no,low
+2023-04-13,Gloria,Grower,167,2120,Dry,none,no,high
+2023-04-13,Bansud,Piglets,177,2370,Dry,none,no,normal
+2023-04-13,Bongabong,Finisher,172,2020,Dry,none,no,normal
+2023-04-13,Bulalacao,Culled Sow,122,2520,Dry,none,no,normal
+2023-04-13,Calapan City,Culled Boar,127,2470,Dry,none,no,high
+2023-04-14,Puerto Galera,Grower,168,2130,Dry,none,no,normal
+2023-04-14,Victoria,Piglets,178,2380,Dry,none,no,high
+2023-04-14,Baco,Finisher,173,2030,Dry,none,no,normal
+2023-04-14,Roxas,Culled Sow,123,2530,Dry,none,no,normal
+2023-04-14,San Teodoro,Culled Boar,128,2480,Dry,none,no,low
+2023-04-15,Naujan,Grower,169,2140,Dry,mild,no,normal
+2023-04-15,Socorro,Piglets,179,2390,Dry,mild,no,normal
+2023-04-15,Pola,Finisher,174,2040,Dry,mild,no,high
+2023-04-15,Pinamalayan,Culled Sow,124,2540,Dry,mild,no,normal
+2023-04-15,Gloria,Culled Boar,129,2490,Dry,mild,no,high
+2023-04-16,Bansud,Grower,170,2150,Dry,none,no,normal
+2023-04-16,Bongabong,Piglets,180,2400,Dry,none,no,normal
+2023-04-16,Bulalacao,Finisher,175,2050,Dry,none,no,high
+2023-04-16,Calapan City,Culled Sow,125,2550,Dry,none,no,low
+2023-04-16,Puerto Galera,Culled Boar,130,2500,Dry,none,no,normal
+2023-04-17,Victoria,Grower,171,2160,Dry,none,no,normal
+2023-04-17,Baco,Piglets,181,2410,Dry,none,no,high
+2023-04-17,Roxas,Finisher,176,2060,Dry,none,no,normal
+2023-04-17,San Teodoro,Culled Sow,126,2560,Dry,none,no,normal
+2023-04-17,Naujan,Culled Boar,131,2510,Dry,none,no,low
+2023-04-18,Socorro,Grower,172,2170,Dry,none,no,high
+2023-04-18,Pola,Piglets,182,2420,Dry,none,no,normal
+2023-04-18,Pinamalayan,Finisher,177,2070,Dry,none,no,normal
+2023-04-18,Gloria,Culled Sow,127,2570,Dry,none,no,normal
+2023-04-18,Bansud,Culled Boar,132,2520,Dry,none,no,high
+2023-04-19,Bongabong,Grower,173,2180,Dry,outbreak,no,low
+2023-04-19,Bulalacao,Piglets,183,2430,Dry,outbreak,no,low
+2023-04-19,Calapan City,Finisher,178,2080,Dry,outbreak,no,low
+2023-04-19,Puerto Galera,Culled Sow,128,2580,Dry,outbreak,no,low
+2023-04-19,Victoria,Culled Boar,133,2530,Dry,outbreak,no,low
+2023-04-20,Baco,Grower,174,2190,Dry,none,no,normal
+2023-04-20,Roxas,Piglets,184,2440,Dry,none,no,high
+2023-04-20,San Teodoro,Finisher,179,2090,Dry,none,no,normal
+2023-04-20,Naujan,Culled Sow,129,2590,Dry,none,no,normal
+2023-04-20,Socorro,Culled Boar,134,2540,Dry,none,no,low
+2023-05-01,Pola,Grower,175,2200,Wet,none,no,normal
+2023-05-01,Pinamalayan,Piglets,185,2450,Wet,none,no,high
+2023-05-01,Gloria,Finisher,180,2100,Wet,none,no,normal
+2023-05-01,Bansud,Culled Sow,130,2600,Wet,none,no,normal
+2023-05-01,Bongabong,Culled Boar,135,2550,Wet,none,no,low
+2023-05-02,Bulalacao,Grower,176,2210,Wet,mild,no,normal
+2023-05-02,Calapan City,Piglets,186,2460,Wet,mild,no,normal
+2023-05-02,Puerto Galera,Finisher,181,2110,Wet,mild,no,high
+2023-05-02,Victoria,Culled Sow,131,2610,Wet,mild,no,normal
+2023-05-02,Baco,Culled Boar,136,2560,Wet,mild,no,high
+2023-05-03,Roxas,Grower,177,2220,Wet,none,no,normal
+2023-05-03,San Teodoro,Piglets,187,2470,Wet,none,no,high
+2023-05-03,Naujan,Finisher,182,2120,Wet,none,no,normal
+2023-05-03,Socorro,Culled Sow,132,2620,Wet,none,no,normal
+2023-05-03,Pola,Culled Boar,137,2570,Wet,none,no,low
+2023-05-04,Pinamalayan,Grower,178,2230,Wet,none,no,normal
+2023-05-04,Gloria,Piglets,188,2480,Wet,none,no,normal
+2023-05-04,Bansud,Finisher,183,2130,Wet,none,no,high
+2023-05-04,Bongabong,Culled Sow,133,2630,Wet,none,no,low
+2023-05-04,Bulalacao,Culled Boar,138,2580,Wet,none,no,normal
+2023-05-05,Calapan City,Grower,179,2240,Wet,outbreak,no,low
+2023-05-05,Puerto Galera,Piglets,189,2490,Wet,outbreak,no,low
+2023-05-05,Victoria,Finisher,184,2140,Wet,outbreak,no,low
+2023-05-05,Baco,Culled Sow,134,2640,Wet,outbreak,no,low
+2023-05-05,Roxas,Culled Boar,139,2590,Wet,outbreak,no,low
+2023-05-06,San Teodoro,Grower,180,2250,Wet,none,no,high
+2023-05-06,Naujan,Piglets,190,2500,Wet,none,no,normal
+2023-05-06,Socorro,Finisher,185,2150,Wet,none,no,normal
+2023-05-06,Pola,Culled Sow,135,2650,Wet,none,no,normal
+2023-05-06,Pinamalayan,Culled Boar,140,2600,Wet,none,no,high
+2023-05-07,Gloria,Grower,181,2260,Wet,none,no,normal
+2023-05-07,Bansud,Piglets,191,2510,Wet,none,no,normal
+2023-05-07,Bongabong,Finisher,186,2160,Wet,none,no,high
+2023-05-07,Bulalacao,Culled Sow,136,2660,Wet,none,no,low
+2023-05-07,Calapan City,Culled Boar,141,2610,Wet,none,no,normal
+2023-05-08,Puerto Galera,Grower,182,2270,Wet,none,no,normal
+2023-05-08,Victoria,Piglets,192,2520,Wet,none,no,high
+2023-05-08,Baco,Finisher,187,2170,Wet,none,no,normal
+2023-05-08,Roxas,Culled Sow,137,2670,Wet,none,no,normal
+2023-05-08,San Teodoro,Culled Boar,142,2620,Wet,none,no,low
+2023-05-09,Naujan,Grower,183,2280,Wet,mild,no,normal
+2023-05-09,Socorro,Piglets,193,2530,Wet,mild,no,normal
+2023-05-09,Pola,Finisher,188,2180,Wet,mild,no,high
+2023-05-09,Pinamalayan,Culled Sow,138,2680,Wet,mild,no,normal
+2023-05-09,Gloria,Culled Boar,143,2630,Wet,mild,no,high
+2023-05-10,Bansud,Grower,184,2290,Wet,none,no,normal
+2023-05-10,Bongabong,Piglets,194,2540,Wet,none,no,normal
+2023-05-10,Bulalacao,Finisher,189,2190,Wet,none,no,high
+2023-05-10,Calapan City,Culled Sow,139,2690,Wet,none,no,low
+2023-05-10,Puerto Galera,Culled Boar,144,2640,Wet,none,no,normal
+2023-05-11,Victoria,Grower,185,2300,Wet,none,no,normal
+2023-05-11,Baco,Piglets,195,2550,Wet,none,no,high
+2023-05-11,Roxas,Finisher,190,2200,Wet,none,no,normal
+2023-05-11,San Teodoro,Culled Sow,140,2700,Wet,none,no,normal
+2023-05-11,Naujan,Culled Boar,145,2650,Wet,none,no,low
+2023-05-12,Socorro,Grower,186,2310,Wet,none,no,high
+2023-05-12,Pola,Piglets,196,2560,Wet,none,no,normal
+2023-05-12,Pinamalayan,Finisher,191,2210,Wet,none,no,normal
+2023-05-12,Gloria,Culled Sow,141,2710,Wet,none,no,normal
+2023-05-12,Bansud,Culled Boar,146,2660,Wet,none,no,high
+2023-05-13,Bongabong,Grower,187,2320,Wet,outbreak,no,low
+2023-05-13,Bulalacao,Piglets,197,2570,Wet,outbreak,no,low
+2023-05-13,Calapan City,Finisher,192,2220,Wet,outbreak,no,low
+2023-05-13,Puerto Galera,Culled Sow,142,2720,Wet,outbreak,no,low
+2023-05-13,Victoria,Culled Boar,147,2670,Wet,outbreak,no,low
+2023-05-14,Baco,Grower,188,2330,Wet,none,no,normal
+2023-05-14,Roxas,Piglets,198,2580,Wet,none,no,high
+2023-05-14,San Teodoro,Finisher,193,2230,Wet,none,no,normal
+2023-05-14,Naujan,Culled Sow,143,2730,Wet,none,no,normal
+2023-05-14,Socorro,Culled Boar,148,2680,Wet,none,no,low
+2023-05-15,Pola,Grower,189,2340,Wet,none,no,normal
+2023-05-15,Pinamalayan,Piglets,199,2590,Wet,none,no,normal
+2023-05-15,Gloria,Finisher,194,2240,Wet,none,no,high
+2023-05-15,Bansud,Culled Sow,144,2740,Wet,none,no,low
+2023-05-15,Bongabong,Culled Boar,149,2690,Wet,none,no,normal
+2023-05-16,Bulalacao,Grower,190,2350,Wet,mild,no,high
+2023-05-16,Calapan City,Piglets,200,2600,Wet,mild,no,normal
+2023-05-16,Puerto Galera,Finisher,195,2250,Wet,mild,no,normal
+2023-05-16,Victoria,Culled Sow,145,2750,Wet,mild,no,normal
+2023-05-16,Baco,Culled Boar,150,2700,Wet,mild,no,high
+2023-05-17,Roxas,Grower,191,2360,Wet,none,no,normal
+2023-05-17,San Teodoro,Piglets,201,2610,Wet,none,no,high
+2023-05-17,Naujan,Finisher,196,2260,Wet,none,no,normal
+2023-05-17,Socorro,Culled Sow,146,2760,Wet,none,no,normal
+2023-05-17,Pola,Culled Boar,151,2710,Wet,none,no,low
+2023-05-18,Pinamalayan,Grower,192,2370,Wet,none,no,normal
+2023-05-18,Gloria,Piglets,202,2620,Wet,none,no,normal
+2023-05-18,Bansud,Finisher,197,2270,Wet,none,no,high
+2023-05-18,Bongabong,Culled Sow,147,2770,Wet,none,no,low
+2023-05-18,Bulalacao,Culled Boar,152,2720,Wet,none,no,normal
+2023-05-19,Calapan City,Grower,193,2380,Wet,none,no,normal
+2023-05-19,Puerto Galera,Piglets,203,2630,Wet,none,no,high
+2023-05-19,Victoria,Finisher,198,2280,Wet,none,no,normal
+2023-05-19,Baco,Culled Sow,148,2780,Wet,none,no,normal
+2023-05-19,Roxas,Culled Boar,153,2730,Wet,none,no,low
+2023-05-20,San Teodoro,Grower,194,2390,Wet,outbreak,no,low
+2023-05-20,Naujan,Piglets,204,2640,Wet,outbreak,no,low
+2023-05-20,Socorro,Finisher,199,2290,Wet,outbreak,no,low
+2023-05-20,Pola,Culled Sow,149,2790,Wet,outbreak,no,low
+2023-05-20,Pinamalayan,Culled Boar,154,2740,Wet,outbreak,no,low
+2023-06-01,Gloria,Grower,195,2400,Wet,none,no,normal
+2023-06-01,Bansud,Piglets,205,2650,Wet,none,no,high
+2023-06-01,Bongabong,Finisher,200,2300,Wet,none,no,normal
+2023-06-01,Bulalacao,Culled Sow,150,2800,Wet,none,no,normal
+2023-06-01,Calapan City,Culled Boar,155,2750,Wet,none,no,low
+2023-06-02,Puerto Galera,Grower,196,2410,Wet,mild,no,normal
+2023-06-02,Victoria,Piglets,206,2660,Wet,mild,no,normal
+2023-06-02,Baco,Finisher,201,2310,Wet,mild,no,high
+2023-06-02,Roxas,Culled Sow,151,2810,Wet,mild,no,normal
+2023-06-02,San Teodoro,Culled Boar,156,2760,Wet,mild,no,high
+2023-06-03,Naujan,Grower,197,2420,Wet,none,no,normal
+2023-06-03,Socorro,Piglets,207,2670,Wet,none,no,normal
+2023-06-03,Pola,Finisher,202,2320,Wet,none,no,high
+2023-06-03,Pinamalayan,Culled Sow,152,2820,Wet,none,no,low
+2023-06-03,Gloria,Culled Boar,157,2770,Wet,none,no,normal
+2023-06-04,Bansud,Grower,198,2430,Wet,none,no,normal
+2023-06-04,Bongabong,Piglets,208,2680,Wet,none,no,high
+2023-06-04,Bulalacao,Finisher,203,2330,Wet,none,no,normal
+2023-06-04,Calapan City,Culled Sow,153,2830,Wet,none,no,normal
+2023-06-04,Puerto Galera,Culled Boar,158,2780,Wet,none,no,low
+2023-06-05,Victoria,Grower,199,2440,Wet,outbreak,no,low
+2023-06-05,Baco,Piglets,209,2690,Wet,outbreak,no,low
+2023-06-05,Roxas,Finisher,204,2340,Wet,outbreak,no,low
+2023-06-05,San Teodoro,Culled Sow,154,2840,Wet,outbreak,no,low
+2023-06-05,Naujan,Culled Boar,159,2790,Wet,outbreak,no,low
+2023-06-06,Socorro,Grower,200,2450,Wet,none,no,high
+2023-06-06,Pola,Piglets,210,2700,Wet,none,no,normal
+2023-06-06,Pinamalayan,Finisher,205,2350,Wet,none,no,normal
+2023-06-06,Gloria,Culled Sow,155,2850,Wet,none,no,normal
+2023-06-06,Bansud,Culled Boar,160,2800,Wet,none,no,high
+2023-06-07,Bongabong,Grower,201,2460,Wet,none,no,normal
+2023-06-07,Bulalacao,Piglets,211,2710,Wet,none,no,normal
+2023-06-07,Calapan City,Finisher,206,2360,Wet,none,no,high
+2023-06-07,Puerto Galera,Culled Sow,156,2860,Wet,none,no,low
+2023-06-07,Victoria,Culled Boar,161,2810,Wet,none,no,normal
+2023-06-08,Baco,Grower,202,2470,Wet,none,no,normal
+2023-06-08,Roxas,Piglets,212,2720,Wet,none,no,high
+2023-06-08,San Teodoro,Finisher,207,2370,Wet,none,no,normal
+2023-06-08,Naujan,Culled Sow,157,2870,Wet,none,no,normal
+2023-06-08,Socorro,Culled Boar,162,2820,Wet,none,no,low
+2023-06-09,Pola,Grower,203,2480,Wet,mild,no,normal
+2023-06-09,Pinamalayan,Piglets,213,2730,Wet,mild,no,normal
+2023-06-09,Gloria,Finisher,208,2380,Wet,mild,no,high
+2023-06-09,Bansud,Culled Sow,158,2880,Wet,mild,no,normal
+2023-06-09,Bongabong,Culled Boar,163,2830,Wet,mild,no,high
+2023-06-10,Bulalacao,Grower,204,2490,Wet,none,no,normal
+2023-06-10,Calapan City,Piglets,214,2740,Wet,none,no,high
+2023-06-10,Puerto Galera,Finisher,209,2390,Wet,none,no,normal
+2023-06-10,Victoria,Culled Sow,159,2890,Wet,none,no,normal
+2023-06-10,Baco,Culled Boar,164,2840,Wet,none,no,low
+2023-06-11,Roxas,Grower,205,2500,Wet,none,no,high
+2023-06-11,San Teodoro,Piglets,215,2750,Wet,none,no,normal
+2023-06-11,Naujan,Finisher,210,2400,Wet,none,no,normal
+2023-06-11,Socorro,Culled Sow,160,2900,Wet,none,no,normal
+2023-06-11,Pola,Culled Boar,165,2850,Wet,none,no,high
+2023-06-12,Pinamalayan,Grower,206,2510,Wet,none,no,normal
+2023-06-12,Gloria,Piglets,216,2760,Wet,none,no,normal
+2023-06-12,Bansud,Finisher,211,2410,Wet,none,no,high
+2023-06-12,Bongabong,Culled Sow,161,2910,Wet,none,no,low
+2023-06-12,Bulalacao,Culled Boar,166,2860,Wet,none,no,normal
+2023-06-13,Calapan City,Grower,207,2520,Wet,outbreak,no,low
+2023-06-13,Puerto Galera,Piglets,217,2770,Wet,outbreak,no,low
+2023-06-13,Victoria,Finisher,212,2420,Wet,outbreak,no,low
+2023-06-13,Baco,Culled Sow,162,2920,Wet,outbreak,no,low
+2023-06-13,Roxas,Culled Boar,167,2870,Wet,outbreak,no,low
+2023-06-14,San Teodoro,Grower,208,2530,Wet,none,no,high
+2023-06-14,Naujan,Piglets,218,2780,Wet,none,no,normal
+2023-06-14,Socorro,Finisher,213,2430,Wet,none,no,normal
+2023-06-14,Pola,Culled Sow,163,2930,Wet,none,no,normal
+2023-06-14,Pinamalayan,Culled Boar,168,2880,Wet,none,no,low
+2023-06-15,Gloria,Grower,209,2540,Wet,none,no,normal
+2023-06-15,Bansud,Piglets,219,2790,Wet,none,no,high
+2023-06-15,Bongabong,Finisher,214,2440,Wet,none,no,normal
+2023-06-15,Bulalacao,Culled Sow,164,2940,Wet,none,no,normal
+2023-06-15,Calapan City,Culled Boar,169,2890,Wet,none,no,high
+2023-06-16,Puerto Galera,Grower,210,2550,Wet,none,no,normal
+2023-06-16,Victoria,Piglets,220,2800,Wet,none,no,normal
+2023-06-16,Baco,Finisher,215,2450,Wet,none,no,high
+2023-06-16,Roxas,Culled Sow,165,2950,Wet,none,no,low
+2023-06-16,San Teodoro,Culled Boar,170,2900,Wet,none,no,normal
+2023-06-17,Naujan,Grower,211,2560,Wet,mild,no,normal
+2023-06-17,Socorro,Piglets,221,2810,Wet,mild,no,normal
+2023-06-17,Pola,Finisher,216,2460,Wet,mild,no,high
+2023-06-17,Pinamalayan,Culled Sow,166,2960,Wet,mild,no,normal
+2023-06-17,Gloria,Culled Boar,171,2910,Wet,mild,no,high
+2023-06-18,Bansud,Grower,212,2570,Wet,none,no,normal
+2023-06-18,Bongabong,Piglets,222,2820,Wet,none,no,high
+2023-06-18,Bulalacao,Finisher,217,2470,Wet,none,no,normal
+2023-06-18,Calapan City,Culled Sow,167,2970,Wet,none,no,normal
+2023-06-18,Puerto Galera,Culled Boar,172,2920,Wet,none,no,low
+2023-06-19,Victoria,Grower,213,2580,Wet,none,no,normal
+2023-06-19,Baco,Piglets,223,2830,Wet,none,no,high
+2023-06-19,Roxas,Finisher,218,2480,Wet,none,no,normal
+2023-06-19,San Teodoro,Culled Sow,168,2980,Wet,none,no,normal
+2023-06-19,Naujan,Culled Boar,173,2930,Wet,none,no,low
+2023-06-20,Socorro,Grower,214,2590,Wet,none,no,high
+2023-06-20,Pola,Piglets,224,2840,Wet,none,no,normal
+2023-06-20,Pinamalayan,Finisher,219,2490,Wet,none,no,normal
+2023-06-20,Gloria,Culled Sow,169,2990,Wet,none,no,normal
+2023-06-20,Bansud,Culled Boar,174,2940,Wet,none,no,high
+2023-07-01,Bongabong,Grower,215,2600,Wet,none,no,normal
+2023-07-01,Bulalacao,Piglets,225,2850,Wet,none,no,high
+2023-07-01,Calapan City,Finisher,220,2500,Wet,none,no,normal
+2023-07-01,Puerto Galera,Culled Sow,170,3000,Wet,none,no,normal
+2023-07-01,Victoria,Culled Boar,175,2950,Wet,none,no,low
+2023-07-02,Baco,Grower,216,2610,Wet,mild,no,normal
+2023-07-02,Roxas,Piglets,226,2860,Wet,mild,no,normal
+2023-07-02,San Teodoro,Finisher,221,2510,Wet,mild,no,high
+2023-07-02,Naujan,Culled Sow,171,3010,Wet,mild,no,normal
+2023-07-02,Socorro,Culled Boar,176,2960,Wet,mild,no,high
+2023-07-03,Pola,Grower,217,2620,Wet,none,no,normal
+2023-07-03,Pinamalayan,Piglets,227,2870,Wet,none,no,normal
+2023-07-03,Gloria,Finisher,222,2520,Wet,none,no,high
+2023-07-03,Bansud,Culled Sow,172,3020,Wet,none,no,low
+2023-07-03,Bongabong,Culled Boar,177,2970,Wet,none,no,normal
+2023-07-04,Bulalacao,Grower,218,2630,Wet,none,no,high
+2023-07-04,Calapan City,Piglets,228,2880,Wet,none,no,normal
+2023-07-04,Puerto Galera,Finisher,223,2530,Wet,none,no,normal
+2023-07-04,Victoria,Culled Sow,173,3030,Wet,none,no,normal
+2023-07-04,Baco,Culled Boar,178,2980,Wet,none,no,low
+2023-07-05,Roxas,Grower,219,2640,Wet,outbreak,no,low
+2023-07-05,San Teodoro,Piglets,229,2890,Wet,outbreak,no,low
+2023-07-05,Naujan,Finisher,224,2540,Wet,outbreak,no,low
+2023-07-05,Socorro,Culled Sow,174,3040,Wet,outbreak,no,low
+2023-07-05,Pola,Culled Boar,179,2990,Wet,outbreak,no,low
+2023-07-06,Pinamalayan,Grower,220,2650,Wet,none,no,normal
+2023-07-06,Gloria,Piglets,230,2900,Wet,none,no,high
+2023-07-06,Bansud,Finisher,225,2550,Wet,none,no,normal
+2023-07-06,Bongabong,Culled Sow,175,3050,Wet,none,no,normal
+2023-07-06,Bulalacao,Culled Boar,180,3000,Wet,none,no,high
+2023-07-07,Calapan City,Grower,221,2660,Wet,none,no,normal
+2023-07-07,Puerto Galera,Piglets,231,2910,Wet,none,no,normal
+2023-07-07,Victoria,Finisher,226,2560,Wet,none,no,high
+2023-07-07,Baco,Culled Sow,176,3060,Wet,none,no,low
+2023-07-07,Roxas,Culled Boar,181,3010,Wet,none,no,normal
+2023-07-08,San Teodoro,Grower,222,2670,Wet,none,no,high
+2023-07-08,Naujan,Piglets,232,2920,Wet,none,no,normal
+2023-07-08,Socorro,Finisher,227,2570,Wet,none,no,normal
+2023-07-08,Pola,Culled Sow,177,3070,Wet,none,no,normal
+2023-07-08,Pinamalayan,Culled Boar,182,3020,Wet,none,no,low
+2023-07-09,Gloria,Grower,223,2680,Wet,mild,no,normal
+2023-07-09,Bansud,Piglets,233,2930,Wet,mild,no,normal
+2023-07-09,Bongabong,Finisher,228,2580,Wet,mild,no,high
+2023-07-09,Bulalacao,Culled Sow,178,3080,Wet,mild,no,normal
+2023-07-09,Calapan City,Culled Boar,183,3030,Wet,mild,no,high
+2023-07-10,Puerto Galera,Grower,224,2690,Wet,none,no,normal
+2023-07-10,Victoria,Piglets,234,2940,Wet,none,no,high
+2023-07-10,Baco,Finisher,229,2590,Wet,none,no,normal
+2023-07-10,Roxas,Culled Sow,179,3090,Wet,none,no,normal
+2023-07-10,San Teodoro,Culled Boar,184,3040,Wet,none,no,low
+2023-07-11,Naujan,Grower,225,2700,Wet,none,no,normal
+2023-07-11,Socorro,Piglets,235,2950,Wet,none,no,normal
+2023-07-11,Pola,Finisher,230,2600,Wet,none,no,high
+2023-07-11,Pinamalayan,Culled Sow,180,3100,Wet,none,no,low
+2023-07-11,Gloria,Culled Boar,185,3050,Wet,none,no,normal
+2023-07-12,Bansud,Grower,226,2710,Wet,outbreak,no,low
+2023-07-12,Bongabong,Piglets,236,2960,Wet,outbreak,no,low
+2023-07-12,Bulalacao,Finisher,231,2610,Wet,outbreak,no,low
+2023-07-12,Calapan City,Culled Sow,181,3110,Wet,outbreak,no,low
+2023-07-12,Puerto Galera,Culled Boar,186,3060,Wet,outbreak,no,low
+2023-07-13,Victoria,Grower,227,2720,Wet,none,no,normal
+2023-07-13,Baco,Piglets,237,2970,Wet,none,no,high
+2023-07-13,Roxas,Finisher,232,2620,Wet,none,no,normal
+2023-07-13,San Teodoro,Culled Sow,182,3120,Wet,none,no,normal
+2023-07-13,Naujan,Culled Boar,187,3070,Wet,none,no,low
+2023-07-14,Socorro,Grower,228,2730,Wet,none,no,high
+2023-07-14,Pola,Piglets,238,2980,Wet,none,no,normal
+2023-07-14,Pinamalayan,Finisher,233,2630,Wet,none,no,normal
+2023-07-14,Gloria,Culled Sow,183,3130,Wet,none,no,normal
+2023-07-14,Bansud,Culled Boar,188,3080,Wet,none,no,high
+2023-07-15,Bongabong,Grower,229,2740,Wet,none,no,normal
+2023-07-15,Bulalacao,Piglets,239,2990,Wet,none,no,normal
+2023-07-15,Calapan City,Finisher,234,2640,Wet,none,no,high
+2023-07-15,Puerto Galera,Culled Sow,184,3140,Wet,none,no,low
+2023-07-15,Victoria,Culled Boar,189,3090,Wet,none,no,normal
+2023-07-16,Baco,Grower,230,2750,Wet,none,no,normal
+2023-07-16,Roxas,Piglets,240,3000,Wet,none,no,high
+2023-07-16,San Teodoro,Finisher,235,2650,Wet,none,no,normal
+2023-07-16,Naujan,Culled Sow,185,3150,Wet,none,no,normal
+2023-07-16,Socorro,Culled Boar,190,3100,Wet,none,no,low
+2023-07-17,Pola,Grower,231,2760,Wet,mild,no,normal
+2023-07-17,Pinamalayan,Piglets,241,3010,Wet,mild,no,normal
+2023-07-17,Gloria,Finisher,236,2660,Wet,mild,no,high
+2023-07-17,Bansud,Culled Sow,186,3160,Wet,mild,no,normal
+2023-07-17,Bongabong,Culled Boar,191,3110,Wet,mild,no,high
+2023-07-18,Bulalacao,Grower,232,2770,Wet,none,no,normal
+2023-07-18,Calapan City,Piglets,242,3020,Wet,none,no,high
+2023-07-18,Puerto Galera,Finisher,237,2670,Wet,none,no,normal
+2023-07-18,Victoria,Culled Sow,187,3170,Wet,none,no,normal
+2023-07-18,Baco,Culled Boar,192,3120,Wet,none,no,low
+2023-07-19,Roxas,Grower,233,2780,Wet,none,no,high
+2023-07-19,San Teodoro,Piglets,243,3030,Wet,none,no,normal
+2023-07-19,Naujan,Finisher,238,2680,Wet,none,no,normal
+2023-07-19,Socorro,Culled Sow,188,3180,Wet,none,no,normal
+2023-07-19,Pola,Culled Boar,193,3130,Wet,none,no,high
+2023-07-20,Pinamalayan,Grower,234,2790,Wet,none,no,normal
+2023-07-20,Gloria,Piglets,244,3040,Wet,none,no,normal
+2023-07-20,Bansud,Finisher,239,2690,Wet,none,no,high
+2023-07-20,Bongabong,Culled Sow,189,3190,Wet,none,no,low
+2023-07-20,Bulalacao,Culled Boar,194,3140,Wet,none,no,normal
+2023-08-01,Calapan City,Grower,235,2800,Wet,none,no,normal
+2023-08-01,Puerto Galera,Piglets,245,3050,Wet,none,no,high
+2023-08-01,Victoria,Finisher,240,2700,Wet,none,no,normal
+2023-08-01,Baco,Culled Sow,190,3200,Wet,none,no,normal
+2023-08-01,Roxas,Culled Boar,195,3150,Wet,none,no,low
+2023-08-02,San Teodoro,Grower,236,2810,Wet,mild,no,normal
+2023-08-02,Naujan,Piglets,246,3060,Wet,mild,no,normal
+2023-08-02,Socorro,Finisher,241,2710,Wet,mild,no,high
+2023-08-02,Pola,Culled Sow,191,3210,Wet,mild,no,normal
+2023-08-02,Pinamalayan,Culled Boar,196,3160,Wet,mild,no,high
+2023-08-03,Gloria,Grower,237,2820,Wet,none,no,normal
+2023-08-03,Bansud,Piglets,247,3070,Wet,none,no,normal
+2023-08-03,Bongabong,Finisher,242,2720,Wet,none,no,high
+2023-08-03,Bulalacao,Culled Sow,192,3220,Wet,none,no,low
+2023-08-03,Calapan City,Culled Boar,197,3170,Wet,none,no,normal
+2023-08-04,Puerto Galera,Grower,238,2830,Wet,none,no,normal
+2023-08-04,Victoria,Piglets,248,3080,Wet,none,no,high
+2023-08-04,Baco,Finisher,243,2730,Wet,none,no,normal
+2023-08-04,Roxas,Culled Sow,193,3230,Wet,none,no,normal
+2023-08-04,San Teodoro,Culled Boar,198,3180,Wet,none,no,low
+2023-08-05,Naujan,Grower,239,2840,Wet,outbreak,no,low
+2023-08-05,Socorro,Piglets,249,3090,Wet,outbreak,no,low
+2023-08-05,Pola,Finisher,244,2740,Wet,outbreak,no,low
+2023-08-05,Pinamalayan,Culled Sow,194,3240,Wet,outbreak,no,low
+2023-08-05,Gloria,Culled Boar,199,3190,Wet,outbreak,no,low
+2023-08-06,Bansud,Grower,240,2850,Wet,none,no,normal
+2023-08-06,Bongabong,Piglets,250,3100,Wet,none,no,normal
+2023-08-06,Bulalacao,Finisher,245,2750,Wet,none,no,high
+2023-08-06,Calapan City,Culled Sow,195,3250,Wet,none,no,low
+2023-08-06,Puerto Galera,Culled Boar,200,3200,Wet,none,no,normal
+2023-08-07,Victoria,Grower,241,2860,Wet,none,no,normal
+2023-08-07,Baco,Piglets,251,3110,Wet,none,no,high
+2023-08-07,Roxas,Finisher,246,2760,Wet,none,no,normal
+2023-08-07,San Teodoro,Culled Sow,196,3260,Wet,none,no,normal
+2023-08-07,Naujan,Culled Boar,201,3210,Wet,none,no,low
+2023-08-08,Socorro,Grower,242,2870,Wet,none,no,high
+2023-08-08,Pola,Piglets,252,3120,Wet,none,no,normal
+2023-08-08,Pinamalayan,Finisher,247,2770,Wet,none,no,normal
+2023-08-08,Gloria,Culled Sow,197,3270,Wet,none,no,normal
+2023-08-08,Bansud,Culled Boar,202,3220,Wet,none,no,high
+2023-08-09,Bongabong,Grower,243,2880,Wet,none,no,normal
+2023-08-09,Bulalacao,Piglets,253,3130,Wet,none,no,normal
+2023-08-09,Calapan City,Finisher,248,2780,Wet,none,no,high
+2023-08-09,Puerto Galera,Culled Sow,198,3280,Wet,none,no,low
+2023-08-09,Victoria,Culled Boar,203,3230,Wet,none,no,normal
+2023-08-10,Baco,Grower,244,2890,Wet,none,no,normal
+2023-08-10,Roxas,Piglets,254,3140,Wet,none,no,high
+2023-08-10,San Teodoro,Finisher,249,2790,Wet,none,no,normal
+2023-08-10,Naujan,Culled Sow,199,3290,Wet,none,no,normal
+2023-08-10,Socorro,Culled Boar,204,3240,Wet,none,no,low
+2023-09-01,Pola,Grower,245,2900,Dry,none,no,normal
+2023-09-01,Pinamalayan,Piglets,255,3150,Dry,none,no,high
+2023-09-01,Gloria,Finisher,250,2800,Dry,none,no,normal
+2023-09-01,Bansud,Culled Sow,200,3300,Dry,none,no,normal
+2023-09-01,Bongabong,Culled Boar,205,3250,Dry,none,no,low
+2023-09-02,Bulalacao,Grower,246,2910,Dry,mild,no,normal
+2023-09-02,Calapan City,Piglets,256,3160,Dry,mild,no,normal
+2023-09-02,Puerto Galera,Finisher,251,2810,Dry,mild,no,high
+2023-09-02,Victoria,Culled Sow,201,3310,Dry,mild,no,normal
+2023-09-02,Baco,Culled Boar,206,3260,Dry,mild,no,high
+2023-09-03,Roxas,Grower,247,2920,Dry,none,no,normal
+2023-09-03,San Teodoro,Piglets,257,3170,Dry,none,no,high
+2023-09-03,Naujan,Finisher,252,2820,Dry,none,no,normal
+2023-09-03,Socorro,Culled Sow,202,3320,Dry,none,no,normal
+2023-09-03,Pola,Culled Boar,207,3270,Dry,none,no,low
+2023-09-04,Pinamalayan,Grower,248,2930,Dry,none,no,normal
+2023-09-04,Gloria,Piglets,258,3180,Dry,none,no,normal
+2023-09-04,Bansud,Finisher,253,2830,Dry,none,no,high
+2023-09-04,Bongabong,Culled Sow,203,3330,Dry,none,no,low
+2023-09-04,Bulalacao,Culled Boar,208,3280,Dry,none,no,normal
+2023-09-05,Calapan City,Grower,249,2940,Dry,outbreak,no,low
+2023-09-05,Puerto Galera,Piglets,259,3190,Dry,outbreak,no,low
+2023-09-05,Victoria,Finisher,254,2840,Dry,outbreak,no,low
+2023-09-05,Baco,Culled Sow,204,3340,Dry,outbreak,no,low
+2023-09-05,Roxas,Culled Boar,209,3290,Dry,outbreak,no,low
+2023-09-06,San Teodoro,Grower,250,2950,Dry,none,no,high
+2023-09-06,Naujan,Piglets,260,3200,Dry,none,no,normal
+2023-09-06,Socorro,Finisher,255,2850,Dry,none,no,normal
+2023-09-06,Pola,Culled Sow,205,3350,Dry,none,no,normal
+2023-09-06,Pinamalayan,Culled Boar,210,3300,Dry,none,no,high
+2023-09-07,Gloria,Grower,251,2960,Dry,none,no,normal
+2023-09-07,Bansud,Piglets,261,3210,Dry,none,no,normal
+2023-09-07,Bongabong,Finisher,256,2860,Dry,none,no,high
+2023-09-07,Bulalacao,Culled Sow,206,3360,Dry,none,no,low
+2023-09-07,Calapan City,Culled Boar,211,3310,Dry,none,no,normal
+2023-09-08,Puerto Galera,Grower,252,2970,Dry,none,no,normal
+2023-09-08,Victoria,Piglets,262,3220,Dry,none,no,high
+2023-09-08,Baco,Finisher,257,2870,Dry,none,no,normal
+2023-09-08,Roxas,Culled Sow,207,3370,Dry,none,no,normal
+2023-09-08,San Teodoro,Culled Boar,212,3320,Dry,none,no,low
+2023-09-09,Naujan,Grower,253,2980,Dry,mild,no,normal
+2023-09-09,Socorro,Piglets,263,3230,Dry,mild,no,normal
+2023-09-09,Pola,Finisher,258,2880,Dry,mild,no,high
+2023-09-09,Pinamalayan,Culled Sow,208,3380,Dry,mild,no,normal
+2023-09-09,Gloria,Culled Boar,213,3330,Dry,mild,no,high
+2023-09-10,Bansud,Grower,254,2990,Dry,none,no,normal
+2023-09-10,Bongabong,Piglets,264,3240,Dry,none,no,normal
+2023-09-10,Bulalacao,Finisher,259,2890,Dry,none,no,high
+2023-09-10,Calapan City,Culled Sow,209,3390,Dry,none,no,low
+2023-09-10,Puerto Galera,Culled Boar,214,3340,Dry,none,no,normal
+2023-10-01,Victoria,Grower,255,3000,Dry,none,no,normal
+2023-10-01,Baco,Piglets,265,3250,Dry,none,no,high
+2023-10-01,Roxas,Finisher,260,2900,Dry,none,no,normal
+2023-10-01,San Teodoro,Culled Sow,210,3400,Dry,none,no,normal
+2023-10-01,Naujan,Culled Boar,215,3350,Dry,none,no,low
+2023-10-02,Socorro,Grower,256,3010,Dry,none,no,high
+2023-10-02,Pola,Piglets,266,3260,Dry,none,no,normal
+2023-10-02,Pinamalayan,Finisher,261,2910,Dry,none,no,normal
+2023-10-02,Gloria,Culled Sow,211,3410,Dry,none,no,normal
+2023-10-02,Bansud,Culled Boar,216,3360,Dry,none,no,high
+2023-10-03,Bongabong,Grower,257,3020,Dry,none,no,normal
+2023-10-03,Bulalacao,Piglets,267,3270,Dry,none,no,normal
+2023-10-03,Calapan City,Finisher,262,2920,Dry,none,no,high
+2023-10-03,Puerto Galera,Culled Sow,212,3420,Dry,none,no,normal
+2023-10-03,Victoria,Culled Boar,217,3370,Dry,none,no,low
+2023-10-04,Baco,Grower,258,3030,Dry,none,no,normal
+2023-10-04,Roxas,Piglets,268,3280,Dry,none,no,high
+2023-10-04,San Teodoro,Finisher,263,2930,Dry,none,no,normal
+2023-10-04,Naujan,Culled Sow,213,3430,Dry,none,no,normal
+2023-10-04,Socorro,Culled Boar,218,3380,Dry,none,no,high
+2023-10-05,Pola,Grower,259,3040,Dry,outbreak,no,low
+2023-10-05,Pinamalayan,Piglets,269,3290,Dry,outbreak,no,low
+2023-10-05,Gloria,Finisher,264,2940,Dry,outbreak,no,low
+2023-10-05,Bansud,Culled Sow,214,3440,Dry,outbreak,no,low
+2023-10-05,Bongabong,Culled Boar,219,3390,Dry,outbreak,no,low
+2023-10-06,Bulalacao,Grower,260,3050,Dry,none,no,high
+2023-10-06,Calapan City,Piglets,270,3300,Dry,none,no,normal
+2023-10-06,Puerto Galera,Finisher,265,2950,Dry,none,no,normal
+2023-10-06,Victoria,Culled Sow,215,3450,Dry,none,no,normal
+2023-10-06,Baco,Culled Boar,220,3400,Dry,none,no,high
+2023-10-07,Roxas,Grower,261,3060,Dry,none,no,normal
+2023-10-07,San Teodoro,Piglets,271,3310,Dry,none,no,high
+2023-10-07,Naujan,Finisher,266,2960,Dry,none,no,normal
+2023-10-07,Socorro,Culled Sow,216,3460,Dry,none,no,normal
+2023-10-07,Pola,Culled Boar,221,3410,Dry,none,no,low
+2023-10-08,Pinamalayan,Grower,262,3070,Dry,mild,no,normal
+2023-10-08,Gloria,Piglets,272,3320,Dry,mild,no,normal
+2023-10-08,Bansud,Finisher,267,2970,Dry,mild,no,high
+2023-10-08,Bongabong,Culled Sow,217,3470,Dry,mild,no,normal
+2023-10-08,Bulalacao,Culled Boar,222,3420,Dry,mild,no,high
+2023-10-09,Calapan City,Grower,263,3080,Dry,none,no,normal
+2023-10-09,Puerto Galera,Piglets,273,3330,Dry,none,no,high
+2023-10-09,Victoria,Finisher,268,2980,Dry,none,no,normal
+2023-10-09,Baco,Culled Sow,218,3480,Dry,none,no,normal
+2023-10-09,Roxas,Culled Boar,223,3430,Dry,none,no,low
+2023-10-10,San Teodoro,Grower,264,3090,Dry,none,no,high
+2023-10-10,Naujan,Piglets,274,3340,Dry,none,no,normal
+2023-10-10,Socorro,Finisher,269,2990,Dry,none,no,normal
+2023-10-10,Pola,Culled Sow,219,3490,Dry,none,no,normal
+2023-10-10,Pinamalayan,Culled Boar,224,3440,Dry,none,no,high
+2023-11-01,Gloria,Grower,265,3100,Dry,none,no,normal
+2023-11-01,Bansud,Piglets,275,3350,Dry,none,no,normal
+2023-11-01,Bongabong,Finisher,270,3000,Dry,none,no,high
+2023-11-01,Bulalacao,Culled Sow,220,3500,Dry,none,no,low
+2023-11-01,Calapan City,Culled Boar,225,3450,Dry,none,no,normal
+2023-11-02,Puerto Galera,Grower,266,3110,Dry,none,no,normal
+2023-11-02,Victoria,Piglets,276,3360,Dry,none,no,high
+2023-11-02,Baco,Finisher,271,3010,Dry,none,no,normal
+2023-11-02,Roxas,Culled Sow,221,3510,Dry,none,no,normal
+2023-11-02,San Teodoro,Culled Boar,226,3460,Dry,none,no,low
+2023-11-03,Naujan,Grower,267,3120,Dry,mild,no,normal
+2023-11-03,Socorro,Piglets,277,3370,Dry,mild,no,normal
+2023-11-03,Pola,Finisher,272,3020,Dry,mild,no,high
+2023-11-03,Pinamalayan,Culled Sow,222,3520,Dry,mild,no,normal
+2023-11-03,Gloria,Culled Boar,227,3470,Dry,mild,no,high
+2023-11-04,Bansud,Grower,268,3130,Dry,none,no,normal
+2023-11-04,Bongabong,Piglets,278,3380,Dry,none,no,normal
+2023-11-04,Bulalacao,Finisher,273,3030,Dry,none,no,high
+2023-11-04,Calapan City,Culled Sow,223,3530,Dry,none,no,low
+2023-11-04,Puerto Galera,Culled Boar,228,3480,Dry,none,no,normal
+2023-11-05,Victoria,Grower,269,3140,Dry,none,no,normal
+2023-11-05,Baco,Piglets,279,3390,Dry,none,no,high
+2023-11-05,Roxas,Finisher,274,3040,Dry,none,no,normal
+2023-11-05,San Teodoro,Culled Sow,224,3540,Dry,none,no,normal
+2023-11-05,Naujan,Culled Boar,229,3490,Dry,none,no,low
+2023-11-06,Socorro,Grower,270,3150,Dry,none,no,high
+2023-11-06,Pola,Piglets,280,3400,Dry,none,no,normal
+2023-11-06,Pinamalayan,Finisher,275,3050,Dry,none,no,normal
+2023-11-06,Gloria,Culled Sow,225,3550,Dry,none,no,normal
+2023-11-06,Bansud,Culled Boar,230,3500,Dry,none,no,high
+2023-11-07,Bongabong,Grower,271,3160,Dry,outbreak,no,low
+2023-11-07,Bulalacao,Piglets,281,3410,Dry,outbreak,no,low
+2023-11-07,Calapan City,Finisher,276,3060,Dry,outbreak,no,low
+2023-11-07,Puerto Galera,Culled Sow,226,3560,Dry,outbreak,no,low
+2023-11-07,Victoria,Culled Boar,231,3510,Dry,outbreak,no,low
+2023-11-08,Baco,Grower,272,3170,Dry,none,no,normal
+2023-11-08,Roxas,Piglets,282,3420,Dry,none,no,high
+2023-11-08,San Teodoro,Finisher,277,3070,Dry,none,no,normal
+2023-11-08,Naujan,Culled Sow,227,3570,Dry,none,no,normal
+2023-11-08,Socorro,Culled Boar,232,3520,Dry,none,no,low
+2023-11-09,Pola,Grower,273,3180,Dry,none,no,normal
+2023-11-09,Pinamalayan,Piglets,283,3430,Dry,none,no,normal
+2023-11-09,Gloria,Finisher,278,3080,Dry,none,no,high
+2023-11-09,Bansud,Culled Sow,228,3580,Dry,none,no,low
+2023-11-09,Bongabong,Culled Boar,233,3530,Dry,none,no,normal
+2023-11-10,Bulalacao,Grower,274,3190,Dry,mild,no,high
+2023-11-10,Calapan City,Piglets,284,3440,Dry,mild,no,normal
+2023-11-10,Puerto Galera,Finisher,279,3090,Dry,mild,no,normal
+2023-11-10,Victoria,Culled Sow,229,3590,Dry,mild,no,normal
+2023-11-10,Baco,Culled Boar,234,3540,Dry,mild,no,high
+2023-12-01,Roxas,Grower,275,3200,Dry,none,no,normal
+2023-12-01,San Teodoro,Piglets,285,3450,Dry,none,no,high
+2023-12-01,Naujan,Finisher,280,3100,Dry,none,no,normal
+2023-12-01,Socorro,Culled Sow,230,3600,Dry,none,no,normal
+2023-12-01,Pola,Culled Boar,235,3550,Dry,none,no,low
+2023-12-02,Pinamalayan,Grower,276,3210,Dry,none,no,normal
+2023-12-02,Gloria,Piglets,286,3460,Dry,none,no,normal
+2023-12-02,Bansud,Finisher,281,3110,Dry,none,no,high
+2023-12-02,Bongabong,Culled Sow,231,3610,Dry,none,no,low
+2023-12-02,Bulalacao,Culled Boar,236,3560,Dry,none,no,normal
+2023-12-03,Calapan City,Grower,277,3220,Dry,none,no,normal
+2023-12-03,Puerto Galera,Piglets,287,3470,Dry,none,no,high
+2023-12-03,Victoria,Finisher,282,3120,Dry,none,no,normal
+2023-12-03,Baco,Culled Sow,232,3620,Dry,none,no,normal
+2023-12-03,Roxas,Culled Boar,237,3570,Dry,none,no,low
+2023-12-04,San Teodoro,Grower,278,3230,Dry,none,no,high
+2023-12-04,Naujan,Piglets,288,3480,Dry,none,no,normal
+2023-12-04,Socorro,Finisher,283,3130,Dry,none,no,normal
+2023-12-04,Pola,Culled Sow,233,3630,Dry,none,no,normal
+2023-12-04,Pinamalayan,Culled Boar,238,3580,Dry,none,no,high
+2023-12-05,Gloria,Grower,279,3240,Dry,outbreak,no,low
+2023-12-05,Bansud,Piglets,289,3490,Dry,outbreak,no,low
+2023-12-05,Bongabong,Finisher,284,3140,Dry,outbreak,no,low
+2023-12-05,Bulalacao,Culled Sow,234,3640,Dry,outbreak,no,low
+2023-12-05,Calapan City,Culled Boar,239,3590,Dry,outbreak,no,low
+2023-12-06,Puerto Galera,Grower,280,3250,Dry,none,no,normal
+2023-12-06,Victoria,Piglets,290,3500,Dry,none,no,high
+2023-12-06,Baco,Finisher,285,3150,Dry,none,no,normal
+2023-12-06,Roxas,Culled Sow,235,3650,Dry,none,no,normal
+2023-12-06,San Teodoro,Culled Boar,240,3600,Dry,none,no,low
+2023-12-07,Naujan,Grower,281,3260,Dry,none,no,normal
+2023-12-07,Socorro,Piglets,291,3510,Dry,none,no,normal
+2023-12-07,Pola,Finisher,286,3160,Dry,none,no,high
+2023-12-07,Pinamalayan,Culled Sow,236,3660,Dry,none,no,low
+2023-12-07,Gloria,Culled Boar,241,3610,Dry,none,no,normal
+2023-12-08,Bansud,Grower,282,3270,Dry,none,no,normal
+2023-12-08,Bongabong,Piglets,292,3520,Dry,none,no,normal
+2023-12-08,Bulalacao,Finisher,287,3170,Dry,none,no,high
+2023-12-08,Calapan City,Culled Sow,237,3670,Dry,none,no,low
+2023-12-08,Puerto Galera,Culled Boar,242,3620,Dry,none,no,normal
+2023-12-09,Victoria,Grower,283,3280,Dry,mild,no,normal
+2023-12-09,Baco,Piglets,293,3530,Dry,mild,no,high
+2023-12-09,Roxas,Finisher,288,3180,Dry,mild,no,normal
+2023-12-09,San Teodoro,Culled Sow,238,3680,Dry,mild,no,normal
+2023-12-09,Naujan,Culled Boar,243,3630,Dry,mild,no,high
+2023-12-10,Socorro,Grower,284,3290,Dry,none,no,normal
+2023-12-10,Pola,Piglets,294,3540,Dry,none,no,normal
+2023-12-10,Pinamalayan,Finisher,289,3190,Dry,none,no,high
+2023-12-10,Gloria,Culled Sow,239,3690,Dry,none,no,low
+2023-12-10,Bansud,Culled Boar,244,3640,Dry,none,no,normal
+2024-01-01,Bongabong,Grower,285,3300,Dry,none,no,normal
+2024-01-01,Bulalacao,Piglets,295,3550,Dry,none,no,high
+2024-01-01,Calapan City,Finisher,290,3200,Dry,none,no,normal
+2024-01-01,Puerto Galera,Culled Sow,240,3700,Dry,none,no,normal
+2024-01-01,Victoria,Culled Boar,245,3650,Dry,none,no,low
+2024-01-02,Baco,Grower,286,3310,Dry,mild,no,normal
+2024-01-02,Roxas,Piglets,296,3560,Dry,mild,no,normal
+2024-01-02,San Teodoro,Finisher,291,3210,Dry,mild,no,high
+2024-01-02,Naujan,Culled Sow,241,3710,Dry,mild,no,normal
+2024-01-02,Socorro,Culled Boar,246,3660,Dry,mild,no,high
+2024-01-03,Pola,Grower,287,3320,Dry,none,no,normal
+2024-01-03,Pinamalayan,Piglets,297,3570,Dry,none,no,normal
+2024-01-03,Gloria,Finisher,292,3220,Dry,none,no,high
+2024-01-03,Bansud,Culled Sow,242,3720,Dry,none,no,low
+2024-01-03,Bongabong,Culled Boar,247,3670,Dry,none,no,normal
+2024-01-04,Bulalacao,Grower,288,3330,Dry,none,no,high
+2024-01-04,Calapan City,Piglets,298,3580,Dry,none,no,normal
+2024-01-04,Puerto Galera,Finisher,293,3230,Dry,none,no,normal
+2024-01-04,Victoria,Culled Sow,243,3730,Dry,none,no,normal
+2024-01-04,Baco,Culled Boar,248,3680,Dry,none,no,low
+2024-01-05,Roxas,Grower,289,3340,Dry,outbreak,no,low
+2024-01-05,San Teodoro,Piglets,299,3590,Dry,outbreak,no,low
+2024-01-05,Naujan,Finisher,294,3240,Dry,outbreak,no,low
+2024-01-05,Socorro,Culled Sow,244,3740,Dry,outbreak,no,low
+2024-01-05,Pola,Culled Boar,249,3690,Dry,outbreak,no,low
+2024-01-06,Pinamalayan,Grower,290,3350,Dry,none,no,normal
+2024-01-06,Gloria,Piglets,300,3600,Dry,none,no,high
+2024-01-06,Bansud,Finisher,295,3250,Dry,none,no,normal
+2024-01-06,Bongabong,Culled Sow,245,3750,Dry,none,no,normal
+2024-01-06,Bulalacao,Culled Boar,250,3700,Dry,none,no,high
+2024-01-07,Calapan City,Grower,291,3360,Dry,none,no,normal
+2024-01-07,Puerto Galera,Piglets,301,3610,Dry,none,no,normal
+2024-01-07,Victoria,Finisher,296,3260,Dry,none,no,high
+2024-01-07,Baco,Culled Sow,246,3760,Dry,none,no,low
+2024-01-07,Roxas,Culled Boar,251,3710,Dry,none,no,normal
+2024-01-08,San Teodoro,Grower,292,3370,Dry,none,no,high
+2024-01-08,Naujan,Piglets,302,3620,Dry,none,no,normal
+2024-01-08,Socorro,Finisher,297,3270,Dry,none,no,normal
+2024-01-08,Pola,Culled Sow,247,3770,Dry,none,no,normal
+2024-01-08,Pinamalayan,Culled Boar,252,3720,Dry,none,no,low
+2024-01-09,Gloria,Grower,293,3380,Dry,mild,no,normal
+2024-01-09,Bansud,Piglets,303,3630,Dry,mild,no,normal
+2024-01-09,Bongabong,Finisher,298,3280,Dry,mild,no,high
+2024-01-09,Bulalacao,Culled Sow,248,3780,Dry,mild,no,normal
+2024-01-09,Calapan City,Culled Boar,253,3730,Dry,mild,no,high
+2024-01-10,Puerto Galera,Grower,294,3390,Dry,none,no,normal
+2024-01-10,Victoria,Piglets,304,3640,Dry,none,no,high
+2024-01-10,Baco,Finisher,299,3290,Dry,none,no,normal
+2024-01-10,Roxas,Culled Sow,249,3790,Dry,none,no,normal
+2024-01-10,San Teodoro,Culled Boar,254,3740,Dry,none,no,low
+2024-02-01,Naujan,Grower,295,3400,Dry,none,no,normal
+2024-02-01,Socorro,Piglets,305,3650,Dry,none,no,normal
+2024-02-01,Pola,Finisher,300,3300,Dry,none,no,high
+2024-02-01,Pinamalayan,Culled Sow,250,3800,Dry,none,no,low
+2024-02-01,Gloria,Culled Boar,255,3750,Dry,none,no,normal
+2024-02-02,Bansud,Grower,296,3410,Dry,none,no,normal
+2024-02-02,Bongabong,Piglets,306,3660,Dry,none,no,high
+2024-02-02,Bulalacao,Finisher,301,3310,Dry,none,no,normal
+2024-02-02,Calapan City,Culled Sow,251,3810,Dry,none,no,normal
+2024-02-02,Puerto Galera,Culled Boar,256,3760,Dry,none,no,low
+2024-02-03,Victoria,Grower,297,3420,Dry,none,no,normal
+2024-02-03,Baco,Piglets,307,3670,Dry,none,no,normal
+2024-02-03,Roxas,Finisher,302,3320,Dry,none,no,high
+2024-02-03,San Teodoro,Culled Sow,252,3820,Dry,none,no,normal
+2024-02-03,Naujan,Culled Boar,257,3770,Dry,none,no,high
+2024-02-04,Socorro,Grower,298,3430,Dry,none,no,normal
+2024-02-04,Pola,Piglets,308,3680,Dry,none,no,normal
+2024-02-04,Pinamalayan,Finisher,303,3330,Dry,none,no,high
+2024-02-04,Gloria,Culled Sow,253,3830,Dry,none,no,low
+2024-02-04,Bansud,Culled Boar,258,3780,Dry,none,no,normal
+2024-02-05,Bongabong,Grower,299,3440,Dry,outbreak,no,low
+2024-02-05,Bulalacao,Piglets,309,3690,Dry,outbreak,no,low
+2024-02-05,Calapan City,Finisher,304,3340,Dry,outbreak,no,low
+2024-02-05,Puerto Galera,Culled Sow,254,3840,Dry,outbreak,no,low
+2024-02-05,Victoria,Culled Boar,259,3790,Dry,outbreak,no,low
+2024-02-06,Baco,Grower,300,3450,Dry,none,no,normal
+2024-02-06,Roxas,Piglets,310,3700,Dry,none,no,high
+2024-02-06,San Teodoro,Finisher,305,3350,Dry,none,no,normal
+2024-02-06,Naujan,Culled Sow,255,3850,Dry,none,no,normal
+2024-02-06,Socorro,Culled Boar,260,3800,Dry,none,no,low
+2024-02-07,Pola,Grower,301,3460,Dry,none,no,normal
+2024-02-07,Pinamalayan,Piglets,311,3710,Dry,none,no,normal
+2024-02-07,Gloria,Finisher,306,3360,Dry,none,no,high
+2024-02-07,Bansud,Culled Sow,256,3860,Dry,none,no,low
+2024-02-07,Bongabong,Culled Boar,261,3810,Dry,none,no,normal
+2024-02-08,Bulalacao,Grower,302,3470,Dry,mild,no,high
+2024-02-08,Calapan City,Piglets,312,3720,Dry,mild,no,normal
+2024-02-08,Puerto Galera,Finisher,307,3370,Dry,mild,no,normal
+2024-02-08,Victoria,Culled Sow,257,3870,Dry,mild,no,normal
+2024-02-08,Baco,Culled Boar,262,3820,Dry,mild,no,high
+2024-02-09,Roxas,Grower,303,3480,Dry,none,no,normal
+2024-02-09,San Teodoro,Piglets,313,3730,Dry,none,no,high
+2024-02-09,Naujan,Finisher,308,3380,Dry,none,no,normal
+2024-02-09,Socorro,Culled Sow,258,3880,Dry,none,no,normal
+2024-02-09,Pola,Culled Boar,263,3830,Dry,none,no,low
+2024-02-10,Pinamalayan,Grower,304,3490,Dry,none,no,normal
+2024-02-10,Gloria,Piglets,314,3740,Dry,none,no,normal
+2024-02-10,Bansud,Finisher,309,3390,Dry,none,no,high
+2024-02-10,Bongabong,Culled Sow,259,3890,Dry,none,no,low
+2024-02-10,Bulalacao,Culled Boar,264,3840,Dry,none,no,normal
+
+2024-03-01,Calapan City,Grower,305,3500,Dry,none,no,normal
+2024-03-01,Puerto Galera,Piglets,315,3750,Dry,none,no,high
+2024-03-01,Victoria,Finisher,310,3400,Dry,none,no,normal
+2024-03-01,Baco,Culled Sow,260,3900,Dry,none,no,normal
+2024-03-01,Roxas,Culled Boar,265,3850,Dry,none,no,low
+2024-03-02,San Teodoro,Grower,306,3510,Dry,none,no,high
+2024-03-02,Naujan,Piglets,316,3760,Dry,none,no,normal
+2024-03-02,Socorro,Finisher,311,3410,Dry,none,no,normal
+2024-03-02,Pola,Culled Sow,261,3910,Dry,none,no,normal
+2024-03-02,Pinamalayan,Culled Boar,266,3860,Dry,none,no,high
+2024-03-03,Gloria,Grower,307,3520,Dry,none,no,normal
+2024-03-03,Bansud,Piglets,317,3770,Dry,none,no,normal
+2024-03-03,Bongabong,Finisher,312,3420,Dry,none,no,high
+2024-03-03,Bulalacao,Culled Sow,262,3920,Dry,none,no,low
+2024-03-03,Calapan City,Culled Boar,267,3870,Dry,none,no,normal
+2024-03-04,Puerto Galera,Grower,308,3530,Dry,outbreak,no,low
+2024-03-04,Victoria,Piglets,318,3780,Dry,outbreak,no,low
+2024-03-04,Baco,Finisher,313,3430,Dry,outbreak,no,low
+2024-03-04,Roxas,Culled Sow,263,3930,Dry,outbreak,no,low
+2024-03-04,San Teodoro,Culled Boar,268,3880,Dry,outbreak,no,low
+2024-03-05,Naujan,Grower,309,3540,Dry,none,no,normal
+2024-03-05,Socorro,Piglets,319,3790,Dry,none,no,high
+2024-03-05,Pola,Finisher,314,3440,Dry,none,no,normal
+2024-03-05,Pinamalayan,Culled Sow,264,3940,Dry,none,no,normal
+2024-03-05,Gloria,Culled Boar,269,3890,Dry,none,no,low
+2024-03-06,Bansud,Grower,310,3550,Dry,none,no,normal
+2024-03-06,Bongabong,Piglets,320,3800,Dry,none,no,normal
+2024-03-06,Bulalacao,Finisher,315,3450,Dry,none,no,high
+2024-03-06,Calapan City,Culled Sow,265,3950,Dry,none,no,low
+2024-03-06,Puerto Galera,Culled Boar,270,3900,Dry,none,no,normal
+2024-03-07,Victoria,Grower,311,3560,Dry,mild,no,normal
+2024-03-07,Baco,Piglets,321,3810,Dry,mild,no,high
+2024-03-07,Roxas,Finisher,316,3460,Dry,mild,no,normal
+2024-03-07,San Teodoro,Culled Sow,266,3960,Dry,mild,no,normal
+2024-03-07,Naujan,Culled Boar,271,3910,Dry,mild,no,high
+2024-03-08,Socorro,Grower,312,3570,Dry,none,no,normal
+2024-03-08,Pola,Piglets,322,3820,Dry,none,no,normal
+2024-03-08,Pinamalayan,Finisher,317,3470,Dry,none,no,high
+2024-03-08,Gloria,Culled Sow,267,3970,Dry,none,no,low
+2024-03-08,Bansud,Culled Boar,272,3920,Dry,none,no,normal
+2024-03-09,Bongabong,Grower,313,3580,Dry,none,no,high
+2024-03-09,Bulalacao,Piglets,323,3830,Dry,none,no,normal
+2024-03-09,Calapan City,Finisher,318,3480,Dry,none,no,normal
+2024-03-09,Puerto Galera,Culled Sow,268,3980,Dry,none,no,normal
+2024-03-09,Victoria,Culled Boar,273,3930,Dry,none,no,low
+2024-03-10,Baco,Grower,314,3590,Dry,none,no,normal
+2024-03-10,Roxas,Piglets,324,3840,Dry,none,no,high
+2024-03-10,San Teodoro,Finisher,319,3490,Dry,none,no,normal
+2024-03-10,Naujan,Culled Sow,269,3990,Dry,none,no,normal
+2024-03-10,Socorro,Culled Boar,274,3940,Dry,none,no,high
+2024-04-01,Pola,Grower,315,3600,Dry,none,no,normal
+2024-04-01,Pinamalayan,Piglets,325,3850,Dry,none,no,normal
+2024-04-01,Gloria,Finisher,320,3500,Dry,none,no,high
+2024-04-01,Bansud,Culled Sow,270,4000,Dry,none,no,low
+2024-04-01,Bongabong,Culled Boar,275,3950,Dry,none,no,normal
+2024-04-02,Bulalacao,Grower,316,3610,Dry,none,no,high
+2024-04-02,Calapan City,Piglets,326,3860,Dry,none,no,normal
+2024-04-02,Puerto Galera,Finisher,321,3510,Dry,none,no,normal
+2024-04-02,Victoria,Culled Sow,271,4010,Dry,none,no,normal
+2024-04-02,Baco,Culled Boar,276,3960,Dry,none,no,low
+2024-04-03,Roxas,Grower,317,3620,Dry,none,no,normal
+2024-04-03,San Teodoro,Piglets,327,3870,Dry,none,no,high
+2024-04-03,Naujan,Finisher,322,3520,Dry,none,no,normal
+2024-04-03,Socorro,Culled Sow,272,4020,Dry,none,no,normal
+2024-04-03,Pola,Culled Boar,277,3970,Dry,none,no,high
+2024-04-04,Pinamalayan,Grower,318,3630,Dry,outbreak,no,low
+2024-04-04,Gloria,Piglets,328,3880,Dry,outbreak,no,low
+2024-04-04,Bansud,Finisher,323,3530,Dry,outbreak,no,low
+2024-04-04,Bongabong,Culled Sow,273,4030,Dry,outbreak,no,low
+2024-04-04,Bulalacao,Culled Boar,278,3980,Dry,outbreak,no,low
+2024-04-05,Calapan City,Grower,319,3640,Dry,none,no,normal
+2024-04-05,Puerto Galera,Piglets,329,3890,Dry,none,no,high
+2024-04-05,Victoria,Finisher,324,3540,Dry,none,no,normal
+2024-04-05,Baco,Culled Sow,274,4040,Dry,none,no,normal
+2024-04-05,Roxas,Culled Boar,279,3990,Dry,none,no,low
+2024-04-06,San Teodoro,Grower,320,3650,Dry,none,no,high
+2024-04-06,Naujan,Piglets,330,3900,Dry,none,no,normal
+2024-04-06,Socorro,Finisher,325,3550,Dry,none,no,normal
+2024-04-06,Pola,Culled Sow,275,4050,Dry,none,no,normal
+2024-04-06,Pinamalayan,Culled Boar,280,4000,Dry,none,no,high
+2024-04-07,Gloria,Grower,321,3660,Dry,mild,no,normal
+2024-04-07,Bansud,Piglets,331,3910,Dry,mild,no,normal
+2024-04-07,Bongabong,Finisher,326,3560,Dry,mild,no,high
+2024-04-07,Bulalacao,Culled Sow,276,4060,Dry,mild,no,normal
+2024-04-07,Calapan City,Culled Boar,281,4010,Dry,mild,no,high
+2024-04-08,Puerto Galera,Grower,322,3670,Dry,none,no,normal
+2024-04-08,Victoria,Piglets,332,3920,Dry,none,no,high
+2024-04-08,Baco,Finisher,327,3570,Dry,none,no,normal
+2024-04-08,Roxas,Culled Sow,277,4070,Dry,none,no,normal
+2024-04-08,San Teodoro,Culled Boar,282,4020,Dry,none,no,low
+2024-04-09,Naujan,Grower,323,3680,Dry,none,no,normal
+2024-04-09,Socorro,Piglets,333,3930,Dry,none,no,normal
+2024-04-09,Pola,Finisher,328,3580,Dry,none,no,high
+2024-04-09,Pinamalayan,Culled Sow,278,4080,Dry,none,no,low
+2024-04-09,Gloria,Culled Boar,283,4030,Dry,none,no,normal
+2024-04-10,Bansud,Grower,324,3690,Dry,none,no,normal
+2024-04-10,Bongabong,Piglets,334,3940,Dry,none,no,normal
+2024-04-10,Bulalacao,Finisher,329,3590,Dry,none,no,high
+2024-04-10,Calapan City,Culled Sow,279,4090,Dry,none,no,low
+2024-04-10,Puerto Galera,Culled Boar,284,4040,Dry,none,no,normal
+2024-05-01,Victoria,Grower,325,3700,Wet,none,no,normal
+2024-05-01,Baco,Piglets,335,3950,Wet,none,no,high
+2024-05-01,Roxas,Finisher,330,3600,Wet,none,no,normal
+2024-05-01,San Teodoro,Culled Sow,280,4100,Wet,none,no,normal
+2024-05-01,Naujan,Culled Boar,285,4050,Wet,none,no,low
+2024-05-02,Socorro,Grower,326,3710,Wet,mild,no,normal
+2024-05-02,Pola,Piglets,336,3960,Wet,mild,no,normal
+2024-05-02,Pinamalayan,Finisher,331,3610,Wet,mild,no,high
+2024-05-02,Gloria,Culled Sow,281,4110,Wet,mild,no,normal
+2024-05-02,Bansud,Culled Boar,286,4060,Wet,mild,no,high
+2024-05-03,Bongabong,Grower,327,3720,Wet,none,no,normal
+2024-05-03,Bulalacao,Piglets,337,3970,Wet,none,no,normal
+2024-05-03,Calapan City,Finisher,332,3620,Wet,none,no,high
+2024-05-03,Puerto Galera,Culled Sow,282,4120,Wet,none,no,low
+2024-05-03,Victoria,Culled Boar,287,4070,Wet,none,no,normal
+2024-05-04,Baco,Grower,328,3730,Wet,none,no,normal
+2024-05-04,Roxas,Piglets,338,3980,Wet,none,no,high
+2024-05-04,San Teodoro,Finisher,333,3630,Wet,none,no,normal
+2024-05-04,Naujan,Culled Sow,283,4130,Wet,none,no,normal
+2024-05-04,Socorro,Culled Boar,288,4080,Wet,none,no,low
+2024-05-05,Pola,Grower,329,3740,Wet,outbreak,no,low
+2024-05-05,Pinamalayan,Piglets,339,3990,Wet,outbreak,no,low
+2024-05-05,Gloria,Finisher,334,3640,Wet,outbreak,no,low
+2024-05-05,Bansud,Culled Sow,284,4140,Wet,outbreak,no,low
+2024-05-05,Bongabong,Culled Boar,289,4090,Wet,outbreak,no,low
+2024-05-06,Bulalacao,Grower,330,3750,Wet,none,no,high
+2024-05-06,Calapan City,Piglets,340,4000,Wet,none,no,normal
+2024-05-06,Puerto Galera,Finisher,335,3650,Wet,none,no,normal
+2024-05-06,Victoria,Culled Sow,285,4150,Wet,none,no,normal
+2024-05-06,Baco,Culled Boar,290,4100,Wet,none,no,high
+2024-05-07,Roxas,Grower,331,3760,Wet,none,no,normal
+2024-05-07,San Teodoro,Piglets,341,4010,Wet,none,no,high
+2024-05-07,Naujan,Finisher,336,3660,Wet,none,no,normal
+2024-05-07,Socorro,Culled Sow,286,4160,Wet,none,no,normal
+2024-05-07,Pola,Culled Boar,291,4110,Wet,none,no,low
+2024-05-08,Pinamalayan,Grower,332,3770,Wet,none,no,normal
+2024-05-08,Gloria,Piglets,342,4020,Wet,none,no,normal
+2024-05-08,Bansud,Finisher,337,3670,Wet,none,no,high
+2024-05-08,Bongabong,Culled Sow,287,4170,Wet,none,no,low
+2024-05-08,Bulalacao,Culled Boar,292,4120,Wet,none,no,normal
+2024-05-09,Calapan City,Grower,333,3780,Wet,mild,no,normal
+2024-05-09,Puerto Galera,Piglets,343,4030,Wet,mild,no,high
+2024-05-09,Victoria,Finisher,338,3680,Wet,mild,no,normal
+2024-05-09,Baco,Culled Sow,288,4180,Wet,mild,no,normal
+2024-05-09,Roxas,Culled Boar,293,4130,Wet,mild,no,high
+2024-05-10,San Teodoro,Grower,334,3790,Wet,none,no,high
+2024-05-10,Naujan,Piglets,344,4040,Wet,none,no,normal
+2024-05-10,Socorro,Finisher,339,3690,Wet,none,no,normal
+2024-05-10,Pola,Culled Sow,289,4190,Wet,none,no,normal
+2024-05-10,Pinamalayan,Culled Boar,294,4140,Wet,none,no,low
+2024-06-01,Gloria,Grower,335,3800,Wet,none,no,normal
+2024-06-01,Bansud,Piglets,345,4050,Wet,none,no,normal
+2024-06-01,Bongabong,Finisher,340,3700,Wet,none,no,high
+2024-06-01,Bulalacao,Culled Sow,290,4200,Wet,none,no,low
+2024-06-01,Calapan City,Culled Boar,295,4150,Wet,none,no,normal
+2024-06-02,Puerto Galera,Grower,336,3810,Wet,none,no,normal
+2024-06-02,Victoria,Piglets,346,4060,Wet,none,no,high
+2024-06-02,Baco,Finisher,341,3710,Wet,none,no,normal
+2024-06-02,Roxas,Culled Sow,291,4210,Wet,none,no,normal
+2024-06-02,San Teodoro,Culled Boar,296,4160,Wet,none,no,low
+2024-06-03,Naujan,Grower,337,3820,Wet,none,no,normal
+2024-06-03,Socorro,Piglets,347,4070,Wet,none,no,normal
+2024-06-03,Pola,Finisher,342,3720,Wet,none,no,high
+2024-06-03,Pinamalayan,Culled Sow,292,4220,Wet,none,no,low
+2024-06-03,Gloria,Culled Boar,297,4170,Wet,none,no,normal
+2024-06-04,Bansud,Grower,338,3830,Wet,none,no,normal
+2024-06-04,Bongabong,Piglets,348,4080,Wet,none,no,high
+2024-06-04,Bulalacao,Finisher,343,3730,Wet,none,no,normal
+2024-06-04,Calapan City,Culled Sow,293,4230,Wet,none,no,normal
+2024-06-04,Puerto Galera,Culled Boar,298,4180,Wet,none,no,low
+2024-06-05,Victoria,Grower,339,3840,Wet,outbreak,no,low
+2024-06-05,Baco,Piglets,349,4090,Wet,outbreak,no,low
+2024-06-05,Roxas,Finisher,344,3740,Wet,outbreak,no,low
+2024-06-05,San Teodoro,Culled Sow,294,4240,Wet,outbreak,no,low
+2024-06-05,Naujan,Culled Boar,299,4190,Wet,outbreak,no,low
+2024-06-06,Socorro,Grower,340,3850,Wet,none,no,high
+2024-06-06,Pola,Piglets,350,4100,Wet,none,no,normal
+2024-06-06,Pinamalayan,Finisher,345,3750,Wet,none,no,normal
+2024-06-06,Gloria,Culled Sow,295,4250,Wet,none,no,normal
+2024-06-06,Bansud,Culled Boar,300,4200,Wet,none,no,high
+2024-06-07,Bongabong,Grower,341,3860,Wet,none,no,normal
+2024-06-07,Bulalacao,Piglets,351,4110,Wet,none,no,normal
+2024-06-07,Calapan City,Finisher,346,3760,Wet,none,no,high
+2024-06-07,Puerto Galera,Culled Sow,296,4260,Wet,none,no,low
+2024-06-07,Victoria,Culled Boar,301,4210,Wet,none,no,normal
+2024-06-08,Baco,Grower,342,3870,Wet,none,no,normal
+2024-06-08,Roxas,Piglets,352,4120,Wet,none,no,high
+2024-06-08,San Teodoro,Finisher,347,3770,Wet,none,no,normal
+2024-06-08,Naujan,Culled Sow,297,4270,Wet,none,no,normal
+2024-06-08,Socorro,Culled Boar,302,4220,Wet,none,no,low
+2024-06-09,Pola,Grower,343,3880,Wet,mild,no,normal
+2024-06-09,Pinamalayan,Piglets,353,4130,Wet,mild,no,normal
+2024-06-09,Gloria,Finisher,348,3780,Wet,mild,no,high
+2024-06-09,Bansud,Culled Sow,298,4280,Wet,mild,no,normal
+2024-06-09,Bongabong,Culled Boar,303,4230,Wet,mild,no,high
+2024-06-10,Bulalacao,Grower,344,3890,Wet,none,no,normal
+2024-06-10,Calapan City,Piglets,354,4140,Wet,none,no,high
+2024-06-10,Puerto Galera,Finisher,349,3790,Wet,none,no,normal
+2024-06-10,Victoria,Culled Sow,299,4290,Wet,none,no,normal
+2024-06-10,Baco,Culled Boar,304,4240,Wet,none,no,low
+2024-07-01,Roxas,Grower,345,3900,Wet,none,no,normal
+2024-07-01,San Teodoro,Piglets,355,4150,Wet,none,no,high
+2024-07-01,Naujan,Finisher,350,3800,Wet,none,no,normal
+2024-07-01,Socorro,Culled Sow,300,4300,Wet,none,no,normal
+2024-07-01,Pola,Culled Boar,305,4250,Wet,none,no,low
+2024-07-02,Pinamalayan,Grower,346,3910,Wet,none,no,normal
+2024-07-02,Gloria,Piglets,356,4160,Wet,none,no,normal
+2024-07-02,Bansud,Finisher,351,3810,Wet,none,no,high
+2024-07-02,Bongabong,Culled Sow,301,4310,Wet,none,no,low
+2024-07-02,Bulalacao,Culled Boar,306,4260,Wet,none,no,normal
+2024-07-03,Calapan City,Grower,347,3920,Wet,none,no,normal
+2024-07-03,Puerto Galera,Piglets,357,4170,Wet,none,no,high
+2024-07-03,Victoria,Finisher,352,3820,Wet,none,no,normal
+2024-07-03,Baco,Culled Sow,302,4320,Wet,none,no,normal
+2024-07-03,Roxas,Culled Boar,307,4270,Wet,none,no,high
+2024-07-04,San Teodoro,Grower,348,3930,Wet,none,no,high
+2024-07-04,Naujan,Piglets,358,4180,Wet,none,no,normal
+2024-07-04,Socorro,Finisher,353,3830,Wet,none,no,normal
+2024-07-04,Pola,Culled Sow,303,4330,Wet,none,no,normal
+2024-07-04,Pinamalayan,Culled Boar,308,4280,Wet,none,no,low
+2024-07-05,Gloria,Grower,349,3940,Wet,outbreak,no,low
+2024-07-05,Bansud,Piglets,359,4190,Wet,outbreak,no,low
+2024-07-05,Bongabong,Finisher,354,3840,Wet,outbreak,no,low
+2024-07-05,Bulalacao,Culled Sow,304,4340,Wet,outbreak,no,low
+2024-07-05,Calapan City,Culled Boar,309,4290,Wet,outbreak,no,low
+2024-07-06,Puerto Galera,Grower,350,3950,Wet,none,no,normal
+2024-07-06,Victoria,Piglets,360,4200,Wet,none,no,high
+2024-07-06,Baco,Finisher,355,3850,Wet,none,no,normal
+2024-07-06,Roxas,Culled Sow,305,4350,Wet,none,no,normal
+2024-07-06,San Teodoro,Culled Boar,310,4300,Wet,none,no,low
+2024-07-07,Naujan,Grower,351,3960,Wet,none,no,normal
+2024-07-07,Socorro,Piglets,361,4210,Wet,none,no,normal
+2024-07-07,Pola,Finisher,356,3860,Wet,none,no,high
+2024-07-07,Pinamalayan,Culled Sow,306,4360,Wet,none,no,low
+2024-07-07,Gloria,Culled Boar,311,4310,Wet,none,no,normal
+2024-07-08,Bansud,Grower,352,3970,Wet,mild,no,normal
+2024-07-08,Bongabong,Piglets,362,4220,Wet,mild,no,normal
+2024-07-08,Bulalacao,Finisher,357,3870,Wet,mild,no,high
+2024-07-08,Calapan City,Culled Sow,307,4370,Wet,mild,no,normal
+2024-07-08,Puerto Galera,Culled Boar,312,4320,Wet,mild,no,high
+2024-07-09,Victoria,Grower,353,3980,Wet,none,no,normal
+2024-07-09,Baco,Piglets,363,4230,Wet,none,no,high
+2024-07-09,Roxas,Finisher,358,3880,Wet,none,no,normal
+2024-07-09,San Teodoro,Culled Sow,308,4380,Wet,none,no,normal
+2024-07-09,Naujan,Culled Boar,313,4330,Wet,none,no,low
+2024-07-10,Socorro,Grower,354,3990,Wet,none,no,normal
+2024-07-10,Pola,Piglets,364,4240,Wet,none,no,normal
+2024-07-10,Pinamalayan,Finisher,359,3890,Wet,none,no,high
+2024-07-10,Gloria,Culled Sow,309,4390,Wet,none,no,low
+2024-07-10,Bansud,Culled Boar,314,4340,Wet,none,no,normal
+2024-08-01,Bongabong,Grower,355,4000,Wet,none,no,normal
+2024-08-01,Bulalacao,Piglets,365,4250,Wet,none,no,high
+2024-08-01,Calapan City,Finisher,360,3900,Wet,none,no,normal
+2024-08-01,Puerto Galera,Culled Sow,310,4400,Wet,none,no,normal
+2024-08-01,Victoria,Culled Boar,315,4350,Wet,none,no,low
+2024-08-02,Baco,Grower,356,4010,Wet,none,no,normal
+2024-08-02,Roxas,Piglets,366,4260,Wet,none,no,normal
+2024-08-02,San Teodoro,Finisher,361,3910,Wet,none,no,high
+2024-08-02,Naujan,Culled Sow,311,4410,Wet,none,no,normal
+2024-08-02,Socorro,Culled Boar,316,4360,Wet,none,no,high
+2024-08-03,Pola,Grower,357,4020,Wet,none,no,normal
+2024-08-03,Pinamalayan,Piglets,367,4270,Wet,none,no,normal
+2024-08-03,Gloria,Finisher,362,3920,Wet,none,no,high
+2024-08-03,Bansud,Culled Sow,312,4420,Wet,none,no,low
+2024-08-03,Bongabong,Culled Boar,317,4370,Wet,none,no,normal
+2024-08-04,Bulalacao,Grower,358,4030,Wet,none,no,high
+2024-08-04,Calapan City,Piglets,368,4280,Wet,none,no,normal
+2024-08-04,Puerto Galera,Finisher,363,3930,Wet,none,no,normal
+2024-08-04,Victoria,Culled Sow,313,4430,Wet,none,no,normal
+2024-08-04,Baco,Culled Boar,318,4380,Wet,none,no,low
+2024-08-05,Roxas,Grower,359,4040,Wet,outbreak,no,low
+2024-08-05,San Teodoro,Piglets,369,4290,Wet,outbreak,no,low
+2024-08-05,Naujan,Finisher,364,3940,Wet,outbreak,no,low
+2024-08-05,Socorro,Culled Sow,314,4440,Wet,outbreak,no,low
+2024-08-05,Pola,Culled Boar,319,4390,Wet,outbreak,no,low
+2024-08-06,Pinamalayan,Grower,360,4050,Wet,none,no,normal
+2024-08-06,Gloria,Piglets,370,4300,Wet,none,no,high
+2024-08-06,Bansud,Finisher,365,3950,Wet,none,no,normal
+2024-08-06,Bongabong,Culled Sow,315,4450,Wet,none,no,normal
+2024-08-06,Bulalacao,Culled Boar,320,4400,Wet,none,no,high
+2024-08-07,Calapan City,Grower,361,4060,Wet,none,no,normal
+2024-08-07,Puerto Galera,Piglets,371,4310,Wet,none,no,normal
+2024-08-07,Victoria,Finisher,366,3960,Wet,none,no,high
+2024-08-07,Baco,Culled Sow,316,4460,Wet,none,no,low
+2024-08-07,Roxas,Culled Boar,321,4410,Wet,none,no,normal
+2024-08-08,San Teodoro,Grower,362,4070,Wet,none,no,high
+2024-08-08,Naujan,Piglets,372,4320,Wet,none,no,normal
+2024-08-08,Socorro,Finisher,367,3970,Wet,none,no,normal
+2024-08-08,Pola,Culled Sow,317,4470,Wet,none,no,normal
+2024-08-08,Pinamalayan,Culled Boar,322,4420,Wet,none,no,low
+2024-08-09,Gloria,Grower,363,4080,Wet,mild,no,normal
+2024-08-09,Bansud,Piglets,373,4330,Wet,mild,no,normal
+2024-08-09,Bongabong,Finisher,368,3980,Wet,mild,no,high
+2024-08-09,Bulalacao,Culled Sow,318,4480,Wet,mild,no,normal
+2024-08-09,Calapan City,Culled Boar,323,4430,Wet,mild,no,high
+2024-08-10,Puerto Galera,Grower,364,4090,Wet,none,no,normal
+2024-08-10,Victoria,Piglets,374,4340,Wet,none,no,high
+2024-08-10,Baco,Finisher,369,3990,Wet,none,no,normal
+2024-08-10,Roxas,Culled Sow,319,4490,Wet,none,no,normal
+2024-08-10,San Teodoro,Culled Boar,324,4440,Wet,none,no,low
+2024-09-01,Naujan,Grower,365,4100,Dry,none,no,normal
+2024-09-01,Socorro,Piglets,375,4350,Dry,none,no,normal
+2024-09-01,Pola,Finisher,370,4000,Dry,none,no,high
+2024-09-01,Pinamalayan,Culled Sow,320,4500,Dry,none,no,low
+2024-09-01,Gloria,Culled Boar,325,4450,Dry,none,no,normal
+2024-09-02,Bansud,Grower,366,4110,Dry,none,no,normal
+2024-09-02,Bongabong,Piglets,376,4360,Dry,none,no,high
+2024-09-02,Bulalacao,Finisher,371,4010,Dry,none,no,normal
+2024-09-02,Calapan City,Culled Sow,321,4510,Dry,none,no,normal
+2024-09-02,Puerto Galera,Culled Boar,326,4460,Dry,none,no,low
+2024-09-03,Victoria,Grower,367,4120,Dry,none,no,normal
+2024-09-03,Baco,Piglets,377,4370,Dry,none,no,normal
+2024-09-03,Roxas,Finisher,372,4020,Dry,none,no,high
+2024-09-03,San Teodoro,Culled Sow,322,4520,Dry,none,no,normal
+2024-09-03,Naujan,Culled Boar,327,4470,Dry,none,no,high
+2024-09-04,Socorro,Grower,368,4130,Dry,none,no,normal
+2024-09-04,Pola,Piglets,378,4380,Dry,none,no,normal
+2024-09-04,Pinamalayan,Finisher,373,4030,Dry,none,no,high
+2024-09-04,Gloria,Culled Sow,323,4530,Dry,none,no,low
+2024-09-04,Bansud,Culled Boar,328,4480,Dry,none,no,normal
+2024-09-05,Bongabong,Grower,369,4140,Dry,outbreak,no,low
+2024-09-05,Bulalacao,Piglets,379,4390,Dry,outbreak,no,low
+2024-09-05,Calapan City,Finisher,374,4040,Dry,outbreak,no,low
+2024-09-05,Puerto Galera,Culled Sow,324,4540,Dry,outbreak,no,low
+2024-09-05,Victoria,Culled Boar,329,4490,Dry,outbreak,no,low
+2024-09-06,Baco,Grower,370,4150,Dry,none,no,normal
+2024-09-06,Roxas,Piglets,380,4400,Dry,none,no,high
+2024-09-06,San Teodoro,Finisher,375,4050,Dry,none,no,normal
+2024-09-06,Naujan,Culled Sow,325,4550,Dry,none,no,normal
+2024-09-06,Socorro,Culled Boar,330,4500,Dry,none,no,low
+2024-09-07,Pola,Grower,371,4160,Dry,none,no,normal
+2024-09-07,Pinamalayan,Piglets,381,4410,Dry,none,no,normal
+2024-09-07,Gloria,Finisher,376,4060,Dry,none,no,high
+2024-09-07,Bansud,Culled Sow,326,4560,Dry,none,no,low
+2024-09-07,Bongabong,Culled Boar,331,4510,Dry,none,no,normal
+2024-09-08,Bulalacao,Grower,372,4170,Dry,mild,no,high
+2024-09-08,Calapan City,Piglets,382,4420,Dry,mild,no,normal
+2024-09-08,Puerto Galera,Finisher,377,4070,Dry,mild,no,normal
+2024-09-08,Victoria,Culled Sow,327,4570,Dry,mild,no,normal
+2024-09-08,Baco,Culled Boar,332,4520,Dry,mild,no,high
+2024-09-09,Roxas,Grower,373,4180,Dry,none,no,normal
+2024-09-09,San Teodoro,Piglets,383,4430,Dry,none,no,high
+2024-09-09,Naujan,Finisher,378,4080,Dry,none,no,normal
+2024-09-09,Socorro,Culled Sow,328,4580,Dry,none,no,normal
+2024-09-09,Pola,Culled Boar,333,4530,Dry,none,no,low
+2024-09-10,Pinamalayan,Grower,374,4190,Dry,none,no,normal
+2024-09-10,Gloria,Piglets,384,4440,Dry,none,no,normal
+2024-09-10,Bansud,Finisher,379,4090,Dry,none,no,high
+2024-09-10,Bongabong,Culled Sow,329,4590,Dry,none,no,low
+2024-09-10,Bulalacao,Culled Boar,334,4540,Dry,none,no,normal
+2024-10-01,Calapan City,Grower,375,4200,Dry,none,no,normal
+2024-10-01,Puerto Galera,Piglets,385,4450,Dry,none,no,high
+2024-10-01,Victoria,Finisher,380,4100,Dry,none,no,normal
+2024-10-01,Baco,Culled Sow,330,4600,Dry,none,no,normal
+2024-10-01,Roxas,Culled Boar,335,4550,Dry,none,no,low
+2024-10-02,San Teodoro,Grower,376,4210,Dry,none,no,high
+2024-10-02,Naujan,Piglets,386,4460,Dry,none,no,normal
+2024-10-02,Socorro,Finisher,381,4110,Dry,none,no,normal
+2024-10-02,Pola,Culled Sow,331,4610,Dry,none,no,normal
+2024-10-02,Pinamalayan,Culled Boar,336,4560,Dry,none,no,high
+2024-10-03,Gloria,Grower,377,4220,Dry,none,no,normal
+2024-10-03,Bansud,Piglets,387,4470,Dry,none,no,normal
+2024-10-03,Bongabong,Finisher,382,4120,Dry,none,no,high
+2024-10-03,Bulalacao,Culled Sow,332,4620,Dry,none,no,low
+2024-10-03,Calapan City,Culled Boar,337,4570,Dry,none,no,normal
+2024-10-04,Puerto Galera,Grower,378,4230,Dry,outbreak,no,low
+2024-10-04,Victoria,Piglets,388,4480,Dry,outbreak,no,low
+2024-10-04,Baco,Finisher,383,4130,Dry,outbreak,no,low
+2024-10-04,Roxas,Culled Sow,333,4630,Dry,outbreak,no,low
+2024-10-04,San Teodoro,Culled Boar,338,4580,Dry,outbreak,no,low
+2024-10-05,Naujan,Grower,379,4240,Dry,none,no,normal
+2024-10-05,Socorro,Piglets,389,4490,Dry,none,no,high
+2024-10-05,Pola,Finisher,384,4140,Dry,none,no,normal
+2024-10-05,Pinamalayan,Culled Sow,334,4640,Dry,none,no,normal
+2024-10-05,Gloria,Culled Boar,339,4590,Dry,none,no,low
+2024-10-06,Bansud,Grower,380,4250,Dry,none,no,normal
+2024-10-06,Bongabong,Piglets,390,4500,Dry,none,no,normal
+2024-10-06,Bulalacao,Finisher,385,4150,Dry,none,no,high
+2024-10-06,Calapan City,Culled Sow,335,4650,Dry,none,no,low
+2024-10-06,Puerto Galera,Culled Boar,340,4600,Dry,none,no,normal
+2024-10-07,Victoria,Grower,381,4260,Dry,mild,no,normal
+2024-10-07,Baco,Piglets,391,4510,Dry,mild,no,high
+2024-10-07,Roxas,Finisher,386,4160,Dry,mild,no,normal
+2024-10-07,San Teodoro,Culled Sow,336,4660,Dry,mild,no,normal
+2024-10-07,Naujan,Culled Boar,341,4610,Dry,mild,no,high
+2024-10-08,Socorro,Grower,382,4270,Dry,none,no,normal
+2024-10-08,Pola,Piglets,392,4520,Dry,none,no,normal
+2024-10-08,Pinamalayan,Finisher,387,4170,Dry,none,no,high
+2024-10-08,Gloria,Culled Sow,337,4670,Dry,none,no,low
+2024-10-08,Bansud,Culled Boar,342,4620,Dry,none,no,normal
+2024-10-09,Bongabong,Grower,383,4280,Dry,none,no,high
+2024-10-09,Bulalacao,Piglets,393,4530,Dry,none,no,normal
+2024-10-09,Calapan City,Finisher,388,4180,Dry,none,no,normal
+2024-10-09,Puerto Galera,Culled Sow,338,4680,Dry,none,no,normal
+2024-10-09,Victoria,Culled Boar,343,4630,Dry,none,no,low
+2024-10-10,Baco,Grower,384,4290,Dry,none,no,normal
+2024-10-10,Roxas,Piglets,394,4540,Dry,none,no,high
+2024-10-10,San Teodoro,Finisher,389,4190,Dry,none,no,normal
+2024-10-10,Naujan,Culled Sow,339,4690,Dry,none,no,normal
+2024-10-10,Socorro,Culled Boar,344,4640,Dry,none,no,high
+2024-11-01,Pola,Grower,385,4300,Dry,none,no,normal
+2024-11-01,Pinamalayan,Piglets,395,4550,Dry,none,no,normal
+2024-11-01,Gloria,Finisher,390,4200,Dry,none,no,high
+2024-11-01,Bansud,Culled Sow,340,4700,Dry,none,no,low
+2024-11-01,Bongabong,Culled Boar,345,4650,Dry,none,no,normal
+2024-11-02,Bulalacao,Grower,386,4310,Dry,none,no,high
+2024-11-02,Calapan City,Piglets,396,4560,Dry,none,no,normal
+2024-11-02,Puerto Galera,Finisher,391,4210,Dry,none,no,normal
+2024-11-02,Victoria,Culled Sow,341,4710,Dry,none,no,normal
+2024-11-02,Baco,Culled Boar,346,4660,Dry,none,no,low
+2024-11-03,Roxas,Grower,387,4320,Dry,none,no,normal
+2024-11-03,San Teodoro,Piglets,397,4570,Dry,none,no,high
+2024-11-03,Naujan,Finisher,392,4220,Dry,none,no,normal
+2024-11-03,Socorro,Culled Sow,342,4720,Dry,none,no,normal
+2024-11-03,Pola,Culled Boar,347,4670,Dry,none,no,high
+2024-11-04,Pinamalayan,Grower,388,4330,Dry,outbreak,no,low
+2024-11-04,Gloria,Piglets,398,4580,Dry,outbreak,no,low
+2024-11-04,Bansud,Finisher,393,4230,Dry,outbreak,no,low
+2024-11-04,Bongabong,Culled Sow,343,4730,Dry,outbreak,no,low
+2024-11-04,Bulalacao,Culled Boar,348,4680,Dry,outbreak,no,low
+2024-11-05,Calapan City,Grower,389,4340,Dry,none,no,normal
+2024-11-05,Puerto Galera,Piglets,399,4590,Dry,none,no,high
+2024-11-05,Victoria,Finisher,394,4240,Dry,none,no,normal
+2024-11-05,Baco,Culled Sow,344,4740,Dry,none,no,normal
+2024-11-05,Roxas,Culled Boar,349,4690,Dry,none,no,low
+2024-11-06,San Teodoro,Grower,390,4350,Dry,none,no,high
+2024-11-06,Naujan,Piglets,400,4600,Dry,none,no,normal
+2024-11-06,Socorro,Finisher,395,4250,Dry,none,no,normal
+2024-11-06,Pola,Culled Sow,345,4750,Dry,none,no,normal
+2024-11-06,Pinamalayan,Culled Boar,350,4700,Dry,none,no,high
+2024-11-07,Gloria,Grower,391,4360,Dry,mild,no,normal
+2024-11-07,Bansud,Piglets,401,4610,Dry,mild,no,normal
+2024-11-07,Bongabong,Finisher,396,4260,Dry,mild,no,high
+2024-11-07,Bulalacao,Culled Sow,346,4760,Dry,mild,no,normal
+2024-11-07,Calapan City,Culled Boar,351,4710,Dry,mild,no,high
+2024-11-08,Puerto Galera,Grower,392,4370,Dry,none,no,normal
+2024-11-08,Victoria,Piglets,402,4620,Dry,none,no,high
+2024-11-08,Baco,Finisher,397,4270,Dry,none,no,normal
+2024-11-08,Roxas,Culled Sow,347,4770,Dry,none,no,normal
+2024-11-08,San Teodoro,Culled Boar,352,4720,Dry,none,no,low
+2024-11-09,Naujan,Grower,393,4380,Dry,none,no,normal
+2024-11-09,Socorro,Piglets,403,4630,Dry,none,no,normal
+2024-11-09,Pola,Finisher,398,4280,Dry,none,no,high
+2024-11-09,Pinamalayan,Culled Sow,348,4780,Dry,none,no,low
+2024-11-09,Gloria,Culled Boar,353,4730,Dry,none,no,normal
+2024-11-10,Bansud,Grower,394,4390,Dry,none,no,normal
+2024-11-10,Bongabong,Piglets,404,4640,Dry,none,no,normal
+2024-11-10,Bulalacao,Finisher,399,4290,Dry,none,no,high
+2024-11-10,Calapan City,Culled Sow,349,4790,Dry,none,no,low
+2024-11-10,Puerto Galera,Culled Boar,354,4740,Dry,none,no,normal
+2024-12-01,Victoria,Grower,395,4400,Dry,none,no,normal
+2024-12-01,Baco,Piglets,405,4650,Dry,none,no,high
+2024-12-01,Roxas,Finisher,400,4300,Dry,none,no,normal
+2024-12-01,San Teodoro,Culled Sow,350,4800,Dry,none,no,normal
+2024-12-01,Naujan,Culled Boar,355,4750,Dry,none,no,low
+2024-12-02,Socorro,Grower,396,4410,Dry,none,no,normal
+2024-12-02,Pola,Piglets,406,4660,Dry,none,no,normal
+2024-12-02,Pinamalayan,Finisher,401,4310,Dry,none,no,high
+2024-12-02,Gloria,Culled Sow,351,4810,Dry,none,no,low
+2024-12-02,Bansud,Culled Boar,356,4760,Dry,none,no,normal
+2024-12-03,Bongabong,Grower,397,4420,Dry,none,no,high
+2024-12-03,Bulalacao,Piglets,407,4670,Dry,none,no,normal
+2024-12-03,Calapan City,Finisher,402,4320,Dry,none,no,normal
+2024-12-03,Puerto Galera,Culled Sow,352,4820,Dry,none,no,normal
+2024-12-03,Victoria,Culled Boar,357,4770,Dry,none,no,low
+2024-12-04,Baco,Grower,398,4430,Dry,none,no,normal
+2024-12-04,Roxas,Piglets,408,4680,Dry,none,no,high
+2024-12-04,San Teodoro,Finisher,403,4330,Dry,none,no,normal
+2024-12-04,Naujan,Culled Sow,353,4830,Dry,none,no,normal
+2024-12-04,Socorro,Culled Boar,358,4780,Dry,none,no,high
+2024-12-05,Pola,Grower,399,4440,Dry,outbreak,no,low
+2024-12-05,Pinamalayan,Piglets,409,4690,Dry,outbreak,no,low
+2024-12-05,Gloria,Finisher,404,4340,Dry,outbreak,no,low
+2024-12-05,Bansud,Culled Sow,354,4840,Dry,outbreak,no,low
+2024-12-05,Bongabong,Culled Boar,359,4790,Dry,outbreak,no,low
+2024-12-06,Bulalacao,Grower,400,4450,Dry,none,no,normal
+2024-12-06,Calapan City,Piglets,410,4700,Dry,none,no,normal
+2024-12-06,Puerto Galera,Finisher,405,4350,Dry,none,no,high
+2024-12-06,Victoria,Culled Sow,355,4850,Dry,none,no,low
+2024-12-06,Baco,Culled Boar,360,4800,Dry,none,no,normal
+2024-12-07,Roxas,Grower,201,4460,Dry,none,no,high
+2024-12-07,San Teodoro,Piglets,211,4710,Dry,none,no,normal
+2024-12-07,Naujan,Finisher,206,4360,Dry,none,no,normal
+2024-12-07,Socorro,Culled Sow,256,4860,Dry,none,no,normal
+2024-12-07,Pola,Culled Boar,261,4810,Dry,none,no,low
+2024-12-08,Pinamalayan,Grower,402,4470,Dry,mild,no,normal
+2024-12-08,Gloria,Piglets,212,4720,Dry,mild,no,normal
+2024-12-08,Bansud,Finisher,407,4370,Dry,mild,no,high
+2024-12-08,Bongabong,Culled Sow,357,4870,Dry,mild,no,normal
+2024-12-08,Bulalacao,Culled Boar,362,4820,Dry,mild,no,high
+2024-12-09,Calapan City,Grower,403,4480,Dry,none,no,normal
+2024-12-09,Puerto Galera,Piglets,413,4730,Dry,none,no,high
+2024-12-09,Victoria,Finisher,408,4380,Dry,none,no,normal
+2024-12-09,Baco,Culled Sow,358,4880,Dry,none,no,normal
+2024-12-09,Roxas,Culled Boar,363,4830,Dry,none,no,low
+2024-12-10,San Teodoro,Grower,404,4490,Dry,none,no,high
+2024-12-10,Naujan,Piglets,414,4740,Dry,none,no,normal
+2024-12-10,Socorro,Finisher,409,4390,Dry,none,no,normal
+2024-12-10,Pola,Culled Sow,359,4890,Dry,none,no,normal
+2024-12-10,Pinamalayan,Culled Boar,364,4840,Dry,none,no,high
+2025-01-01,Gloria,Grower,405,4500,Dry,none,no,normal
+2025-01-01,Bansud,Piglets,415,4750,Dry,none,no,high
+2025-01-01,Bongabong,Finisher,410,4400,Dry,none,no,normal
+2025-01-01,Bulalacao,Culled Sow,360,4900,Dry,none,no,normal
+2025-01-01,Calapan City,Culled Boar,365,4850,Dry,none,no,low
+2025-01-02,Puerto Galera,Grower,406,4510,Dry,mild,no,normal
+2025-01-02,Victoria,Piglets,416,4760,Dry,mild,no,normal
+2025-01-02,Baco,Finisher,411,4410,Dry,mild,no,high
+2025-01-02,Roxas,Culled Sow,361,4910,Dry,mild,no,normal
+2025-01-02,San Teodoro,Culled Boar,366,4860,Dry,mild,no,high
+2025-01-03,Naujan,Grower,407,4520,Dry,none,no,normal
+2025-01-03,Socorro,Piglets,417,4770,Dry,none,no,normal
+2025-01-03,Pola,Finisher,412,4420,Dry,none,no,high
+2025-01-03,Pinamalayan,Culled Sow,362,4920,Dry,none,no,low
+2025-01-03,Gloria,Culled Boar,367,4870,Dry,none,no,normal
+2025-01-04,Bansud,Grower,408,4530,Dry,none,no,normal
+2025-01-04,Bongabong,Piglets,418,4780,Dry,none,no,high
+2025-01-04,Bulalacao,Finisher,413,4430,Dry,none,no,normal
+2025-01-04,Calapan City,Culled Sow,363,4930,Dry,none,no,normal
+2025-01-04,Puerto Galera,Culled Boar,368,4880,Dry,none,no,low
+2025-01-05,Victoria,Grower,409,4540,Dry,outbreak,no,low
+2025-01-05,Baco,Piglets,419,4790,Dry,outbreak,no,low
+2025-01-05,Roxas,Finisher,414,4440,Dry,outbreak,no,low
+2025-01-05,San Teodoro,Culled Sow,364,4940,Dry,outbreak,no,low
+2025-01-05,Naujan,Culled Boar,369,4890,Dry,outbreak,no,low
+2025-01-06,Socorro,Grower,410,4550,Dry,none,no,high
+2025-01-06,Pola,Piglets,420,4800,Dry,none,no,normal
+2025-01-06,Pinamalayan,Finisher,415,4450,Dry,none,no,normal
+2025-01-06,Gloria,Culled Sow,365,4950,Dry,none,no,normal
+2025-01-06,Bansud,Culled Boar,370,4900,Dry,none,no,high
+2025-01-07,Bongabong,Grower,411,4560,Dry,none,no,normal
+2025-01-07,Bulalacao,Piglets,421,4810,Dry,none,no,normal
+2025-01-07,Calapan City,Finisher,416,4460,Dry,none,no,high
+2025-01-07,Puerto Galera,Culled Sow,366,4960,Dry,none,no,low
+2025-01-07,Victoria,Culled Boar,371,4910,Dry,none,no,normal
+2025-01-08,Baco,Grower,412,4570,Dry,none,no,normal
+2025-01-08,Roxas,Piglets,422,4820,Dry,none,no,high
+2025-01-08,San Teodoro,Finisher,417,4470,Dry,none,no,normal
+2025-01-08,Naujan,Culled Sow,367,4970,Dry,none,no,normal
+2025-01-08,Socorro,Culled Boar,372,4920,Dry,none,no,low
+2025-01-09,Pola,Grower,413,4580,Dry,none,no,normal
+2025-01-09,Pinamalayan,Piglets,423,4830,Dry,none,no,normal
+2025-01-09,Gloria,Finisher,418,4480,Dry,none,no,high
+2025-01-09,Bansud,Culled Sow,368,4980,Dry,none,no,low
+2025-01-09,Bongabong,Culled Boar,373,4930,Dry,none,no,normal
+2025-01-10,Bulalacao,Grower,414,4590,Dry,mild,no,high
+2025-01-10,Calapan City,Piglets,424,4840,Dry,mild,no,normal
+2025-01-10,Puerto Galera,Finisher,419,4490,Dry,mild,no,normal
+2025-01-10,Victoria,Culled Sow,369,4990,Dry,mild,no,normal
+2025-01-10,Baco,Culled Boar,374,4940,Dry,mild,no,high
+2025-02-01,Roxas,Grower,415,4600,Dry,none,no,normal
+2025-02-01,San Teodoro,Piglets,425,4850,Dry,none,no,high
+2025-02-01,Naujan,Finisher,420,4500,Dry,none,no,normal
+2025-02-01,Socorro,Culled Sow,370,5000,Dry,none,no,normal
+2025-02-01,Pola,Culled Boar,375,4950,Dry,none,no,low
+2025-02-02,Pinamalayan,Grower,416,4610,Dry,none,no,normal
+2025-02-02,Gloria,Piglets,426,4860,Dry,none,no,normal
+2025-02-02,Bansud,Finisher,421,4510,Dry,none,no,high
+2025-02-02,Bongabong,Culled Sow,371,5010,Dry,none,no,low
+2025-02-02,Bulalacao,Culled Boar,376,4960,Dry,none,no,normal
+2025-02-03,Calapan City,Grower,417,4620,Dry,none,no,normal
+2025-02-03,Puerto Galera,Piglets,427,4870,Dry,none,no,high
+2025-02-03,Victoria,Finisher,422,4520,Dry,none,no,normal
+2025-02-03,Baco,Culled Sow,372,5020,Dry,none,no,normal
+2025-02-03,Roxas,Culled Boar,377,4970,Dry,none,no,low
+2025-02-04,San Teodoro,Grower,418,4630,Dry,none,no,high
+2025-02-04,Naujan,Piglets,428,4880,Dry,none,no,normal
+2025-02-04,Socorro,Finisher,423,4530,Dry,none,no,normal
+2025-02-04,Pola,Culled Sow,373,5030,Dry,none,no,normal
+2025-02-04,Pinamalayan,Culled Boar,378,4980,Dry,none,no,high
+2025-02-05,Gloria,Grower,419,4640,Dry,outbreak,no,low
+2025-02-05,Bansud,Piglets,429,4890,Dry,outbreak,no,low
+2025-02-05,Bongabong,Finisher,424,4540,Dry,outbreak,no,low
+2025-02-05,Bulalacao,Culled Sow,374,5040,Dry,outbreak,no,low
+2025-02-05,Calapan City,Culled Boar,379,4990,Dry,outbreak,no,low
+2025-02-06,Puerto Galera,Grower,420,4650,Dry,none,no,normal
+2025-02-06,Victoria,Piglets,430,4900,Dry,none,no,high
+2025-02-06,Baco,Finisher,425,4550,Dry,none,no,normal
+2025-02-06,Roxas,Culled Sow,375,5050,Dry,none,no,normal
+2025-02-06,San Teodoro,Culled Boar,380,5000,Dry,none,no,low
+2025-02-07,Naujan,Grower,421,4660,Dry,none,no,normal
+2025-02-07,Socorro,Piglets,431,4910,Dry,none,no,normal
+2025-02-07,Pola,Finisher,426,4560,Dry,none,no,high
+2025-02-07,Pinamalayan,Culled Sow,376,5060,Dry,none,no,low
+2025-02-07,Gloria,Culled Boar,381,5010,Dry,none,no,normal
+2025-02-08,Bansud,Grower,422,4670,Dry,mild,no,normal
+2025-02-08,Bongabong,Piglets,432,4920,Dry,mild,no,normal
+2025-02-08,Bulalacao,Finisher,427,4570,Dry,mild,no,high
+2025-02-08,Calapan City,Culled Sow,377,5070,Dry,mild,no,normal
+2025-02-08,Puerto Galera,Culled Boar,382,5020,Dry,mild,no,high
+2025-02-09,Victoria,Grower,423,4680,Dry,none,no,normal
+2025-02-09,Baco,Piglets,433,4930,Dry,none,no,high
+2025-02-09,Roxas,Finisher,428,4580,Dry,none,no,normal
+2025-02-09,San Teodoro,Culled Sow,378,5080,Dry,none,no,normal
+2025-02-09,Naujan,Culled Boar,383,5030,Dry,none,no,low
+2025-02-10,Socorro,Grower,424,4690,Dry,none,no,normal
+2025-02-10,Pola,Piglets,434,4940,Dry,none,no,normal
+2025-02-10,Pinamalayan,Finisher,429,4590,Dry,none,no,high
+2025-02-10,Gloria,Culled Sow,379,5090,Dry,none,no,low
+2025-02-10,Bansud,Culled Boar,384,5040,Dry,none,no,normal
+2025-03-01,Bongabong,Grower,425,4700,Dry,none,no,high
+2025-03-01,Bulalacao,Piglets,435,4950,Dry,none,no,normal
+2025-03-01,Calapan City,Finisher,430,4600,Dry,none,no,normal
+2025-03-01,Puerto Galera,Culled Sow,380,5100,Dry,none,no,normal
+2025-03-01,Victoria,Culled Boar,385,5050,Dry,none,no,low
+2025-03-02,Baco,Grower,426,4710,Dry,none,no,normal
+2025-03-02,Roxas,Piglets,436,4960,Dry,none,no,high
+2025-03-02,San Teodoro,Finisher,431,4610,Dry,none,no,normal
+2025-03-02,Naujan,Culled Sow,381,5110,Dry,none,no,normal
+2025-03-02,Socorro,Culled Boar,386,5060,Dry,none,no,high
+2025-03-03,Pola,Grower,427,4720,Dry,none,no,normal
+2025-03-03,Pinamalayan,Piglets,437,4970,Dry,none,no,normal
+2025-03-03,Gloria,Finisher,432,4620,Dry,none,no,high
+2025-03-03,Bansud,Culled Sow,382,5120,Dry,none,no,low
+2025-03-03,Bongabong,Culled Boar,387,5070,Dry,none,no,normal
+2025-03-04,Bulalacao,Grower,428,4730,Dry,none,no,high
+2025-03-04,Calapan City,Piglets,438,4980,Dry,none,no,normal
+2025-03-04,Puerto Galera,Finisher,433,4630,Dry,none,no,normal
+2025-03-04,Victoria,Culled Sow,383,5130,Dry,none,no,normal
+2025-03-04,Baco,Culled Boar,388,5080,Dry,none,no,low
+2025-03-05,Roxas,Grower,429,4740,Dry,outbreak,no,low
+2025-03-05,San Teodoro,Piglets,439,4990,Dry,outbreak,no,low
+2025-03-05,Naujan,Finisher,434,4640,Dry,outbreak,no,low
+2025-03-05,Socorro,Culled Sow,384,5140,Dry,outbreak,no,low
+2025-03-05,Pola,Culled Boar,389,5090,Dry,outbreak,no,low
+2025-03-06,Pinamalayan,Grower,430,4750,Dry,none,no,normal
+2025-03-06,Gloria,Piglets,440,5000,Dry,none,no,high
+2025-03-06,Bansud,Finisher,435,4650,Dry,none,no,normal
+2025-03-06,Bongabong,Culled Sow,385,5150,Dry,none,no,normal
+2025-03-06,Bulalacao,Culled Boar,390,5100,Dry,none,no,high
+2025-03-07,Calapan City,Grower,431,4760,Dry,none,no,normal
+2025-03-07,Puerto Galera,Piglets,441,5010,Dry,none,no,normal
+2025-03-07,Victoria,Finisher,436,4660,Dry,none,no,high
+2025-03-07,Baco,Culled Sow,386,5160,Dry,none,no,low
+2025-03-07,Roxas,Culled Boar,391,5110,Dry,none,no,normal
+2025-03-08,San Teodoro,Grower,432,4770,Dry,none,no,high
+2025-03-08,Naujan,Piglets,442,5020,Dry,none,no,normal
+2025-03-08,Socorro,Finisher,437,4670,Dry,none,no,normal
+2025-03-08,Pola,Culled Sow,387,5170,Dry,none,no,normal
+2025-03-08,Pinamalayan,Culled Boar,392,5120,Dry,none,no,low
+2025-03-09,Gloria,Grower,433,4780,Dry,mild,no,normal
+2025-03-09,Bansud,Piglets,443,5030,Dry,mild,no,normal
+2025-03-09,Bongabong,Finisher,438,4680,Dry,mild,no,high
+2025-03-09,Bulalacao,Culled Sow,388,5180,Dry,mild,no,normal
+2025-03-09,Calapan City,Culled Boar,393,5130,Dry,mild,no,high
+2025-03-10,Puerto Galera,Grower,434,4790,Dry,none,no,normal
+2025-03-10,Victoria,Piglets,444,5040,Dry,none,no,high
+2025-03-10,Baco,Finisher,439,4690,Dry,none,no,normal
+2025-03-10,Roxas,Culled Sow,389,5190,Dry,none,no,normal
+2025-03-10,San Teodoro,Culled Boar,394,5140,Dry,none,no,low
+2025-04-01,Naujan,Grower,435,4800,Dry,none,no,normal
+2025-04-01,Socorro,Piglets,445,5050,Dry,none,no,normal
+2025-04-01,Pola,Finisher,440,4700,Dry,none,no,high
+2025-04-01,Pinamalayan,Culled Sow,390,5200,Dry,none,no,low
+2025-04-01,Gloria,Culled Boar,395,5150,Dry,none,no,normal
+2025-04-02,Bansud,Grower,436,4810,Dry,none,no,normal
+2025-04-02,Bongabong,Piglets,446,5060,Dry,none,no,high
+2025-04-02,Bulalacao,Finisher,441,4710,Dry,none,no,normal
+2025-04-02,Calapan City,Culled Sow,391,5210,Dry,none,no,normal
+2025-04-02,Puerto Galera,Culled Boar,396,5160,Dry,none,no,low
+2025-04-03,Victoria,Grower,437,4820,Dry,none,no,normal
+2025-04-03,Baco,Piglets,447,5070,Dry,none,no,normal
+2025-04-03,Roxas,Finisher,442,4720,Dry,none,no,high
+2025-04-03,San Teodoro,Culled Sow,392,5220,Dry,none,no,normal
+2025-04-03,Naujan,Culled Boar,397,5170,Dry,none,no,high
+2025-04-04,Socorro,Grower,438,4830,Dry,none,no,normal
+2025-04-04,Pola,Piglets,448,5080,Dry,none,no,normal
+2025-04-04,Pinamalayan,Finisher,443,4730,Dry,none,no,high
+2025-04-04,Gloria,Culled Sow,393,5230,Dry,none,no,low
+2025-04-04,Bansud,Culled Boar,398,5180,Dry,none,no,normal
+2025-04-05,Bongabong,Grower,439,4840,Dry,outbreak,no,low
+2025-04-05,Bulalacao,Piglets,449,5090,Dry,outbreak,no,low
+2025-04-05,Calapan City,Finisher,444,4740,Dry,outbreak,no,low
+2025-04-05,Puerto Galera,Culled Sow,394,5240,Dry,outbreak,no,low
+2025-04-05,Victoria,Culled Boar,399,5190,Dry,outbreak,no,low
+2025-04-06,Baco,Grower,440,4850,Dry,none,no,normal
+2025-04-06,Roxas,Piglets,450,5100,Dry,none,no,high
+2025-04-06,San Teodoro,Finisher,445,4750,Dry,none,no,normal
+2025-04-06,Naujan,Culled Sow,395,5250,Dry,none,no,normal
+2025-04-06,Socorro,Culled Boar,400,5200,Dry,none,no,low
+2025-04-07,Pola,Grower,441,4860,Dry,none,no,normal
+2025-04-07,Pinamalayan,Piglets,451,5110,Dry,none,no,normal
+2025-04-07,Gloria,Finisher,446,4760,Dry,none,no,high
+2025-04-07,Bansud,Culled Sow,396,5260,Dry,none,no,low
+2025-04-07,Bongabong,Culled Boar,401,5210,Dry,none,no,normal
+2025-04-08,Bulalacao,Grower,442,4870,Dry,mild,no,high
+2025-04-08,Calapan City,Piglets,452,5120,Dry,mild,no,normal
+2025-04-08,Puerto Galera,Finisher,447,4770,Dry,mild,no,normal
+2025-04-08,Victoria,Culled Sow,397,5270,Dry,mild,no,normal
+2025-04-08,Baco,Culled Boar,402,5220,Dry,mild,no,high
+2025-04-09,Roxas,Grower,443,4880,Dry,none,no,normal
+2025-04-09,San Teodoro,Piglets,453,5130,Dry,none,no,high
+2025-04-09,Naujan,Finisher,448,4780,Dry,none,no,normal
+2025-04-09,Socorro,Culled Sow,398,5280,Dry,none,no,normal
+2025-04-09,Pola,Culled Boar,403,5230,Dry,none,no,low
+2025-04-10,Pinamalayan,Grower,444,4890,Dry,none,no,normal
+2025-04-10,Gloria,Piglets,454,5140,Dry,none,no,normal
+2025-04-10,Bansud,Finisher,449,4790,Dry,none,no,high
+2025-04-10,Bongabong,Culled Sow,399,5290,Dry,none,no,low
+2025-04-10,Bulalacao,Culled Boar,404,5240,Dry,none,no,normal
+2025-09-01,Calapan City,Grower,445,4900,Dry,none,no,normal
+2025-09-01,Puerto Galera,Piglets,455,5150,Dry,none,no,high
+2025-09-01,Victoria,Finisher,450,4800,Dry,none,no,normal
+2025-09-01,Baco,Culled Sow,400,5300,Dry,none,no,normal
+2025-09-01,Roxas,Culled Boar,405,5250,Dry,none,no,low
+2025-09-02,San Teodoro,Grower,446,4910,Dry,mild,no,normal
+2025-09-02,Naujan,Piglets,456,5160,Dry,mild,no,normal
+2025-09-02,Socorro,Finisher,451,4810,Dry,mild,no,high
+2025-09-02,Pola,Culled Sow,401,5310,Dry,mild,no,normal
+2025-09-02,Pinamalayan,Culled Boar,406,5260,Dry,mild,no,high
+2025-09-03,Gloria,Grower,447,4920,Dry,none,no,normal
+2025-09-03,Bansud,Piglets,457,5170,Dry,none,no,normal
+2025-09-03,Bongabong,Finisher,452,4820,Dry,none,no,high
+2025-09-03,Bulalacao,Culled Sow,402,5320,Dry,none,no,low
+2025-09-03,Calapan City,Culled Boar,407,5270,Dry,none,no,normal
+2025-09-04,Puerto Galera,Grower,448,4930,Dry,none,no,normal
+2025-09-04,Victoria,Piglets,458,5180,Dry,none,no,high
+2025-09-04,Baco,Finisher,453,4830,Dry,none,no,normal
+2025-09-04,Roxas,Culled Sow,403,5330,Dry,none,no,normal
+2025-09-04,San Teodoro,Culled Boar,408,5280,Dry,none,no,low
+2025-09-05,Naujan,Grower,449,4940,Dry,outbreak,no,low
+2025-09-05,Socorro,Piglets,459,5190,Dry,outbreak,no,low
+2025-09-05,Pola,Finisher,454,4840,Dry,outbreak,no,low
+2025-09-05,Pinamalayan,Culled Sow,404,5340,Dry,outbreak,no,low
+2025-09-05,Gloria,Culled Boar,409,5290,Dry,outbreak,no,low
+2025-09-06,Bansud,Grower,450,4950,Dry,none,no,normal
+2025-09-06,Bongabong,Piglets,460,5200,Dry,none,no,normal
+2025-09-06,Bulalacao,Finisher,455,4850,Dry,none,no,high
+2025-09-06,Calapan City,Culled Sow,405,5350,Dry,none,no,low
+2025-09-06,Puerto Galera,Culled Boar,410,5300,Dry,none,no,normal
+2025-09-07,Victoria,Grower,451,4960,Dry,none,no,normal
+2025-09-07,Baco,Piglets,461,5210,Dry,none,no,high
+2025-09-07,Roxas,Finisher,456,4860,Dry,none,no,normal
+2025-09-07,San Teodoro,Culled Sow,406,5360,Dry,none,no,normal
+2025-09-07,Naujan,Culled Boar,411,5310,Dry,none,no,low
+2025-09-08,Socorro,Grower,452,4970,Dry,none,no,high
+2025-09-08,Pola,Piglets,462,5220,Dry,none,no,normal
+2025-09-08,Pinamalayan,Finisher,457,4870,Dry,none,no,normal
+2025-09-08,Gloria,Culled Sow,407,5370,Dry,none,no,normal
+2025-09-08,Bansud,Culled Boar,412,5320,Dry,none,no,high
+2025-09-09,Bongabong,Grower,453,4980,Dry,none,no,normal
+2025-09-09,Bulalacao,Piglets,463,5230,Dry,none,no,normal
+2025-09-09,Calapan City,Finisher,458,4880,Dry,none,no,high
+2025-09-09,Puerto Galera,Culled Sow,408,5380,Dry,none,no,low
+2025-09-09,Victoria,Culled Boar,130,5330,Dry,none,no,normal
+2025-09-10,Baco,Grower,184,4990,Dry,none,no,normal
+2025-09-10,Roxas,Piglets,204,5240,Dry,none,no,high
+2025-09-10,San Teodoro,Finisher,189,4890,Dry,none,no,normal
+2025-09-10,Naujan,Culled Sow,150,5390,Dry,none,no,normal
+2025-09-10,Socorro,Culled Boar,124,5340,Dry,none,no,low
+2025-09-11,Pola,Grower,205,5000,Dry,none,no,normal
+2025-09-11,Pinamalayan,Piglets,205,5250,Dry,none,no,normal
+2025-09-11,Gloria,Finisher,185,4900,Dry,none,no,high
+2025-09-11,Bansud,Culled Sow,110,5400,Dry,none,no,low
+2025-09-11,Bongabong,Culled Boar,115,5350,Dry,none,no,normal
+2025-09-12,Bulalacao,Grower,200,5010,Dry,mild,no,high
+2025-09-12,Calapan City,Piglets,216,5260,Dry,mild,no,normal
+2025-09-12,Puerto Galera,Finisher,261,4910,Dry,mild,no,normal
+2025-09-12,Victoria,Culled Sow,111,5410,Dry,mild,no,normal
+2025-09-12,Baco,Culled Boar,216,5360,Dry,mild,no,high
+2025-09-13,Roxas,Grower,257,5020,Dry,none,no,normal
+2025-09-13,San Teodoro,Piglets,240,5270,Dry,none,no,high
+2025-09-13,Naujan,Finisher,220,4920,Dry,none,no,normal
+2025-09-13,Socorro,Culled Sow,112,5420,Dry,none,no,normal
+2025-09-13,Pola,Culled Boar,120,5370,Dry,none,no,low
+2025-09-14,Pinamalayan,Grower,185,5030,Dry,none,no,normal
+2025-09-14,Gloria,Piglets,215,5280,Dry,none,no,normal
+2025-09-14,Bansud,Finisher,185,4930,Dry,none,no,high
+2025-09-14,Bongabong,Culled Sow,150,5430,Dry,none,no,low
+2025-09-14,Bulalacao,Culled Boar,120,5380,Dry,none,no,normal
+2025-09-15,Calapan City,Grower,190,5040,Dry,none,no,normal
+2025-09-15,Puerto Galera,Piglets,240,5290,Dry,none,no,high
+2025-09-15,Victoria,Finisher,200,4940,Dry,none,no,normal
+2025-09-15,Baco,Culled Sow,160,5440,Dry,none,no,normal
+2025-09-15,Roxas,Culled Boar,140,5390,Dry,none,no,low
+2025-09-16,San Teodoro,Grower,210,5050,Dry,none,no,high
+2025-09-16,Naujan,Piglets,220,5300,Dry,none,no,normal
+2025-09-16,Socorro,Finisher,205,4950,Dry,none,no,normal
+2025-09-16,Pola,Culled Sow,215,5450,Dry,none,no,normal
+2025-09-16,Pinamalayan,Culled Boar,220,5400,Dry,none,no,high
+2025-09-17,Gloria,Grower,261,5060,Dry,none,no,normal
+2025-09-17,Bansud,Piglets,271,5310,Dry,none,no,normal
+2025-09-17,Bongabong,Finisher,266,4960,Dry,none,no,high
+2025-09-17,Bulalacao,Culled Sow,216,5460,Dry,none,no,low
+2025-09-17,Calapan City,Culled Boar,221,5410,Dry,none,no,normal
+2025-09-18,Puerto Galera,Grower,262,5070,Dry,none,no,normal
+2025-09-18,Victoria,Piglets,272,5320,Dry,none,no,high
+2025-09-18,Baco,Finisher,267,4970,Dry,none,no,normal
+2025-09-18,Roxas,Culled Sow,217,5470,Dry,none,no,normal
+2025-09-18,San Teodoro,Culled Boar,222,5420,Dry,none,no,low

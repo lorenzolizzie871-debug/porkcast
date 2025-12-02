@@ -1,0 +1,202 @@
+/* 🌸 Base Layout */
+.login-wrapper {
+  background-color: #ffe6f2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 80px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌸 Card Container */
+.login-card {
+  background: #fff;
+  padding: 50px 60px 55px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(224, 0, 90, 0.25);
+}
+
+/* 🌸 Logo + Title */
+.login-logo {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: -25px;
+}
+
+.login-title {
+  color: #e0005a;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-top: 0;
+  margin-bottom: 2px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* 🌸 Tabs */
+.login-tabs {
+  display: flex;
+  justify-content: center;
+  background-color: #fcd8e8;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  margin: 0 auto 25px;
+  max-width: 100%;
+}
+
+.tab {
+  flex: 1;
+  padding: 11px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+  text-align: center;
+  border: none;
+}
+
+.tab.active {
+  background-color: #e0005a;
+  color: #fff;
+}
+
+.tab:not(.active) {
+  color: #555;
+}
+
+.tab:not(.active):hover {
+  color: #e0005a;
+}
+
+/* 🌸 Form Section */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* ✅ matched signup spacing */
+  align-items: stretch;
+  width: 100%;
+  text-align: left;
+}
+
+/* 🌸 Input Fields */
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 95%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff; /* ✅ same as signup */
+  font-size: 14px;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+  outline: none;
+  color: #333;
+}
+
+/* Kapag naka-focus */
+.input-group input:focus {
+  border: 1px solid #e0005a;
+  box-shadow: 0 0 6px rgba(224, 0, 90, 0.2);
+  background-color: #fff;
+}
+
+/* ✅ Kapag may laman — HINDI nag-iiba ang kulay */
+.input-group input:not(:placeholder-shown) {
+  background-color: #fff;
+  border-color: #ddd;
+}
+
+/* 🌸 Login Button */
+.login-btn {
+  display: block;
+  width: 100%;
+  background-color: #e0005a;
+  color: white;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.15s ease;
+  margin-top: 5px;
+  box-shadow: 0 4px 10px rgba(224, 0, 90, 0.25);
+}
+
+.login-btn:hover {
+  background-color: #c6004f;
+  box-shadow: 0 6px 15px rgba(224, 0, 90, 0.3);
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+/* 🌸 Error Message */
+.login-message {
+  background-color: #ffe6e6;
+  color: #c6004f;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-align: left;
+  border-left: 4px solid #e0005a;
+}
+
+/* 🌸 Footer Link */
+.login-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.login-footer span {
+  color: #e0005a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-footer span:hover {
+  text-decoration: underline;
+}
+
+/* 🌸 Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  .login-tabs {
+    width: 100%;
+  }
+
+  .login-logo {
+    width: 220px;
+    height: auto;
+  }
+}

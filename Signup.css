@@ -1,0 +1,216 @@
+/* 🌸 Base Layout */
+.auth-page {
+  background-color: #ffe6f2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 80px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌸 Card Container */
+.auth-card {
+  background: #fff;
+  padding: 50px 60px 55px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(224, 0, 90, 0.25);
+}
+
+/* 🌸 Logo + Title */
+.auth-logo {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: -25px; /* 🔥 mas lapit pa sa title */
+}
+
+.app-title {
+  color: #e0005a;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  margin-top: 0;
+  margin-bottom: 2px; /* 🔥 halos dikit */
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px; /* ✅ space sa login/signup tabs */
+}
+
+
+
+/* 🌸 Tabs */
+.auth-tabs {
+  display: flex;
+  justify-content: center;
+  background-color: #fcd8e8;
+  border-radius: 10px; /* ✅ same roundness as inputs */
+  overflow: hidden;
+  width: 100%; /* ✅ same width as input fields */
+  margin: 0 auto 25px;
+  max-width: 100%;
+}
+
+.tab-active,
+.tab-inactive {
+  flex: 1;
+  padding: 11px 0; /* ✅ same height feel as inputs */
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.tab-active {
+  background-color: #e0005a;
+  color: #fff;
+}
+
+.tab-inactive {
+  color: #555;
+}
+
+.tab-inactive:hover {
+  color: #e0005a;
+}
+
+/* 🌸 Welcome Section */
+.welcome-section {
+  text-align: left;
+  margin-bottom: 10px;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+}
+
+.welcome-section h2 {
+  font-size: 60px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 7px;
+}
+
+.welcome-section p {
+  font-size: 20px;
+  color: #777;
+  margin: 0;
+}
+
+/* 🌸 Form Layout */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch; /* ✅ ensures both inputs and button fill same width */
+  width: 100%;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 5px;
+  width: 100%; /* ✅ full width same as form */
+}
+
+.form-group h3 {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.form-group input {
+  width:95%;
+  padding: 11px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fafafa;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #e0005a;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(224, 0, 90, 0.15);
+}
+
+/* 🌸 Buttons */
+.auth-btn {
+  display: block;
+  width: 100%;              /* ✅ same width as inputs */
+  background-color: #e0005a;
+  color: white;
+  padding: 11px 12px;       /* ✅ same padding as input */
+  border: 1px solid #ddd;   /* ✅ perfect alignment */
+  border-radius: 10px;      /* ✅ same curve as input */
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 8px;
+  box-shadow: 0 4px 10px rgba(224, 0, 90, 0.2);
+}
+
+.auth-btn:hover {
+  background-color: #c6004f;
+  box-shadow: 0 6px 15px rgba(224, 0, 90, 0.3);
+}
+
+/* 🌸 Error Message */
+.error-message {
+  background-color: #ffe6e6;
+  color: #c6004f;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-align: left;
+  border-left: 4px solid #e0005a;
+}
+
+/* 🌸 Bottom Link */
+.login-link {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-link span {
+  color: #e0005a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-link span:hover {
+  text-decoration: underline;
+}
+
+/* 🌸 Responsive */
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  .auth-tabs {
+    width: 100%;
+  }
+
+  .auth-logo {
+    width: 220px;
+    height: auto;
+  }
+}
